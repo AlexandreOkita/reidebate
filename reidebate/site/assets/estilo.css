@@ -291,3 +291,11 @@ a.tempo:hover { background: var(--violeta); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before { transition: none !important; }
 }
+
+/* checagem na web */
+.checagem-web { margin-top: 1rem; padding: 0.9rem 1rem 0.25rem; border: 2px solid var(--preto); }
+.checagem-web h5 { font: 800 1.05rem/1 var(--cond); letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 0.35rem; }
+.fontes { font-size: 0.85rem; color: var(--t2); }
+.fontes span { font: 700 0.8rem/1 var(--cond); letter-spacing: 0.06em; text-transform: uppercase; }
+.fontes a { color: var(--preto); text-decoration-color: var(--violeta); }
+.fontes a:hover { color: var(--violeta); }

@@ -78,6 +78,7 @@ python -m http.server -d _site 8000   # abra http://localhost:8000
 
 - O ranking é a média das seis categorias, somando todos os vídeos avaliados de cada debatedor.
 - Cada vídeo avaliado ganha uma página com o placar, as justificativas das duas rodadas e os trechos com link para o minuto exato no YouTube.
+- A checagem de fatos na web fica em `data/checagens/<slug>.json` (afirmação, veredito, explicação e fontes). Quando existe, aparece na súmula como “Checagem na web”.
 - Para entrar um vídeo novo: crie o YAML em `data/videos/`, rode a transcrição e a avaliação, e gere o site de novo. Debatedor novo só precisa do YAML em `data/debatedores/`.
 - O código fica em `reidebate/site/` (`dados.py` monta o ranking, `paginas.py` gera o HTML, `assets/estilo.css` é o visual).
 - A cada push na `main` que mexa em `data/` ou no código, o workflow `.github/workflows/site.yml` gera e publica o site no GitHub Pages. Ele só funciona depois de ativar o Pages no repositório (Settings → Pages → Source: GitHub Actions).

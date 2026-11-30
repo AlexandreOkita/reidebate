@@ -52,3 +52,18 @@ def test_tempos():
     assert rotulo_tempo("0:47:35") == "47:35"
     assert link_tempo("https://youtu.be/x", "0:00:10") == "https://youtu.be/x?t=10s"
     assert link_tempo(None, "0:00:10") is None
+
+
+def test_checagem_web_aparece_na_sumula(tmp_path):
+    _montar(tmp_path)
+    (tmp_path / "data/checagens").mkdir()
+    (tmp_path / "data/checagens/v1.json").write_text(json.dumps({"video": "v1", "checado_em": "2026-11-30", "afirmacoes": [
+        {"debatedor": "a", "timestamp": "0:01:00", "afirmacao": "X é Y", "veredito": "falsa", "explicacao": "Não é.",
+         "fontes": [{"titulo": "Fonte oficial", "url": "https://exemplo.gov.br/x"}]}]}))
+    av = json.loads((tmp_path / "data/avaliacoes/v1.json").read_text())
+    av["notas"]["a"]["veracidade"] = _item(5.0, "Debatedor 1", "")
+    (tmp_path / "data/avaliacoes/v1.json").write_text(json.dumps(av))
+    gerar(carregar(tmp_path), tmp_path / "_site")
+    video = (tmp_path / "_site/videos/v1.html").read_text()
+    assert "Checagem na web" in video and "https://exemplo.gov.br/x" in video
+    assert "conferidas na web" in (tmp_path / "_site/index.html").read_text()

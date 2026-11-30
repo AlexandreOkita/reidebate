@@ -1,0 +1,558 @@
+{
+  "video": "inteligencia-ltda-1327-kim-x-jones",
+  "checado_em": "2026-11-30",
+  "metodo": "Cada afirmação listada pelo modelo nas duas rodadas foi agrupada e conferida com busca na web, priorizando fontes oficiais (IBGE, Banco Central, Planalto, Câmara, Senado, TSE, STF) e imprensa. A nota de veracidade não foi recalculada com estes vereditos.",
+  "afirmacoes": [
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "0:47:35",
+      "afirmacao": "O teto de gastos limita a despesa à do ano anterior corrigida pela inflação, separadamente para cada Poder.",
+      "veredito": "verdadeira",
+      "explicacao": "É a regra da EC 95/2016, que fixou limites individualizados por Poder e órgão.",
+      "fontes": [
+        {
+          "titulo": "EC 95/2016 (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc95.htm"
+        }
+      ]
+    },
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "0:46:45",
+      "afirmacao": "Com o teto, a Selic caiu de 14,25% para 6,5% e a inflação despencou para menos de 3%.",
+      "veredito": "imprecisa",
+      "explicacao": "Os números da Selic batem: ela saiu de 14,25% e chegou a 6,5% em março de 2018. O IPCA caiu de 6,29% em 2016 para 2,95% em 2017. Atribuir a queda ao teto é uma interpretação, não um fato verificável.",
+      "fontes": [
+        {
+          "titulo": "Banco Central, carta aberta de 2018",
+          "url": "https://www.bcb.gov.br/pec/open_letter2018.pdf"
+        },
+        {
+          "titulo": "Agência Brasil, corte da Selic para 6,5%",
+          "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2018-03/brazil-central-bank-cuts-interest-rate-65-year"
+        }
+      ]
+    },
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "0:46:45",
+      "afirmacao": "O PIB passou de queda de 7% para crescimento de 3% com o teto.",
+      "veredito": "imprecisa",
+      "explicacao": "A queda de cerca de 7% é o acumulado de dois anos (−3,5% em 2015 e −3,3% em 2016, total de 7,2%), não de um ano só. A checagem não confirmou crescimento de 3% nos anos seguintes.",
+      "fontes": [
+        {
+          "titulo": "IBGE, PIB de 2015 revisado",
+          "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/17902-pib-cai-3-5-em-2015-e-registra-r-6-trilhoes.html"
+        },
+        {
+          "titulo": "IBGE, PIB de 2016",
+          "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/22936-em-2016-pib-chega-a-r-6-3-trilhoes-e-cai-3-3-em-volume.html"
+        }
+      ]
+    },
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "0:53:26",
+      "afirmacao": "Na pandemia, as regras do teto não se aplicavam por causa do orçamento de guerra.",
+      "veredito": "imprecisa",
+      "explicacao": "A EC 106/2020 criou um regime extraordinário para gastos da pandemia, que correram fora do teto. O teto em si não foi suspenso e continuou valendo para o resto do orçamento.",
+      "fontes": [
+        {
+          "titulo": "Agência Senado, promulgação do Orçamento de Guerra",
+          "url": "https://www12.senado.leg.br/noticias/materias/2020/05/07/congresso-promulga-emenda-que-institui-orcamento-de-guerra"
+        },
+        {
+          "titulo": "Migalhas, análise das EC 106 e 107",
+          "url": "https://www.migalhas.com.br/depeso/332584/aspectos-gerais-do-regime-fiscal-extraordinario---consideracoes-a-respeito-das-ec-106-e-107-e-da-lc-173-20"
+        }
+      ]
+    },
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "0:55:00",
+      "afirmacao": "94% das despesas da União são obrigatórias.",
+      "veredito": "imprecisa",
+      "explicacao": "As estimativas oficiais ficam entre 90% e 92% da despesa primária, conforme o ano e a base.",
+      "fontes": [
+        {
+          "titulo": "IFI, Relatório de Acompanhamento Fiscal de julho de 2024",
+          "url": "https://www12.senado.leg.br/noticias/arquivos/2024/07/23/raf90_jul2024.pdf"
+        },
+        {
+          "titulo": "Câmara, Raio X do PLOA 2027",
+          "url": "https://www2.camara.leg.br/orcamento-da-uniao/raio-x-do-orcamento/2027/RaioX_PLOA_2027.pdf"
+        }
+      ]
+    },
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "0:39:03",
+      "afirmacao": "O Japão usa pelo menos 7 vezes mais agrotóxicos que o Brasil.",
+      "veredito": "imprecisa",
+      "explicacao": "Por hectare, o Japão usa bem mais: 17,5 kg/ha contra 4,3 kg/ha do Brasil em 2017, segundo dados da FAO citados pela Embrapa (cerca de 4 vezes). Um estudo da Unesp fala em 8 vezes. O tamanho da diferença depende do ano e da métrica.",
+      "fontes": [
+        {
+          "titulo": "Embrapa, uso de agrotóxicos por área (dados FAO)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1129604/1/5856.pdf"
+        },
+        {
+          "titulo": "Gazeta do Povo, estudo da Unesp",
+          "url": "https://www.gazetadopovo.com.br/agronegocio/mercado/campeao-em-longevidade-japao-usa-oito-vezes-mais-agroquimicos-do-que-o-brasil-dcxlf3wuo4aduzkar8sdih7bv"
+        }
+      ]
+    },
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "0:39:03",
+      "afirmacao": "O PL dos agrotóxicos só simplificou o procedimento e manteve todas as instituições avaliando.",
+      "veredito": "imprecisa",
+      "explicacao": "A Lei 14.785/2023 manteve Anvisa e Ibama na análise de risco (o modelo tripartite foi preservado por veto), mas concentrou no Ministério da Agricultura a condução do registro.",
+      "fontes": [
+        {
+          "titulo": "Agência Senado, sanção com vetos",
+          "url": "https://www12.senado.leg.br/noticias/materias/2023/12/28/sancionada-nova-lei-dos-agrotoxicos-com-vetos"
+        },
+        {
+          "titulo": "Lei 14.785/2023 (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2023/Lei/L14785.htm"
+        }
+      ]
+    },
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "1:17:47",
+      "afirmacao": "O financiamento do piso da enfermagem veio de decisão do STF, sem ação de nenhum deputado.",
+      "veredito": "falsa",
+      "explicacao": "O dinheiro veio da EC 127/2022, aprovada pelo Congresso, que obrigou a União a dar assistência financeira, e da Lei 14.581/2023, que abriu crédito de R$ 7,3 bilhões. O STF suspendeu o piso e só o liberou depois disso.",
+      "fontes": [
+        {
+          "titulo": "Agência Senado, promulgação da EC 127",
+          "url": "https://www12.senado.leg.br/noticias/materias/2022/12/22/congresso-promulga-emenda-127-que-viabiliza-pagamento-do-piso-da-enfermagem"
+        },
+        {
+          "titulo": "STF, liberação do piso após o fundo",
+          "url": "https://noticias.stf.jus.br/?p=58128"
+        }
+      ]
+    },
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "1:08:00",
+      "afirmacao": "Holanda, Suécia, Finlândia e Japão têm teto de gastos há 40 anos.",
+      "veredito": "imprecisa",
+      "explicacao": "Esses países têm regras de despesa, mas adotadas nos anos 1990 e 2000 (Holanda em 1994, Suécia em 1997, Finlândia nos anos 2000, Japão em 2006), não há 40 anos.",
+      "fontes": [
+        {
+          "titulo": "BCE, Working Paper 634",
+          "url": "https://ECB.eu/pub/pdf/scpwps/ecbwp634.pdf"
+        },
+        {
+          "titulo": "ifo DICE Report",
+          "url": "https://ifo.de/DocDL/dicereport204-data6.pdf"
+        }
+      ]
+    },
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "1:21:43",
+      "afirmacao": "92% da população não consegue interpretar um texto com qualidade.",
+      "veredito": "imprecisa",
+      "explicacao": "Pelo Inaf, só cerca de 10% a 12% dos brasileiros estão no nível proficiente, então perto de 90% não chegam a ele. O número de 92% e a ligação com a gestão de Haddad no MEC não aparecem no levantamento.",
+      "fontes": [
+        {
+          "titulo": "Gazeta do Povo, Inaf 2024",
+          "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/quase-30-dos-brasileiros-sao-analfabetos-funcionais-aponta-estudo/"
+        },
+        {
+          "titulo": "Agência Brasil, Inaf 2024",
+          "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2025-05/tres-cada-10-brasileiros-sao-analfabetos-funcionais-0"
+        }
+      ]
+    },
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "0:17:47",
+      "afirmacao": "Glauber Braga agrediu uma pessoa dentro da Câmara.",
+      "veredito": "verdadeira",
+      "explicacao": "Em 16 de abril de 2024, o deputado expulsou um integrante do MBL da Câmara com empurrões e chutes, o que foi filmado.",
+      "fontes": [
+        {
+          "titulo": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/deputado-do-psol-expulsa-integrante-do-mbl-do-congresso-com-empurroes-chutes/"
+        }
+      ]
+    },
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "1:21:43",
+      "afirmacao": "Galípolo e os diretores indicados por Lula votaram para subir os juros.",
+      "veredito": "verdadeira",
+      "explicacao": "A alta da Selic para 10,75% em setembro de 2024 foi unânime, com o voto de Galípolo e dos outros indicados por Lula.",
+      "fontes": [
+        {
+          "titulo": "CNN Brasil, decisão unânime do Copom",
+          "url": "https://www.cnnbrasil.com.br/economia/macroeconomia/bc-retoma-ciclo-de-alta-dos-juros-e-passa-selic-a-1075/"
+        },
+        {
+          "titulo": "Brasil de Fato",
+          "url": "https://brasildefato.com.br/?p=607773"
+        }
+      ]
+    },
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "1:55:40",
+      "afirmacao": "A desoneração da folha começou no governo Dilma.",
+      "veredito": "verdadeira",
+      "explicacao": "Foi criada pela MP 540/2011 (Plano Brasil Maior), convertida na Lei 12.546/2011.",
+      "fontes": [
+        {
+          "titulo": "Receita Federal, estudo sobre a desoneração",
+          "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/trabalhos-academicos/desoneracao-da-folha-de-pagamentos-analise-e-modelo-alternativo.pdf"
+        }
+      ]
+    },
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "1:17:47",
+      "afirmacao": "São Paulo é o estado com a menor taxa de homicídios do país.",
+      "veredito": "verdadeira",
+      "explicacao": "O Anuário Brasileiro de Segurança Pública mostra São Paulo com a menor taxa de mortes violentas intencionais: 8,2 por 100 mil habitantes em 2024.",
+      "fontes": [
+        {
+          "titulo": "SBT News, ranking dos estados",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/brasil-registra-minima-historica-de-mortes-violentas-em-2024-veja-ranking-dos-estados"
+        }
+      ]
+    },
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "2:31:48",
+      "afirmacao": "Buenos Aires é muito mais densa que São Paulo.",
+      "veredito": "verdadeira",
+      "explicacao": "A cidade de Buenos Aires tem cerca de 15,3 mil habitantes por km² (Censo 2022). O município de São Paulo tem cerca de 7,5 mil (11,45 milhões de habitantes em 1.521 km², Censo 2022).",
+      "fontes": [
+        {
+          "titulo": "Chequeado, ranking de densidade",
+          "url": "https://chequeado.com/el-explicador/cuan-juntos-estamos-el-ranking-de-la-densidad/"
+        }
+      ]
+    },
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "0:32:32",
+      "afirmacao": "O adversário foi relator do PL geral do licenciamento aprovado na Câmara.",
+      "veredito": "imprecisa",
+      "explicacao": "Kim Kataguiri aparece como relator do PL 3729/2004 em 2019, mas o texto aprovado em maio de 2021 teve como relator Neri Geller.",
+      "fontes": [
+        {
+          "titulo": "Ofício de 2019 ao relator do PL 3729/2004",
+          "url": "https://www2.camara.leg.br/atividade-legislativa/comissoes/grupos-de-trabalho/56a-legislatura/licenciamento-ambiental/expedientes-recebidos/2019-08-02-proam-manifestacao"
+        },
+        {
+          "titulo": "Congresso em Foco, votação de 2021",
+          "url": "https://www.congressoemfoco.com.br/noticia/104048/camara-votacao-do-pl-do-licenciamento-ambiental"
+        }
+      ]
+    },
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "1:51:00",
+      "afirmacao": "O Banco Central pediu empréstimo e só 15% do crédito foi cedido.",
+      "veredito": "inverificavel",
+      "explicacao": "A afirmação é confusa e a busca não encontrou nada que permita confirmá-la ou desmenti-la.",
+      "fontes": []
+    },
+    {
+      "debatedor": "kim-kataguiri",
+      "timestamp": "1:00:01",
+      "afirmacao": "460 deputados votaram a favor do piso dos agentes comunitários de saúde.",
+      "veredito": "imprecisa",
+      "explicacao": "A PEC foi aprovada com 438 votos a 9 no primeiro turno e 450 a 12 no segundo, em março de 2022. O número é próximo, mas não chega a 460.",
+      "fontes": [
+        {
+          "titulo": "Folha Vitória, aprovação da PEC",
+          "url": "https://www.folhavitoria.com.br/geral/aprovada-pec-que-define-piso-salarial-para-agentes-de-saude-e-de-combate-as-endemias/"
+        },
+        {
+          "titulo": "Agência Câmara",
+          "url": "https://www.camara.leg.br/noticias/860714-CAMARA-APROVA-PISO-SALARIAL-PARA-AGENTES-DE-SAUDE"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "0:14:44",
+      "afirmacao": "Em Brumadinho morreram cerca de 270 pessoas.",
+      "veredito": "verdadeira",
+      "explicacao": "A contagem oficial é de 270 mortos. A associação das famílias conta 272, somando os bebês de duas gestantes.",
+      "fontes": [
+        {
+          "titulo": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2022-06/identificado-o-266o-corpo-da-tragedia-em-brumadinho"
+        },
+        {
+          "titulo": "Brumadinho dam disaster (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Brumadinho_dam_disaster"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "0:14:44",
+      "afirmacao": "O PL 2788/2019 criminalizava o rompimento de barragens, foi aprovado por 367 a 62 e o adversário votou contra.",
+      "veredito": "inverificavel",
+      "explicacao": "O PL 2788/2019 cria a política nacional para atingidos por barragens (virou a Lei 14.755/2023) e não trata de criminalização. A busca não encontrou o placar nem o voto individual.",
+      "fontes": [
+        {
+          "titulo": "Agência Câmara, aprovação em 2019",
+          "url": "https://www.camara.leg.br/noticias/560828-camara-aprova-politica-nacional-em-prol-de-atingidos-por-barragens"
+        },
+        {
+          "titulo": "Senado, ficha do PL 2788/2019",
+          "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/138122"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "0:14:44",
+      "afirmacao": "A Vale foi privatizada no governo FHC por apenas 25% do seu valor.",
+      "veredito": "inverificavel",
+      "explicacao": "A venda em 1997 rendeu cerca de R$ 3,3 bilhões. As estimativas de que valia muito mais vêm de críticos da privatização e não há avaliação independente que confirme a proporção de 25%.",
+      "fontes": [
+        {
+          "titulo": "Wikipedia, privatizações no governo FHC",
+          "url": "https://en.wikipedia.org/wiki/Privatizations_under_the_Fernando_Henrique_Cardoso_presidency"
+        },
+        {
+          "titulo": "Brasil de Fato, 25 anos da privatização",
+          "url": "https://www.brasildefato.com.br/2022/05/06/privatizacao-da-vale-25-anos-lucros-e-crimes-cometidos-evidenciam-mau-negocio-para-o-pais"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "0:35:54",
+      "afirmacao": "Os ex-ministros do Meio Ambiente foram contra o PL do licenciamento.",
+      "veredito": "verdadeira",
+      "explicacao": "Nove ex-ministros de governos diferentes assinaram uma carta contra o projeto em maio de 2021. A checagem não confirmou se eram todos os ex-ministros.",
+      "fontes": [
+        {
+          "titulo": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/amp/noticia/56534/ex-ministros-criticam-pl-que-flexibiliza-licenciamento-ambiental"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "0:36:49",
+      "afirmacao": "O PL do Veneno é o PL 6299 de 2022 e foi criticado pela Fiocruz.",
+      "veredito": "imprecisa",
+      "explicacao": "O PL é de 2002, não de 2022. A Fiocruz de fato se posicionou contra, em notas de 2018 e 2022.",
+      "fontes": [
+        {
+          "titulo": "IHU, nota da Fiocruz aos senadores",
+          "url": "https://www.ihu.unisinos.br/616235-pl-do-veneno-causara-danos-irreparaveis-diz-fiocruz-em-nota-enviada-aos-senadores"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "0:28:00",
+      "afirmacao": "Uma lei de 2015 em São Paulo exige merenda 100% orgânica até 2026.",
+      "veredito": "verdadeira",
+      "explicacao": "A Lei municipal 16.140/2015 prevê a inclusão gradual de orgânicos na merenda, chegando a 100% em 2026.",
+      "fontes": [
+        {
+          "titulo": "Lei 16.140/2015 (Câmara Municipal de SP)",
+          "url": "https://www.saopaulo.sp.leg.br/iah/fulltext/leis/L16140.pdf"
+        },
+        {
+          "titulo": "Idec",
+          "url": "https://idec.org.br/em-acao/em-foco/presenca-de-alimentos-organicos-na-alimentaco-escolar-sera-obrigatoria-no-municipio-de-so-paulo"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "0:49:10",
+      "afirmacao": "O desemprego dobrou em 10 meses em 2015.",
+      "veredito": "imprecisa",
+      "explicacao": "O desemprego subiu de 6,5% no fim de 2014 para 9,0% no fim de 2015 (PNAD Contínua), uma alta de cerca de 40%, não o dobro.",
+      "fontes": [
+        {
+          "titulo": "IBGE, PNAD Contínua do 4º trimestre de 2015",
+          "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/15274-pnad-continua-taxa-de-desocupacao-foi-de-9-0-no-quarto-trimestre-de-2015-e-media-do-ano-fecha-em-8-6"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "0:49:10",
+      "afirmacao": "Joaquim Levy veio do Bradesco e ficou cerca de um ano no Ministério da Fazenda.",
+      "veredito": "verdadeira",
+      "explicacao": "Levy assumiu em 1º de janeiro de 2015, depois de dirigir a Bradesco Asset Management, e deixou o cargo em dezembro de 2015.",
+      "fontes": [
+        {
+          "titulo": "Wikipedia, Joaquim Levy",
+          "url": "https://en.wikipedia.org/wiki/Joaquim_Levy"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "0:57:00",
+      "afirmacao": "Os juros da dívida são o maior gasto corrente da União, mais de R$ 600 bilhões.",
+      "veredito": "falsa",
+      "explicacao": "Os juros nominais do setor público somaram R$ 718,3 bilhões em 2023, então o valor procede. Mas a Previdência é maior: os regimes previdenciários da União tiveram receita de R$ 638 bilhões e déficit de R$ 428 bilhões, ou seja, mais de R$ 1 trilhão em despesas.",
+      "fontes": [
+        {
+          "titulo": "Correio Braziliense, juros de 2023 segundo o BC",
+          "url": "https://blogs.correiobraziliense.com.br/vicente/bc-divida-publica-bruta-cresce-r-8544-bi-em-2023-e-soma-r-81-tri/"
+        },
+        {
+          "titulo": "TCU, resultado dos regimes de previdência",
+          "url": "https://sites.tcu.gov.br/contas-do-presidente/fichas/Ficha%2001%20-%20Resultado%20dos%20regimes%20de%20previd%C3%AAncia%20mantidos%20pela%20Uni%C3%A3o.pdf"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "1:47:06",
+      "afirmacao": "O arcabouço fiscal limita o crescimento real do gasto entre 0,6% e 2,5% e a 70% do aumento da receita.",
+      "veredito": "verdadeira",
+      "explicacao": "É a regra da Lei Complementar 200/2023.",
+      "fontes": [
+        {
+          "titulo": "Agência Gov, sanção do arcabouço",
+          "url": "https://agenciagov.ebc.com.br/noticias/202308/presidente-lula-sanciona-a-lei-do-novo-arcabouco-fiscal"
+        },
+        {
+          "titulo": "LC 200/2023 (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "1:48:45",
+      "afirmacao": "O Plano Safra destina cerca de R$ 400 bilhões ao agronegócio.",
+      "veredito": "verdadeira",
+      "explicacao": "O Plano Safra 2024/25 anunciou R$ 400,59 bilhões para médios e grandes produtores.",
+      "fontes": [
+        {
+          "titulo": "Agência Gov",
+          "url": "https://agenciagov.ebc.com.br/noticias/202407/governo-federal-lanca-plano-safra-24-25-com-r-400-59-bilhoes-para-agricultura-empresarial"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "1:03:48",
+      "afirmacao": "Para o piso da enfermagem foi criado um fundo da União de cerca de R$ 7 bilhões.",
+      "veredito": "verdadeira",
+      "explicacao": "A Lei 14.581/2023 abriu crédito especial de R$ 7,3 bilhões para a assistência financeira da União, com base na EC 127/2022.",
+      "fontes": [
+        {
+          "titulo": "Lei 14.581/2023 (Planalto)",
+          "url": "https://planalto.gov.br/ccivil_03/_Ato2023-2026/2023/Lei/L14581.htm"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "0:53:26",
+      "afirmacao": "O teto de gastos tirou R$ 40 bilhões da saúde (depois ele cita R$ 20 bilhões).",
+      "veredito": "imprecisa",
+      "explicacao": "Ele cita números diferentes. As estimativas variam entre R$ 9 e R$ 20 bilhões só em 2019 e cerca de R$ 37 bilhões acumulados de 2018 a 2022, conforme a metodologia.",
+      "fontes": [
+        {
+          "titulo": "Monitor Mercantil, perda de R$ 20 bi em 2019",
+          "url": "https://monitormercantil.com.br/saude-perdeu-r-20-bilhoes-com-teto-dos-gastos/"
+        },
+        {
+          "titulo": "Outras Palavras, cálculo do CNS",
+          "url": "https://outraspalavras.net/outrasaude/a-conta-distorcida-que-maquia-o-teto-de-gastos/"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "2:04:12",
+      "afirmacao": "Analfabetos não votavam até 1988.",
+      "veredito": "falsa",
+      "explicacao": "O voto dos analfabetos foi restabelecido pela Emenda Constitucional 25, de maio de 1985, e eles votaram já nas eleições de novembro de 1985. A Constituição de 1988 manteve esse direito.",
+      "fontes": [
+        {
+          "titulo": "TSE",
+          "url": "https://www.tse.jus.br/comunicacao/noticias/2016/Novembro/constituicao-de-1985-garantiu-o-direito-ao-voto-aos-eleitores-analfabetos"
+        },
+        {
+          "titulo": "EC 25/1985 (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc_anterior1988/emc25-85.htm"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "2:20:50",
+      "afirmacao": "O Egito acabou com a hepatite C fazendo o licenciamento compulsório do sofosbuvir.",
+      "veredito": "imprecisa",
+      "explicacao": "O Egito ampliou muito o tratamento, mas porque não concedeu a patente à Gilead e abriu espaço para genéricos e acordos de preço. Não houve licença compulsória formal, e a doença não foi erradicada.",
+      "fontes": [
+        {
+          "titulo": "Le Monde Diplomatique Brasil",
+          "url": "https://diplomatique.org.br/ongs-na-europa-recorrem-contra-patente-de-medicamento-para-a-hepatite-c/"
+        },
+        {
+          "titulo": "Outras Palavras",
+          "url": "https://outraspalavras.net/outrasaude/hepatite-c-o-novo-remedio-e-as-oportunidades-perdidas/"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "0:49:10",
+      "afirmacao": "Nenhum outro país tem um teto de gastos com status constitucional como o do Brasil.",
+      "veredito": "verdadeira",
+      "explicacao": "Um estudo do FMI sobre 88 países, citado pelo Conass, não encontrou nenhum que tivesse congelado gastos na Constituição. O estudo é de 2015.",
+      "fontes": [
+        {
+          "titulo": "Conass, A PEC do teto e o resto do mundo",
+          "url": "https://www.conass.org.br/pec-do-teto-e-o-resto-do-mundo/"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "0:58:02",
+      "afirmacao": "O Congresso aprovou o piso de dois salários mínimos para os agentes comunitários de saúde (PEC 22).",
+      "veredito": "verdadeira",
+      "explicacao": "A PEC virou a Emenda Constitucional 120/2022, que fixou o piso em dois salários mínimos pagos pela União.",
+      "fontes": [
+        {
+          "titulo": "EC 120/2022 (Planalto)",
+          "url": "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc120.htm"
+        },
+        {
+          "titulo": "Agência Câmara",
+          "url": "https://www.camara.leg.br/noticias/860714-CAMARA-APROVA-PISO-SALARIAL-PARA-AGENTES-DE-SAUDE"
+        }
+      ]
+    },
+    {
+      "debatedor": "jones-manoel",
+      "timestamp": "2:00:36",
+      "afirmacao": "A Grécia não tem moeda própria, e a dívida argentina é em grande parte em dólar.",
+      "veredito": "verdadeira",
+      "explicacao": "A Grécia usa o euro. Cerca de 72% da dívida bruta do governo central argentino estava em moeda estrangeira em 2023.",
+      "fontes": [
+        {
+          "titulo": "Bolsa de Comercio de Rosario",
+          "url": "https://www.bcr.com.ar/es/print/pdf/node/104481"
+        }
+      ]
+    }
+  ]
+}

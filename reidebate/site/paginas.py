@@ -12,7 +12,7 @@ from pathlib import Path
 
 from reidebate.avaliacao.rubricas import CATEGORIAS
 
-from .dados import Base, Ranking, Video, link_tempo, media_no_video, rotulo_tempo
+from .dados import Base, Ranking, Video, link_tempo, media_no_video, rotulo_tempo, segundos
 
 ASSETS = Path(__file__).parent / "assets"
 
@@ -108,8 +108,14 @@ SCRIPT_TABELA = """
 """
 
 
-def layout(titulo: str, corpo: str, raiz: str, atual: str = "", descricao: str = "", extra: str = "") -> str:
+AVISO_WEB = "As afirmações factuais foram conferidas na web, com fontes. A nota de veracidade ainda é a do modelo."
+AVISO_SEM_WEB = "A checagem de fatos usa só o conhecimento do modelo, sem busca na web."
+_AVISO = {"texto": AVISO_SEM_WEB}  # definido em gerar() conforme os dados
+
+
+def layout(titulo: str, corpo: str, raiz: str, atual: str = "", descricao: str = "", extra: str = "", aviso: str | None = None) -> str:
     desc = descricao or "Ranking de influencers políticos brasileiros a partir da análise de debates."
+    aviso = aviso or _AVISO["texto"]
 
     def item(alvo: str, rotulo: str, chave: str) -> str:
         cur = ' aria-current="page"' if chave == atual else ""
@@ -144,7 +150,7 @@ def layout(titulo: str, corpo: str, raiz: str, atual: str = "", descricao: str =
 <footer class="rodape">
   <div class="rodape-in">
     <p>As notas são geradas por um modelo de linguagem a partir da transcrição. Servem como ponto de partida para discussão, não como veredito.</p>
-    <p>A checagem de fatos usa só o conhecimento do modelo, sem busca na web. <a href="{raiz}metodo.html">Como avaliamos</a></p>
+    <p>{aviso} <a href="{raiz}metodo.html">Como avaliamos</a></p>
   </div>
 </footer>
 {extra}
@@ -226,6 +232,16 @@ def pagina_index(base: Base) -> str:
         tabela = '<p class="vazio">Nenhum debate avaliado ainda. Rode <code>scripts/avaliar.py</code> e gere o site de novo.</p>'
 
     debates = "".join(_partida_lista(v, base, "") for v in base.videos.values())
+    avaliados = [v for v in base.videos.values() if v.avaliacao]
+    if avaliados and all(v.checagem for v in avaliados):
+        texto_arbitragem = ("As afirmações factuais de cada debate foram conferidas na web, com fontes, e aparecem na súmula. "
+                            "A nota de veracidade ainda é a calculada pelo modelo antes dessa checagem.")
+    elif any(v.checagem for v in avaliados):
+        texto_arbitragem = ("Parte dos debates já tem as afirmações conferidas na web, com fontes. Nos demais, a veracidade foi "
+                            "checada só com o conhecimento do modelo, sem busca na web.")
+    else:
+        texto_arbitragem = ("A veracidade foi checada só com o conhecimento do modelo, sem busca na web. "
+                            "Trate as checagens como hipóteses a conferir.")
     corpo = f"""
 <p class="faixa"><span class="faixa-in">{COROA}A coroa é de quem tem a maior média nas seis categorias</span></p>
 <div class="pagina">
@@ -237,7 +253,7 @@ def pagina_index(base: Base) -> str:
   {tabela}
   <aside class="arbitragem">
     <h2>Aviso da arbitragem</h2>
-    <p>A veracidade foi checada só com o conhecimento do modelo, sem busca na web. Trate as checagens como hipóteses a conferir. <a href="metodo.html">Como avaliamos</a></p>
+    <p>{texto_arbitragem} <a href="metodo.html">Como avaliamos</a></p>
   </aside>
 </section>
 <section id="debates" class="bloco">
@@ -325,6 +341,7 @@ def _lances(evs: list[dict], video: Video, rotulos, nomes) -> str:
 
 
 def _afirmacoes(afs: list[dict], video: Video, rotulos, nomes) -> str:
+    titulo = "Classificação do modelo, antes da checagem na web" if video.checagem else "Afirmações checadas"
     if not afs:
         return ""
     contagem: dict[str, int] = {}
@@ -342,9 +359,47 @@ def _afirmacoes(afs: list[dict], video: Video, rotulos, nomes) -> str:
         f"{contagem[k]} {VEREDITOS[k].lower()}{'s' if contagem[k] != 1 else ''}" for k in VEREDITOS if k in contagem
     )
     return f"""
-<h5>Afirmações checadas</h5>
-<p class="aviso-curto">Checadas sem busca na web. {e(resumo)}.</p>
+<h5>{titulo}</h5>
+<p class="aviso-curto">Classificadas sem busca na web. {e(resumo)}.</p>
 <ol class="afirmacoes">{''.join(itens)}</ol>"""
+
+
+def _checagem_web(video: Video, slug: str) -> str:
+    if not video.checagem:
+        return ""
+    afs = [a for a in video.checagem.get("afirmacoes", []) if a.get("debatedor") == slug]
+    if not afs:
+        return ""
+    contagem: dict[str, int] = {}
+    itens = []
+    ordem = ["falsa", "imprecisa", "inverificavel", "verdadeira"]
+    for a in sorted(afs, key=lambda a: (ordem.index(a.get("veredito", "inverificavel")) if a.get("veredito") in ordem else 9,
+                                        segundos(a.get("timestamp", "")) or 0)):
+        v = a.get("veredito", "inverificavel")
+        contagem[v] = contagem.get(v, 0) + 1
+        fontes = " · ".join(
+            f'<a href="{e(f["url"])}" target="_blank" rel="noopener">{e(f["titulo"])}</a>' for f in a.get("fontes", [])
+        )
+        itens.append(
+            f'<li><p class="linha-af">{_tempo(video, a.get("timestamp", ""))}'
+            f'<span class="veredito v-{e(v)}">{VEREDITOS.get(v, e(v))}</span></p>'
+            f'<p class="af">{e(a.get("afirmacao", ""))}</p>'
+            f'<p class="ex">{e(a.get("explicacao", ""))}</p>'
+            + (f'<p class="fontes"><span>Fontes:</span> {fontes}</p>' if fontes else "")
+            + "</li>"
+        )
+    resumo = " · ".join(
+        f"{contagem[k]} {VEREDITOS[k].lower()}{'s' if contagem[k] != 1 else ''}" for k in VEREDITOS if k in contagem
+    )
+    data = video.checagem.get("checado_em", "")
+    if len(data) == 10 and data[4] == "-":
+        data = f"{data[8:10]}/{data[5:7]}/{data[0:4]}"
+    return f"""
+<div class="checagem-web">
+  <h5>Checagem na web</h5>
+  <p class="aviso-curto">Conferida com fontes{f" em {e(data)}" if data else ""}. {e(resumo)}.</p>
+  <ol class="afirmacoes">{''.join(itens)}</ol>
+</div>"""
 
 
 def _bloco_debatedor(video: Video, slug: str, cat_id: str, base: Base, mapa) -> str:
@@ -375,6 +430,7 @@ def _bloco_debatedor(video: Video, slug: str, cat_id: str, base: Base, mapa) -> 
   <header><h4><a href="../debatedores/{e(slug)}.html">{e(nome)}</a></h4>
   <p class="nota-cat">{nota_txt(item['nota'])}</p></header>
   {revisar}
+  {_checagem_web(video, slug) if cat_id == "veracidade" else ""}
   {''.join(rodadas)}
 </article>"""
 
@@ -555,7 +611,8 @@ def pagina_metodo() -> str:
   </ol>
   <h2 class="titulo-sec">Limites</h2>
   <ul class="limites">
-    <li><strong>A checagem de fatos não foi verificada na web.</strong> O modelo classifica as afirmações com o que já sabe e marca como inverificável quando não tem certeza. Ele pode errar e não conhece fatos recentes.</li>
+    <li><strong>A nota de veracidade é a do modelo.</strong> O modelo classifica as afirmações com o que já sabe e marca como inverificável quando não tem certeza. Depois, cada afirmação é conferida na web, com fontes, e o resultado aparece na súmula como “Checagem na web”. A nota ainda não é recalculada a partir dessa checagem.</li>
+    <li>A checagem na web cobre as afirmações que o modelo listou, não todas as frases do debate.</li>
     <li>A anonimização tira os nomes, mas pistas como cargos, partidos e histórias pessoais continuam no texto.</li>
     <li>A transcrição automática pode errar palavras e atribuir uma fala à pessoa errada.</li>
     <li>As notas medem a forma de debater, não quem tem razão politicamente.</li>
@@ -581,6 +638,8 @@ def gerar(base: Base, saida: Path) -> list[Path]:
     shutil.copy(ASSETS / "estilo.css", saida / "estilo.css")
     shutil.copytree(ASSETS / "fonts", saida / "fonts")
     escritos: list[Path] = []
+    avaliados = [v for v in base.videos.values() if v.avaliacao]
+    _AVISO["texto"] = AVISO_WEB if avaliados and all(v.checagem for v in avaliados) else AVISO_SEM_WEB
 
     def escrever(rel: str, html: str) -> None:
         p = saida / rel

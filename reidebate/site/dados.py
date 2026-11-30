@@ -28,6 +28,7 @@ class Video:
     data: str | None
     participantes: list[str]
     avaliacao: dict | None = None  # conteúdo de data/avaliacoes/<slug>.json
+    checagem: dict | None = None  # conteúdo de data/checagens/<slug>.json (checagem na web)
 
 
 @dataclass
@@ -84,6 +85,9 @@ def carregar(raiz: Path) -> Base:
         arq = dados / "avaliacoes" / f"{video.slug}.json"
         if arq.exists():
             video.avaliacao = json.loads(arq.read_text(encoding="utf-8"))
+        chq = dados / "checagens" / f"{video.slug}.json"
+        if chq.exists():
+            video.checagem = json.loads(chq.read_text(encoding="utf-8"))
         videos[video.slug] = video
 
     return Base(debatedores=debatedores, videos=videos, ranking=_montar_ranking(debatedores, videos))
