@@ -46,3 +46,17 @@ python scripts/transcrever.py data/videos/<slug>.yaml
 A transcrição sai em `data/transcricoes/<slug>.json`, com os falantes rotulados como A, B, C... Depois de ouvir um trecho, preencha o campo `falante` de cada participante no YAML do vídeo.
 
 O motor fica atrás da interface `Transcritor` (`reidebate/transcricao/base.py`), então dá para adicionar um Whisper local depois sem mexer no resto.
+
+## Como rodar a avaliação
+
+Precisa de `ANTHROPIC_API_KEY` no `.env` e da transcrição já feita, com o `falante` de cada participante preenchido no YAML do vídeo.
+
+```bash
+python scripts/avaliar.py data/videos/<slug>.yaml
+```
+
+- As rubricas ficam em `reidebate/avaliacao/rubricas.py` (versionadas por `VERSAO_RUBRICA`).
+- O modelo vê a transcrição com os nomes trocados por "Debatedor 1" e "Debatedor 2" e faz uma segunda rodada com os rótulos invertidos. A nota final é a média, e diferenças acima de 1,5 ponto ficam marcadas com `"revisar": true`.
+- A anonimização tira os nomes, mas pistas como "deputado" ou o nome de um partido continuam no texto.
+- Veracidade, por enquanto, usa só o conhecimento do modelo, sem busca na web. Quando ele não tem certeza, marca a afirmação como inverificável.
+- O resultado sai em `data/avaliacoes/<slug>.json`, com nota, justificativa e evidências (com timestamp) por categoria.
