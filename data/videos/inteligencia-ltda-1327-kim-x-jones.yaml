@@ -4,9 +4,12 @@ canal: Inteligência Ltda.
 formato: podcast-debate   # debate-formal | podcast-debate | podcast-entrevista | entrevista
 url: https://www.youtube.com/watch?v=q4T7plSBdJE
 data: null
-num_falantes: null        # total de vozes (debatedores + apresentadores), ajuda a diarização
+num_falantes: 4           # total de vozes (debatedores + apresentadores), ajuda a diarização
 participantes:
   - debatedor: kim-kataguiri
-    falante: null         # rótulo da transcrição (A, B, ...), preenchido depois de ouvir
+    falante: C            # rótulo da transcrição (A, B, ...), conferido pelas falas
   - debatedor: jones-manoel
-    falante: null
+    falante: D
+outros_falantes:
+  A: Rogério Vilela (apresentador)
+  B: bastidores / co-apresentação
