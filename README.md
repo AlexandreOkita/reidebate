@@ -47,38 +47,33 @@ A transcrição sai em `data/transcricoes/<slug>.json`, com os falantes rotulado
 
 O motor fica atrás da interface `Transcritor` (`reidebate/transcricao/base.py`), então dá para adicionar um Whisper local depois sem mexer no resto.
 
-## Como rodar a avaliação
+## Como rodar a avaliação (nota auditável)
 
-Precisa da transcrição já feita, com o `falante` de cada participante preenchido no YAML do vídeo.
-
-```bash
-# padrão: usa o Claude Code instalado (`claude -p`) com a sua assinatura, sem chave de API
-python scripts/avaliar.py data/videos/<slug>.yaml
-
-# alternativa: API da Anthropic, cobrada por token (precisa de ANTHROPIC_API_KEY no .env)
-python scripts/avaliar.py data/videos/<slug>.yaml --backend api
-```
-
-O modo `claude-code` consome o limite de uso da assinatura (12 chamadas de ~60 mil tokens por vídeo de 3h). Se o limite acabar no meio, rode de novo só as categorias que faltaram com `--categorias`.
-
-- As rubricas ficam em `reidebate/avaliacao/rubricas.py` (versionadas por `VERSAO_RUBRICA`).
-- O modelo vê a transcrição com os nomes trocados por "Debatedor 1" e "Debatedor 2" e faz uma segunda rodada com os rótulos invertidos. A nota final é a média, e diferenças acima de 1,5 ponto ficam marcadas com `"revisar": true`.
-- A anonimização tira os nomes, mas pistas como "deputado" ou o nome de um partido continuam no texto.
-- Veracidade, por enquanto, usa só o conhecimento do modelo, sem busca na web. Quando ele não tem certeza, marca a afirmação como inverificável.
-- O resultado sai em `data/avaliacoes/<slug>.json`, com nota, justificativa e evidências (com timestamp) por categoria.
-
-## Como gerar o site
-
-O site é estático e sai inteiro dos arquivos em `data/`. Não tem banco nem servidor.
+A IA não dá nota. Ela só lista ocorrências com trecho e minutagem, e a nota sai de fórmulas públicas.
 
 ```bash
-python scripts/gerar_site.py          # escreve em _site/
-python -m http.server -d _site 8000   # abra http://localhost:8000
+# 1. com IA: lista as ocorrências (2 rodadas, rótulos trocados). Usa sua assinatura via `claude -p`;
+#    --backend api usa a API paga. Se parar no meio, rode de novo: continua de onde parou.
+python scripts/extrair_ocorrencias.py data/videos/<slug>.yaml
+
+# 2. sem IA: calcula as notas a partir das ocorrências
+python scripts/calcular_notas.py data/videos/<slug>.yaml   # ou --todos
+
+# 3. revisão humana: sorteia ~10% das ocorrências para conferir
+python scripts/amostra_revisao.py data/videos/<slug>.yaml
+#    edite data/revisoes/<slug>.yaml (correta / incorreta / reclassificar) e rode o passo 2 de novo
 ```
 
-- O ranking é a média das seis categorias, somando todos os vídeos avaliados de cada debatedor.
-- Cada vídeo avaliado ganha uma página com o placar, as justificativas das duas rodadas e os trechos com link para o minuto exato no YouTube.
-- A checagem de fatos na web fica em `data/checagens/<slug>.json` (afirmação, veredito, explicação e fontes). Quando existe, aparece na súmula como “Checagem na web”.
-- Para entrar um vídeo novo: crie o YAML em `data/videos/`, rode a transcrição e a avaliação, e gere o site de novo. Debatedor novo só precisa do YAML em `data/debatedores/`.
-- O código fica em `reidebate/site/` (`dados.py` monta o ranking, `paginas.py` gera o HTML, `assets/estilo.css` é o visual).
-- A cada push na `main` que mexa em `data/` ou no código, o workflow `.github/workflows/site.yml` gera e publica o site no GitHub Pages. Ele só funciona depois de ativar o Pages no repositório (Settings → Pages → Source: GitHub Actions).
+| Categoria | Ocorrências | Fórmula |
+|---|---|---|
+| Retórica | checklist por turno de 1 min ou mais: tese explícita, exemplo concreto, conclusão, linguagem acessível | 10 × itens marcados ÷ (4 × turnos) |
+| Veracidade | afirmações verificáveis; vale o veredito da checagem na web quando existe | 10 × (verdadeiras + 0,5 × imprecisas) ÷ (verdadeiras + imprecisas + falsas) |
+| Pertinência | perguntas feitas ao debatedor: respondeu, parcial, fugiu | 10 × (respondeu + 0,5 × parcial) ÷ perguntas |
+| Argumentação | falácias de um catálogo fechado | 10 − 2,5 × falácias por 10 min de fala |
+| Engajamento | argumentos do oponente: rebateu, parcial, ignorou, distorceu | 10 × média(1; 0,5; 0; −0,5) |
+| Civilidade | ataques de um catálogo fechado + interrupções medidas pelo áudio (sem IA) | 10 − 0,5 × interrupções/10 min − 2 × ataques/10 min |
+
+- Só conta a ocorrência que aparece nas duas rodadas (o site mostra as outras como "não contadas" e a taxa de concordância).
+- Com menos de 3 ocorrências válidas, a categoria fica sem nota.
+- Catálogos e prompts: `reidebate/ocorrencias/modelos.py` e `extracao.py`. Pesos e fórmulas: `reidebate/ocorrencias/formulas.py` (versionados). Mudar um peso não exige chamar a IA de novo.
+- O método antigo (nota dada direto pela IA, `scripts/avaliar.py`) continua no repositório só como referência.

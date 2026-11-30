@@ -11,6 +11,7 @@ from html import escape
 from pathlib import Path
 
 from reidebate.avaliacao.rubricas import CATEGORIAS
+from reidebate.ocorrencias.formulas import TEXTO as FORMULAS_TEXTO
 
 from .dados import Base, Ranking, Video, link_tempo, media_no_video, rotulo_tempo, segundos
 
@@ -149,7 +150,7 @@ def layout(titulo: str, corpo: str, raiz: str, atual: str = "", descricao: str =
 </main>
 <footer class="rodape">
   <div class="rodape-in">
-    <p>As notas são geradas por um modelo de linguagem a partir da transcrição. Servem como ponto de partida para discussão, não como veredito.</p>
+    <p>As notas saem de fórmulas públicas aplicadas a ocorrências que um modelo de linguagem encontra na transcrição, cada uma com trecho e minuto para conferir. Servem como ponto de partida para discussão, não como veredito.</p>
     <p>{aviso} <a href="{raiz}metodo.html">Como avaliamos</a></p>
   </div>
 </footer>
@@ -402,6 +403,93 @@ def _checagem_web(video: Video, slug: str) -> str:
 </div>"""
 
 
+ROTULOS_CLASSE = {
+    "respondeu": "Respondeu", "parcial": "Parcial", "fugiu": "Fugiu",
+    "rebateu": "Rebateu", "ignorou": "Ignorou", "distorceu": "Distorceu",
+    "interrupcao": "Interrupção", "xingamento": "Xingamento", "palavrao": "Palavrão", "deboche": "Deboche",
+    "acusacao_sem_prova": "Acusação sem prova", "chamar_de_mentiroso": "Chamou de mentiroso",
+    "espantalho": "Espantalho", "ad_hominem": "Ad hominem", "falso_dilema": "Falso dilema",
+    "apelo_a_autoridade": "Apelo à autoridade", "apelo_a_emocao": "Apelo à emoção",
+    "generalizacao_apressada": "Generalização apressada", "whataboutism": "E o outro lado?",
+    "contradicao": "Contradição", "desvio_de_assunto": "Desvio de assunto",
+    **VEREDITOS,
+}
+CLASSE_BOA = {"respondeu", "rebateu", "verdadeira"}
+CHECK = {"tese_explicita": "tese", "exemplo_concreto": "exemplo", "conclusao": "conclusão", "linguagem_acessivel": "linguagem acessível"}
+
+
+def _classe_ocorrencia(o: dict) -> str:
+    return str(o.get("classificacao") or o.get("veredito") or o.get("tipo") or "")
+
+
+def _item_ocorrencia(o: dict, video: Video) -> str:
+    if "turno" in o:
+        marcados = [n for k, n in CHECK.items() if (o.get(k) or 0) >= 1]
+        meio = [n for k, n in CHECK.items() if 0 < (o.get(k) or 0) < 1]
+        selo = f'{len(marcados) + 0.5 * len(meio):g} de 4'
+        det = "Marcou: " + (", ".join(marcados) or "nenhum item") + (f". Dividido entre rodadas: {', '.join(meio)}" if meio else "")
+        texto = f"{det}. {o.get('comentario', '')}"
+        cls = "v-verdadeira" if len(marcados) >= 3 else "v-imprecisa"
+    else:
+        c = _classe_ocorrencia(o)
+        selo = ROTULOS_CLASSE.get(c, c)
+        cls = "v-verdadeira" if c in CLASSE_BOA else ("v-imprecisa" if c in ("parcial", "imprecisa", "inverificavel") else "v-falsa")
+        extra = o.get("pergunta") or o.get("argumento_do_oponente") or o.get("afirmacao") or ""
+        texto = (f"{extra} — " if extra else "") + (o.get("explicacao") or o.get("comentario") or "")
+    notas = []
+    if o.get("classificacao_divergente"):
+        notas.append("as rodadas classificaram diferente; vale a média")
+    if o.get("automatica"):
+        notas.append("medida pelo áudio, sem IA")
+    if o.get("revisao"):
+        notas.append(f"revisada por pessoa: {o['revisao'].get('status')}")
+    fontes = " · ".join(f'<a href="{e(f["url"])}" target="_blank" rel="noopener">{e(f["titulo"])}</a>'
+                        for f in o.get("fontes", []))
+    return (
+        f'<li><p class="linha-af">{_tempo(video, o.get("timestamp", ""))}'
+        f'<span class="veredito {cls}">{e(selo)}</span>'
+        f'<span class="id-oc">{e(o.get("id", ""))}</span></p>'
+        + (f'<blockquote>“{e(o.get("trecho", ""))}”</blockquote>' if o.get("trecho") else "")
+        + f'<p class="ex">{e(texto)}</p>'
+        + (f'<p class="fontes"><span>Fontes:</span> {fontes}</p>' if fontes else "")
+        + (f'<p class="aviso-curto">{e("; ".join(notas))}.</p>' if notas else "")
+        + "</li>"
+    )
+
+
+def _conta(calc: dict) -> str:
+    rot = {"ocorrencias_contadas": "ocorrências contadas", "minutos_fala": "minutos de fala", "por_10min": "por 10 min",
+           "interrupcoes": "interrupções", "ataques": "ataques", "interrupcoes_10min": "interrupções por 10 min",
+           "ataques_10min": "ataques por 10 min", "turnos": "turnos", "itens_marcados": "itens marcados",
+           "itens_validos": "itens válidos"}
+    partes = [f"{rot[k]}: {str(v).replace('.', ',')}" for k, v in calc.items() if k in rot]
+    if isinstance(calc.get("contagem"), dict) and calc["contagem"]:
+        partes.append(", ".join(f"{ROTULOS_CLASSE.get(k, k).lower()}: {v}" for k, v in calc["contagem"].items()))
+    return " · ".join(partes)
+
+
+def _bloco_ocorrencias(item: dict, video: Video) -> str:
+    ocs = item.get("ocorrencias", [])
+    contadas = [o for o in ocs if o.get("status") == "confirmada"]
+    fora = [o for o in ocs if o.get("status") != "confirmada"]
+    ordem = lambda o: segundos(o.get("timestamp", "")) or 0  # noqa: E731
+    lista = "".join(_item_ocorrencia(o, video) for o in sorted(contadas, key=ordem))
+    lista_fora = "".join(_item_ocorrencia(o, video) for o in sorted(fora, key=ordem))
+    sem_nota = "" if item.get("nota") is not None else '<p class="aviso-curto">Sem nota: poucas ocorrências para calcular.</p>'
+    return f"""
+<div class="conta-nota">
+  <p class="formula"><strong>Fórmula:</strong> {e(item.get("formula", ""))}</p>
+  <p class="aviso-curto">{e(_conta(item.get("calculo", {})))}</p>
+  {sem_nota}
+</div>
+<details class="rodada" open><summary><span class="r-tit">Ocorrências contadas</span>
+<span class="r-sub">achadas nas duas rodadas</span><span class="r-nota">{len(contadas)}</span></summary>
+<div class="r-corpo"><ol class="afirmacoes">{lista or '<li><p class="ex">Nenhuma.</p></li>'}</ol></div></details>
+""" + (f"""<details class="rodada"><summary><span class="r-tit">Não contadas</span>
+<span class="r-sub">só uma rodada achou, ou a revisão removeu</span><span class="r-nota">{len(fora)}</span></summary>
+<div class="r-corpo"><ol class="afirmacoes">{lista_fora}</ol></div></details>""" if fora else "")
+
+
 def _bloco_debatedor(video: Video, slug: str, cat_id: str, base: Base, mapa) -> str:
     item = video.avaliacao["notas"].get(slug, {}).get(cat_id)
     nome = nome_de(base, slug)
@@ -492,10 +580,10 @@ def pagina_video(video: Video, base: Base) -> str:
         )
 
     a = video.avaliacao
-    data_av = (a.get("avaliado_em") or "")[:10]
+    data_av = (a.get("calculado_em") or a.get("avaliado_em") or "")[:10]
     meta = " · ".join(
         x for x in [e(video.canal), FORMATOS.get(video.formato, e(video.formato)),
-                    f"avaliado em {e(data_av)}" if data_av else "", f"rubrica {e(a.get('versao_rubrica', ''))}"] if x
+                    f"avaliado em {e(data_av)}" if data_av else "", (f"fórmulas {e(a['versao_formulas'])}" if a.get("versao_formulas") else f"rubrica {e(a.get('versao_rubrica', ''))}")] if x
     )
     link = (f'<a class="botao" href="{e(video.url)}" target="_blank" rel="noopener">Assistir no YouTube{SETA}</a>'
             if video.url else "")
@@ -589,6 +677,7 @@ def pagina_debatedor(r: Ranking, pos: int, base: Base) -> str:
 def pagina_metodo() -> str:
     cats = "".join(
         f"<li><h3>{e(c.nome)}</h3><p>{e(c.o_que_mede)}</p>"
+        + f'<p class="obs">Fórmula: {e(FORMULAS_TEXTO.get(c.id, ""))}</p>'
         + ('<p class="obs">Fica sem nota em vídeos com um único convidado.</p>' if c.exige_oponente else "")
         + "</li>"
         for c in CATEGORIAS
@@ -597,21 +686,24 @@ def pagina_metodo() -> str:
 <div class="pagina">
 <section class="abre">
   <h1>Como avaliamos</h1>
-  <p class="lead">Cada nota vem com a justificativa e os trechos exatos que a sustentam, para que qualquer pessoa possa conferir e discordar.</p>
+  <p class="lead">A IA não dá nota. Ela só encontra ocorrências (perguntas respondidas, falácias, ataques, afirmações), sempre com trecho e minuto. A nota sai de uma fórmula pública aplicada a essas ocorrências, então qualquer pessoa pode conferir cada uma e refazer a conta.</p>
 </section>
 <section class="bloco texto">
   <h2 class="titulo-sec">Do vídeo à tabela</h2>
   <ol class="passos">
     <li>Baixamos o áudio e transcrevemos com identificação de quem fala.</li>
     <li>Trocamos os nomes dos participantes por “Debatedor 1” e “Debatedor 2”.</li>
-    <li>Um modelo de linguagem avalia cada participante em seis categorias, de 0 a 10, seguindo rubricas fixas e citando trechos com o minuto.</li>
-    <li>Repetimos a avaliação com os rótulos invertidos. A nota publicada é a média das duas rodadas.</li>
-    <li>Quando as rodadas divergem mais de 1,5 ponto, a nota aparece marcada para revisão.</li>
+    <li>Um modelo de linguagem lista as ocorrências de cada categoria, com trecho e minuto, a partir de catálogos fechados. Ele não dá nota.</li>
+    <li>Repetimos a extração com os rótulos invertidos. Só conta a ocorrência que aparece nas duas rodadas. As outras ficam visíveis, mas fora da conta.</li>
+    <li>Interrupções e tempo de fala saem direto dos tempos do áudio, sem IA. Na veracidade, valem os vereditos da checagem na web, com fontes.</li>
+    <li>Uma pessoa revisa uma amostra de cerca de 10% das ocorrências. O que ela corrigir substitui o que a IA disse, e medimos quanto a IA acertou.</li>
+    <li>A nota de cada categoria sai de uma fórmula pública, mostrada junto com a conta.</li>
     <li>A média de cada debatedor no debate decide o resultado da partida: vitória, empate ou derrota.</li>
   </ol>
   <h2 class="titulo-sec">Limites</h2>
   <ul class="limites">
-    <li><strong>A nota de veracidade é a do modelo.</strong> O modelo classifica as afirmações com o que já sabe e marca como inverificável quando não tem certeza. Depois, cada afirmação é conferida na web, com fontes, e o resultado aparece na súmula como “Checagem na web”. A nota ainda não é recalculada a partir dessa checagem.</li>
+    <li>Os pesos das fórmulas são escolhas nossas e estão publicados. Mudar um peso muda as notas de todos da mesma forma.</li>
+    <li>As interrupções são detectadas por uma regra simples (fala curta no meio da vez do outro) e podem incluir comentários como “tá bom”.</li>
     <li>A checagem na web cobre as afirmações que o modelo listou, não todas as frases do debate.</li>
     <li>A anonimização tira os nomes, mas pistas como cargos, partidos e histórias pessoais continuam no texto.</li>
     <li>A transcrição automática pode errar palavras e atribuir uma fala à pessoa errada.</li>

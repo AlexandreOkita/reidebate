@@ -299,3 +299,7 @@ a.tempo:hover { background: var(--violeta); }
 .fontes span { font: 700 0.8rem/1 var(--cond); letter-spacing: 0.06em; text-transform: uppercase; }
 .fontes a { color: var(--preto); text-decoration-color: var(--violeta); }
 .fontes a:hover { color: var(--violeta); }
+
+.conta-nota { margin-block: 0.75rem; padding: 0.6rem 0.75rem; border-left: 3px solid var(--cinza-2); }
+.formula { font-size: 0.92rem; margin-bottom: 0.25rem; }
+.id-oc { margin-left: auto; font-size: 0.75rem; color: var(--t2); font-variant-numeric: tabular-nums; }
