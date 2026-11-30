@@ -4,6 +4,9 @@ canal: Inteligência Ltda.
 formato: podcast-debate   # debate-formal | podcast-debate | podcast-entrevista | entrevista
 url: null                 # TODO: link do YouTube
 data: null
+num_falantes: null        # total de vozes (debatedores + apresentadores), ajuda a diarização
 participantes:
   - debatedor: kim-kataguiri
+    falante: null         # rótulo da transcrição (A, B, ...), preenchido depois de ouvir
   - debatedor: jones-manoel
+    falante: null

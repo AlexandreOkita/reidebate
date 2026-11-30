@@ -33,3 +33,16 @@ Em vídeos com um único convidado, engajamento e civilidade ficam sem nota (nã
 
 - Novo debatedor: crie `data/debatedores/<slug>.yaml`.
 - Novo vídeo: crie `data/videos/<slug>.yaml` com o link, o formato e os participantes.
+
+## Como rodar a transcrição
+
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
+cp .env.example .env   # coloque sua ASSEMBLYAI_API_KEY
+python scripts/transcrever.py data/videos/<slug>.yaml
+```
+
+A transcrição sai em `data/transcricoes/<slug>.json`, com os falantes rotulados como A, B, C... Depois de ouvir um trecho, preencha o campo `falante` de cada participante no YAML do vídeo.
+
+O motor fica atrás da interface `Transcritor` (`reidebate/transcricao/base.py`), então dá para adicionar um Whisper local depois sem mexer no resto.

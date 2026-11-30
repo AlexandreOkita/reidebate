@@ -1,0 +1,17 @@
+[project]
+name = "reidebate"
+version = "0.1.0"
+description = "Rei do Debate: ranking de influencers políticos a partir de debates"
+requires-python = ">=3.11"
+dependencies = [
+  "requests>=2.31",
+  "pyyaml>=6.0",
+  "yt-dlp>=2024.1.0",
+  "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+include = ["reidebate*"]
