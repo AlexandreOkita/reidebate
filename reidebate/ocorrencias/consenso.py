@@ -42,6 +42,7 @@ def consolidar(cat: str, rodadas: list[list[dict]]) -> list[dict]:
 
     Com uma rodada só (vídeo com um convidado), tudo vem como confirmada.
     """
+    rodadas = [[{**o, "timestamp": str(o.get("timestamp", "")).strip("[] ")} for o in r] for r in rodadas]
     if len(rodadas) == 1:
         return [{**o, "status": "confirmada", "rodadas": [1]} for o in rodadas[0]]
     a, b = rodadas[0], rodadas[1]

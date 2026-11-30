@@ -1,0 +1,3587 @@
+{
+  "video": "inteligencia-ltda-1327-kim-x-jones",
+  "versao_metodologia": "2026-11-30.auditavel-1",
+  "backend": "claude-code",
+  "modelo": "opus",
+  "rodadas": [
+    {
+      "rotulos": {
+        "Debatedor 1": "kim-kataguiri",
+        "Debatedor 2": "jones-manoel"
+      },
+      "categorias": {
+        "retorica": [
+          {
+            "turno": "T01",
+            "tese_explicita": true,
+            "exemplo_concreto": false,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:04:28] Quero demonstrar aqui que o Jones Manoel não tem a capacidade de debater políticas públicas concretas",
+            "comentario": "Tese de abertura clara. Cita países (Dinamarca, Singapura) só de forma genérica. Fecha com o objetivo do debate.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:04:28"
+          },
+          {
+            "turno": "T02",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[0:07:09] E tá muito claro que o capitalismo, Vilela e Kim Kataguiri, não tem soluções para esses problemas, né?",
+            "comentario": "Traz a própria biografia e dados (150 mil focos de incêndio). O turno termina em temas paralelos (Líbano, Glauber), sem retomar a tese.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:07:05"
+          },
+          {
+            "turno": "T03",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[0:12:22] E no outro ponto, falar que Glauber Braga é o melhor deputado do Brasil é uma piada.",
+            "comentario": "Responde a vários pontos com casos concretos (história da família, ranking do Congresso em Foco). Termina numa afirmação solta sobre a OCDE, sem fechamento.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:12:22"
+          },
+          {
+            "turno": "T04",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:14:44] Kim Kataguiri votou contra o PL 2788 de 2019, que criminalizava o rompimento de barragens por negligência.",
+            "comentario": "Pergunta bem estruturada, com o caso de Brumadinho e os números da votação. Fecha amarrando o voto ao discurso contra a impunidade.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:14:44"
+          },
+          {
+            "turno": "T05",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": false,
+            "trecho": "[0:17:47] Então são tratamentos distintos para situações distintas.",
+            "comentario": "Justifica o voto separando barragem de rejeitos e de hidrelétrica. Usa EIA e RIMA sem explicar o que são.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:17:47"
+          },
+          {
+            "turno": "T06",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:20:37] O deputado, ele votou para proteger os empresários.",
+            "comentario": "Retoma Brumadinho (270 mortos) e fecha com uma pergunta direta ligada à tese.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:20:37"
+          },
+          {
+            "turno": "T07",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": false,
+            "trecho": "[0:22:25] Eu não disse que os empresários são coitados no caso de Mariana e de Brumadinho.",
+            "comentario": "Dá exemplos do uso da compensação ambiental. Termina numa série de perguntas sobre EIA-RIMA, termo que ele mesmo não explica.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:22:25"
+          },
+          {
+            "turno": "T08",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:24:02] Então quem tá fugindo do debate é você",
+            "comentario": "Retoma a votação (62 deputados contra) e fecha cobrando a explicação do voto.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:24:02"
+          },
+          {
+            "turno": "T09",
+            "tese_explicita": false,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:25:43] Como você pretende implementar, uma vez ganhando a Prefeitura de São Paulo, São Paulo, o seu projeto comunista revolucionário.",
+            "comentario": "Turno de perguntas, sem posição própria explícita. Cita um tweet específico do oponente e fecha com uma pergunta direta.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:25:43"
+          },
+          {
+            "turno": "T10",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:27:28] Não se implementa um projeto comunista no âmbito municipal, né?",
+            "comentario": "Explica o conceito de conflito redistributivo. Dá exemplos da lei dos orgânicos (4%) e da gestão Erundina e fecha resumindo o modelo de governança.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:27:28"
+          },
+          {
+            "turno": "T11",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[0:32:32] eu votei contra o projeto de lei, porque ele não separa uma coisa que é técnica aí",
+            "comentario": "Cobre vários pontos (relatoria, Erundina, orgânicos) com exemplos. Termina no meio de um subponto, sem amarrar tudo.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:32:32"
+          },
+          {
+            "turno": "T12",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:35:54] Primeiro, deputado Kim Kataguiri acabou de mentir.",
+            "comentario": "Cita PLs pelo número e a Fiocruz. Fecha com uma pergunta ligada aos dados.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:35:54"
+          },
+          {
+            "turno": "T13",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:39:03] O projeto de lei não libera nada.",
+            "comentario": "Compara com o procedimento da União Europeia e com o Japão. Fecha resumindo e repetindo o desafio.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:39:03"
+          },
+          {
+            "turno": "T14",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:43:35] Então não é argumento de autoridade, é um uma questão técnica.",
+            "comentario": "Cita a Fiocruz e os ex-ministros. Fecha com uma proposta concreta de lei e a conclusão política.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:43:35"
+          },
+          {
+            "turno": "T15",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:46:45] O PL não lista nenhuma substância.",
+            "comentario": "Responde e faz a pergunta com dados de juros, inflação e PIB. Fecha com uma pergunta ligada ao tema.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:46:45"
+          },
+          {
+            "turno": "T16",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:49:10] Então, a grande desgraça do governo Dilma não foi, não foi gastar demais, foi uma política de ajuste fiscal antipopular tocada por um banqueiro.",
+            "comentario": "Explica o que são preços administrados. Dá números (R$30 bi na educação) e fecha nas consequências do teto.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:49:10"
+          },
+          {
+            "turno": "T17",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[0:53:26] não matou gente durante a pandemia porque durante a pandemia não tinha teto de gastos, né?",
+            "comentario": "Cita o orçamento de guerra e os 94% de despesas obrigatórias. O tempo acaba no meio da frase.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:53:26"
+          },
+          {
+            "turno": "T18",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:57:00] O teto de gasto Temer matou sim.",
+            "comentario": "Cita o SUS (-20 bi) e a PEC 22 dos agentes comunitários. Fecha com uma pergunta direta sobre o voto.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:57:00"
+          },
+          {
+            "turno": "T19",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:00:01] Primeiro, porque não se coloca piso salarial na Constituição, tá?",
+            "comentario": "Usa o exemplo de um município pequeno e a relação de repasses com Brasília. Fecha amarrando à inviabilidade do piso.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:00:01"
+          },
+          {
+            "turno": "T20",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:03:48] o deputado faz demagogia, o deputado vota contra e não propõe alternativa.",
+            "comentario": "Cita o fundo do piso da enfermagem e o custo (2 bi). Fecha retomando a tese.",
+            "debatedor": "jones-manoel",
+            "timestamp": "1:03:48"
+          },
+          {
+            "turno": "T21",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:08:00] Você não conhece minha trajetória, você não conhece meu trabalho.",
+            "comentario": "Explica o que é uma Constituição prolixa e rígida. Cita números de projetos e países com teto de gastos.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:08:00"
+          },
+          {
+            "turno": "T22",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:10:16] você utilizar câmeras como no CSI de São José dos Campos, com reconhecimento facial, inteligência artificial",
+            "comentario": "Apresenta propostas com dados (redução de 70%, Nova York, Bogotá). Fecha com a pergunta.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:10:16"
+          },
+          {
+            "turno": "T23",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:12:48] Esse modelo, por exemplo, é muito mais eficiente suficiente para reduzir o roubo de celular e a criminalidade de furto e roubo do que fazer populismozinho penal",
+            "comentario": "Explica o caso do Piauí (o que é o IMEI, 6 mil celulares recuperados) e fecha contrastando com o aumento de pena.",
+            "debatedor": "jones-manoel",
+            "timestamp": "1:12:48"
+          },
+          {
+            "turno": "T24",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[1:17:47] Não é populismo penal você pegar o que funciona.",
+            "comentario": "Traz vários exemplos (ROMU, caminhão tempestade). Termina no meio de um ponto sobre orçamento.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:17:47"
+          },
+          {
+            "turno": "T25",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[1:21:43] Ou seja, não adianta só repetir e reforçar o discurso de que é só gastar, é só colocar mais dinheiro",
+            "comentario": "Explica inflação por oferta e demanda. Depois se desvia para licenciamento e termina se defendendo, sem fechar a pergunta.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:21:43"
+          },
+          {
+            "turno": "T26",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:27:01] Toda criminologia crítica, todo todo debate consolidado mostra que não há nexo causal entre o aumento de pena e a redução daquele delito.",
+            "comentario": "Cita a lei de crimes hediondos e o Piauí. Fecha com uma pergunta retórica que amarra a tese.",
+            "debatedor": "jones-manoel",
+            "timestamp": "1:27:01"
+          },
+          {
+            "turno": "T27",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": false,
+            "trecho": "[1:30:20] fundamentalmente o Brasil pratica uma taxa de juros criminosa que serve para garantir lucros rentistas",
+            "comentario": "Explica o Boletim Focus, mas ele mesmo admite usar termos técnicos sem explicação (liquidez interbancária, MMT). Fecha com propostas.",
+            "debatedor": "jones-manoel",
+            "timestamp": "1:30:20"
+          },
+          {
+            "turno": "T28",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:35:30] E aí, vamos lá, por que a taxa de juros tá tão alta? Porque o governo não para de gastar, né?",
+            "comentario": "Cita a desoneração de 17 setores e São José dos Campos. Explica o ciclo completo de polícia e fecha o último ponto.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:35:30"
+          },
+          {
+            "turno": "T29",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:38:43] Primeiro, eu defendo que a gente tenha centros de acolhimento para todo mundo.",
+            "comentario": "Proposta detalhada com exemplos (cachorros, casas modulares, Salvador). Explica o Housing First e fecha resumindo.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:38:43"
+          },
+          {
+            "turno": "T30",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:43:37] Reparem que ele nunca diz de onde vai vir um dinheiro, de onde vai vir investimento",
+            "comentario": "Cita a China e o SUAS. Fecha contrapondo as duas posições.",
+            "debatedor": "jones-manoel",
+            "timestamp": "1:43:37"
+          },
+          {
+            "turno": "T31",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:47:01] Então somos contra o novo teto de gastos.",
+            "comentario": "Explica as regras do arcabouço fiscal. Cita greves (INSS, IBAMA) e a Anvisa e fecha com a posição.",
+            "debatedor": "jones-manoel",
+            "timestamp": "1:47:01"
+          },
+          {
+            "turno": "T32",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:52:08] Você sim, eu não vi apresentar nenhuma fonte de financiamento para nenhuma proposta sua.",
+            "comentario": "Cita R$20 bi em caixa e o corte de 5 mil cargos. Fecha devolvendo a cobrança ao oponente.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:52:08"
+          },
+          {
+            "turno": "T33",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:55:40] Então dizer que a gente tá 100 anos governado pela direita é uma piada",
+            "comentario": "Contesta a premissa da pergunta com exemplos (Ambev, OCDE, governos petistas) e fecha com a proposta de seguir boas práticas.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:55:40"
+          },
+          {
+            "turno": "T34",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[2:00:36] Primeiro, capitalismo é modo de produção.",
+            "comentario": "Lista governos e explica as dívidas argentina e grega. Termina adiantando o próximo bloco, sem fechar.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:00:36"
+          },
+          {
+            "turno": "T35",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:04:12] Então acho que a história do movimento comunista é uma história bonita",
+            "comentario": "Exemplos: jornada de 8 horas, Jim Crow. Fecha a tese antes da pergunta provocativa ao oponente.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:04:12"
+          },
+          {
+            "turno": "T36",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[2:09:15] Vamos lá, falar da falsa dicotomia, né?",
+            "comentario": "Cita 40 milhões de informais e o tweet. Mistura vários fios e termina com perguntas, sem amarrar a tese inicial.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:09:15"
+          },
+          {
+            "turno": "T37",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:12:51] Só que esse negócio de dizer que reduz imposto resolve o problema é uma falácia.",
+            "comentario": "Dados de remédios específicos (Lenacapavir, Sofosbuvir). Explica o que é IFA e fecha com uma pergunta ligada à tese.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:12:51"
+          },
+          {
+            "turno": "T38",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:15:57] Então, de fato, não há plano estruturado de investimento em nenhuma área enquanto a gente não cortar gasto",
+            "comentario": "Explica a diferença entre investimento e gasto. Cita a tabela SUS (R$17) e as emendas para a UFMG e fecha retomando a tese.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:15:57"
+          },
+          {
+            "turno": "T39",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[2:20:50] Veja, o deputado ele não respondeu concretamente como ele faria para reduzir essa dependência tecnológica",
+            "comentario": "Explica evergreen e licenciamento compulsório com o caso do Egito. O tempo acaba no meio de uma pergunta.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:20:50"
+          },
+          {
+            "turno": "T40",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:24:33] São Paulo é uma das metrópoles, Jones Manoel, menos densas do mundo.",
+            "comentario": "Dados de densidade e de tempo de deslocamento. Desvia para a acusação sobre ONG, mas fecha com a pergunta.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:24:06"
+          },
+          {
+            "turno": "T41",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:27:05] A gente precisa construir moradia popular no centro.",
+            "comentario": "Dados da Barra Funda e da Cidade Tiradentes e de 60 mil imóveis abandonados. Fecha amarrando à crítica do adensamento.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:27:05"
+          },
+          {
+            "turno": "T42",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[2:31:48] primeiro que mais uma vez tá atacando o espantalho, não é só colocar prédio.",
+            "comentario": "Exemplos do Porto Digital de Recife e de Buenos Aires. Termina num ponto solto sobre patentes.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:31:48"
+          },
+          {
+            "turno": "T43",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:39:04] Kim Kataguiri, porque você está lambuzado, melado na corrupção.",
+            "comentario": "Dados do TCM e das obras sem licitação. Fecha com a acusação ligada aos dados.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:39:04"
+          },
+          {
+            "turno": "T44",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:41:38] Vamos lá, eu mantenho absolutamente tudo que já falei sobre Ricardo Nunes.",
+            "comentario": "Cita processos e a proposta de seguro anticorrupção, justifica o voto útil e fecha com um desafio.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:41:38"
+          },
+          {
+            "turno": "T45",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:44:27] Vamos lá, perceba a incoerência do deputado.",
+            "comentario": "Retoma os dados das obras e do IDEB e fecha com a acusação de incoerência.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:44:27"
+          },
+          {
+            "turno": "T46",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[2:46:33] E a minha candidatura foi sabotada, foi retirada pelo partido",
+            "comentario": "Cita a retirada da candidatura. O resto é ironia, sem fechar o raciocínio.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:46:33"
+          },
+          {
+            "turno": "T47",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:47:36] O MBL está no colo do prefeito mais corrupto da história de São Paulo",
+            "comentario": "Compara com prefeitos anteriores e fecha com a tese.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:47:36"
+          },
+          {
+            "turno": "T48",
+            "tese_explicita": true,
+            "exemplo_concreto": false,
+            "conclusao": false,
+            "linguagem_acessivel": false,
+            "trecho": "[2:48:42] o quem tá votando MBL não tá apoiando o projeto do Ricardo Nunes",
+            "comentario": "Faz perguntas técnicas (licenciamento bifásico, EIA-RIMA) sem explicá-las e sem exemplo. Termina em outro fio.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:48:42"
+          },
+          {
+            "turno": "T49",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:50:58] É, não, deputado, não quero te matar não",
+            "comentario": "Responde rápido e traz dados de crédito agrícola (78%) e mecanização (4%). Fecha com uma pergunta ligada aos dados.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:50:58"
+          },
+          {
+            "turno": "T50",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": false,
+            "trecho": "[2:55:00] e você se negou a responder as três perguntas.",
+            "comentario": "Cita falas atribuídas ao oponente. Menciona licenciamento bifásico sem explicar. O tempo acaba no meio da frase.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:55:00"
+          },
+          {
+            "turno": "T51",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:57:52] Eu me nego a discutir tweet, né?",
+            "comentario": "Remete aos próprios livros, citados pelo nome. Fecha convidando à leitura.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:57:52"
+          },
+          {
+            "turno": "T52",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:59:38] Então acho que que ficou muito claro a incapacidade do deputado de realmente sustentar um projeto",
+            "comentario": "Encerramento com dados (70 milhões endividados) e propostas. Fecha com a avaliação final.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:59:38"
+          },
+          {
+            "turno": "T53",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[3:05:22] acho que a gente viu aqui, né, como o sujeito tá absolutamente descolado da realidade",
+            "comentario": "Resume os temas e usa Burke e a Revolução Francesa. Fecha amarrando à diferença entre conservador e revolucionário.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "3:05:22"
+          }
+        ],
+        "veracidade": [
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:14:44]",
+            "afirmacao": "Em Brumadinho morreram 276 pessoas.",
+            "trecho": "Os números registram a época que só em Brumadinho morreram 276 pessoas.",
+            "veredito": "imprecisa",
+            "comentario": "O número oficial é de 270 mortos (272 contando duas gestantes). No mesmo trecho ele próprio cita 272 e 270."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:14:44]",
+            "afirmacao": "Kim Kataguiri votou contra o PL 2788/2019, que criminalizava o rompimento de barragens por negligência.",
+            "trecho": "Kim Kataguiri votou contra o PL 2788 de 2019, que criminalizava o rompimento de barragens por negligência.",
+            "veredito": "inverificavel",
+            "comentario": "Não consegui confirmar o voto nem o placar (367 a 62). O PL 2788/2019 parece tratar da política de atingidos por barragens, e não exatamente da criminalização. É preciso checar."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:14:44]",
+            "afirmacao": "A Vale foi vendida por apenas 25% do seu valor.",
+            "trecho": "a Vale do Rio Doce foi vendida para iniciativa privada por apenas 25% do seu valor total",
+            "veredito": "inverificavel",
+            "comentario": "A privatização em 1997, no governo FHC, é fato. O percentual depende da metodologia usada para calcular o valor da empresa e é disputado."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:27:28]",
+            "afirmacao": "Lei municipal de São Paulo de 2015 exige merenda 100% orgânica até 2026.",
+            "trecho": "em 2015 foi aprovada uma legislação na Câmara Municipal de São Paulo que diz que 100% do alimento servido para as crianças na merenda tem que ser a base de orgânicos",
+            "veredito": "verdadeira",
+            "comentario": "Lei 16.140/2015 prevê a inclusão gradual de orgânicos até 100% em 2026. O dado de 4% em 2024 não foi checado."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:27:28]",
+            "afirmacao": "Erundina não foi reeleita porque não havia reeleição na época.",
+            "trecho": "Não foi reeleita porque naquela época não tinha reeleição.",
+            "veredito": "verdadeira",
+            "comentario": "A reeleição para o Executivo só foi criada pela EC 16/1997."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:35:54]",
+            "afirmacao": "Kim Kataguiri votou a favor do PL 3729/2021 do licenciamento, criticado por todos os ex-ministros do Meio Ambiente.",
+            "trecho": "O Kim Kataguiri, ele votou a favor da PL 3729/2021, que dispensa o licenciamento ambiental para vários empreendimentos",
+            "veredito": "imprecisa",
+            "comentario": "O projeto é o PL 3729/2004, aprovado na Câmara em 2021. Houve de fato carta de ex-ministros contra ele. O voto individual não foi verificado."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:35:54]",
+            "afirmacao": "O PL do Veneno é o PL 6299 de 2022.",
+            "trecho": "Você votou a favor do PL do Veneno, né, que é o Projeto de Lei número 6299 de 2022",
+            "veredito": "imprecisa",
+            "comentario": "O número correto é PL 6299/2002, aprovado na Câmara em 2022. O voto individual não foi verificado."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:49:10]",
+            "afirmacao": "O desemprego dobrou em 10 meses em 2015.",
+            "trecho": "A taxa de desemprego em 2015 dobrou em 10 meses por causa da política do ajuste fiscal.",
+            "veredito": "imprecisa",
+            "comentario": "O desemprego subiu forte, de cerca de 6,5% para cerca de 9% ao longo de 2015, mas não dobrou nesse período. Só dobrou até 2017."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:57:00]",
+            "afirmacao": "Joaquim Levy ficou cerca de 1 ano no Ministério da Fazenda.",
+            "trecho": "Sim, o Joaquim Levy não passou só 6 meses, ele passou 1 ano.",
+            "veredito": "verdadeira",
+            "comentario": "Levy foi ministro de janeiro a dezembro de 2015."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:57:00]",
+            "afirmacao": "Os juros da dívida pública passaram de R$600 bilhões no ano anterior.",
+            "trecho": "o maior gasto corrente da União é com juros da dívida pública, que ano passado correspondeu a mais de R$600 bilhões",
+            "veredito": "verdadeira",
+            "comentario": "Os juros nominais do setor público em 2023 ficaram em torno de R$700 bilhões."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:58:02]",
+            "afirmacao": "A PEC 22 estabeleceu piso de 2 salários mínimos para agentes comunitários de saúde e de combate às endemias.",
+            "trecho": "sabe que a PEC 22, para agentes comunitários de saúde, de combates à endemia, presta atenção, passasse a ganhar 2 salários mínimos",
+            "veredito": "verdadeira",
+            "comentario": "Virou a EC 120/2022. O voto contrário do Kim Kataguiri não foi verificado."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:03:48]",
+            "afirmacao": "A União destinou cerca de R$7 bilhões para custear o piso da enfermagem.",
+            "trecho": "E aí vai ter um fundo da União no valor de 7 bilhões",
+            "veredito": "verdadeira",
+            "comentario": "Lei 14.581/2023 abriu crédito de cerca de R$7,3 bi como assistência financeira, e não um fundo propriamente dito."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:30:20]",
+            "afirmacao": "O Boletim Focus foi criado no governo FHC.",
+            "trecho": "o FHC criou um negócio chamado Boletim Focus",
+            "veredito": "verdadeira",
+            "comentario": "Criado pelo Banco Central em 1999, no governo FHC."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:04:12]",
+            "afirmacao": "Analfabetos não votavam até 1988.",
+            "trecho": "Voto para analfabeto no Brasil, até 88 analfabeto não votava.",
+            "veredito": "imprecisa",
+            "comentario": "O voto do analfabeto foi garantido pela EC 25/1985. A Constituição de 1988 só o manteve."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:04:12]",
+            "afirmacao": "A jornada de 8 horas foi instituída em 1931.",
+            "trecho": "foi instituída a jornada de trabalho trabalho de 8 horas em 1931",
+            "veredito": "imprecisa",
+            "comentario": "Os decretos que fixaram 8 horas para comércio e indústria são de 1932."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[0:46:45]",
+            "afirmacao": "Com o teto de gastos, a Selic caiu de 14,25% para 6,55%, a inflação de 9,32% para 2,76% e o PIB saiu de -7%.",
+            "trecho": "o juro saiu de 14,25% para 6,55%, a inflação saiu de 9,32% para 2,76%",
+            "veredito": "imprecisa",
+            "comentario": "A Selic foi de 14,25% a 6,5%. O IPCA de 2017 foi 2,95%. O PIB caiu cerca de 3,5% em 2015 e 3,3% em 2016 (cerca de 7% somando os dois anos). Os números estão próximos, mas não exatos."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[0:53:26]",
+            "afirmacao": "Durante a pandemia não havia teto de gastos.",
+            "trecho": "durante a pandemia não tinha teto de gastos",
+            "veredito": "imprecisa",
+            "comentario": "O teto continuou vigente. Os gastos da pandemia ficaram fora dele por créditos extraordinários e pelo 'orçamento de guerra' (EC 106/2020)."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[0:53:26]",
+            "afirmacao": "94% das despesas federais são obrigatórias.",
+            "trecho": "se 94% das nossas despesas são obrigatórias",
+            "veredito": "verdadeira",
+            "comentario": "As estimativas ficam entre 91% e 94% da despesa primária, conforme a metodologia."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[0:17:47]",
+            "afirmacao": "Glauber Braga agrediu uma pessoa dentro da Câmara.",
+            "trecho": "ele agrediu uma pessoa dentro do próprio parlamento",
+            "veredito": "verdadeira",
+            "comentario": "Em abril de 2024, Glauber chutou e expulsou um militante do MBL nas dependências da Câmara."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[0:17:47]",
+            "afirmacao": "Kim Kataguiri foi relator do PL do Licenciamento Ambiental, já aprovado na Câmara.",
+            "trecho": "Eu fui relator do Projeto de Lei do Licenciamento Ambiental.",
+            "veredito": "inverificavel",
+            "comentario": "Ele teve papel em grupo de trabalho sobre o tema em 2019, mas o relator em plenário em 2021 foi outro deputado. Precisa de checagem."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[0:39:03]",
+            "afirmacao": "O Japão usa pelo menos 7 vezes mais agrotóxicos que o Brasil.",
+            "trecho": "pelo menos 7 vezes mais do que a gente utiliza aqui no Brasil",
+            "veredito": "falsa",
+            "comentario": "Por hectare, Japão e Brasil têm uso da mesma ordem de grandeza. Em volume total, o Brasil usa muito mais. A proporção de 7x não se sustenta."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:08:00]",
+            "afirmacao": "Holanda, Suécia, Finlândia e Japão têm teto de gastos há 40 anos.",
+            "trecho": "o modelo de teto de gastos você tem há 40 anos na Holanda, na Suécia, na Finlândia, no Japão",
+            "veredito": "imprecisa",
+            "comentario": "Esses países têm regras de teto de despesa, mas adotadas a partir dos anos 1990 e 2000, não há 40 anos."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:08:00]",
+            "afirmacao": "A Constituição trata do Colégio Pedro II.",
+            "trecho": "o Brasil trata sobre trabalho, sobre política fiscal, sobre o Colégio Dom Pedro II",
+            "veredito": "verdadeira",
+            "comentario": "Art. 242, §2º, da Constituição."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:10:16]",
+            "afirmacao": "O fim da saidinha foi relatado por Derrite.",
+            "trecho": "Um projeto que foi relatado recentemente pelo nosso secretário de Segurança Pública, o Derrite, que é o fim da saidinha dos presídios",
+            "veredito": "verdadeira",
+            "comentario": "Derrite relatou na Câmara o projeto que virou a Lei 14.843/2024."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:17:47]",
+            "afirmacao": "São Paulo é o estado com o menor número de homicídios do país.",
+            "trecho": "é o estado com menor número de homicídios no país inteiro",
+            "veredito": "imprecisa",
+            "comentario": "SP tem a menor taxa por 100 mil habitantes, não o menor número absoluto."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:21:43]",
+            "afirmacao": "Galípolo e os diretores do BC indicados pelo governo Lula votaram para manter e subir a Selic.",
+            "trecho": "que é o Galípolo, votou pra manter e aumentar a taxa de juros do Banco Central, e todos os 4 diretores indicados pelo PT votaram da mesma maneira",
+            "veredito": "verdadeira",
+            "comentario": "As decisões do Copom em 2024, incluindo a alta de setembro, foram unânimes."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:21:43]",
+            "afirmacao": "Na gestão Haddad no MEC, os gastos quadruplicaram e 92% da população não interpreta textos com qualidade.",
+            "trecho": "Os gastos com educação quadruplicaram e ele entregou um país em que 92% da população não é capaz de interpretar um texto com qualidade.",
+            "veredito": "imprecisa",
+            "comentario": "O Inaf aponta cerca de 88% de não proficientes, e o número não se refere ao fim da gestão Haddad. A quadruplicação dos gastos não foi verificada."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:35:30]",
+            "afirmacao": "O Bolsa Família não é gasto obrigatório.",
+            "trecho": "Bolsa Família não é gasto obrigatório não",
+            "veredito": "inverificavel",
+            "comentario": "A classificação é ambígua: o programa já foi tratado como discricionário, e o Tesouro o lista como 'obrigatória com controle de fluxo'."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:55:40]",
+            "afirmacao": "A desoneração da folha setorial começou no governo Dilma.",
+            "trecho": "a desoneração da Folha para o setor doações começou no governo Dilma",
+            "veredito": "verdadeira",
+            "comentario": "Começou com o Plano Brasil Maior, em 2011."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[2:09:15]",
+            "afirmacao": "Há 40 milhões de trabalhadores informais no Brasil.",
+            "trecho": "hoje a gente tem 40 milhões de informais",
+            "veredito": "verdadeira",
+            "comentario": "A PNAD registra cerca de 38 a 40 milhões de informais em 2024."
+          }
+        ],
+        "pertinencia": [
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:14:44",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Por que votou contra o PL 2788/2019, que criminalizava o rompimento de barragens por negligência?",
+            "timestamp_resposta": "0:17:47",
+            "trecho": "Você precisa separar, e esse projeto não separava, o que vai a uma barragem de rejeitos, o que que é uma barragem de mineração, para uma barragem de infraestrutura de hidrelétrica.",
+            "classificacao": "respondeu",
+            "comentario": "Dá um motivo técnico direto para o voto contrário."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:17:47",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "O que acha de, após o EIA-RIMA, 10% virar compensação ambiental e mais de 80% desse dinheiro não ir para compensar os danos ambientais?",
+            "timestamp_resposta": "0:20:37",
+            "trecho": "Vocês viram que o deputado não respondeu a pergunta.",
+            "classificacao": "fugiu",
+            "comentario": "Não opina sobre a compensação ambiental; volta para o tema do PL das barragens."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:20:37",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "A vítima é o empresário ou são as pessoas que perderam tudo nas tragédias?",
+            "timestamp_resposta": "0:22:25",
+            "trecho": "Eu não disse que a culpa é da vítima. Eu não disse que os empresários são coitados no caso de Mariana e de Brumadinho.",
+            "classificacao": "respondeu",
+            "comentario": "Responde diretamente e rejeita a premissa."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:22:25",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "O que é um EIA-RIMA?",
+            "timestamp_resposta": "0:24:02",
+            "trecho": "Gente, como vocês percebem, o deputado, ele está fugindo do assunto. Ele tá puxando um debate sobre licenciamento ambiental",
+            "classificacao": "fugiu",
+            "comentario": "Não define o EIA-RIMA; acusa o oponente de fugir do assunto."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:25:43",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Como implementaria o projeto comunista na Prefeitura de SP (articulação com a Câmara, primeira medida, orçamento)? E me mataria numa revolução?",
+            "timestamp_resposta": "0:27:28",
+            "trecho": "Não se implementa um projeto comunista no âmbito municipal, né?",
+            "classificacao": "parcial",
+            "comentario": "Fala sobre governança participativa e prioridades de orçamento, mas não sobre a articulação na Câmara nem sobre a pergunta da morte."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:32:32",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Como construiria maioria na Câmara (indicações, partidos)? Estaria tudo bem me matar numa revolução?",
+            "timestamp_resposta": "0:35:54",
+            "trecho": "Que ele falou sobre o governo Erundina é mentira, mas me dispenso.",
+            "classificacao": "fugiu",
+            "comentario": "Não trata da articulação nem da pergunta sobre a morte; muda para o PL do Veneno."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:35:54",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Quem está certo sobre o PL do Veneno, você ou a Fiocruz?",
+            "timestamp_resposta": "0:39:03",
+            "trecho": "O projeto de lei não libera nada. O projeto de lei, ele traça um procedimento, né, de uma fase só",
+            "classificacao": "respondeu",
+            "comentario": "Responde e defende o conteúdo do PL."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:39:03",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Cite uma instituição que deixou de avaliar defensivos agrícolas após a aprovação do PL.",
+            "timestamp_resposta": "0:43:35",
+            "trecho": "Vamos lá, qual foi a instituição que disse que o PL do veneno não representava risco à saúde do povo brasileiro?",
+            "classificacao": "fugiu",
+            "comentario": "Não cita nenhuma instituição; responde com outra pergunta."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:43:35",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Qual instituição disse que o PL do Veneno não representava risco à saúde?",
+            "timestamp_resposta": "0:46:45",
+            "trecho": "O PL não lista nenhuma substância. O PL do tal do PL do veneno que você tá colocando não lista nenhuma substância.",
+            "classificacao": "parcial",
+            "comentario": "Contesta a premissa, mas não cita nenhuma instituição, como foi pedido."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:46:45",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Se é contra o teto de gastos, qual política fiscal defende? Defende gasto sem limite?",
+            "timestamp_resposta": "0:49:10",
+            "trecho": "a grande desgraça do governo Dilma não foi, não foi gastar demais, foi uma política de ajuste fiscal antipopular",
+            "classificacao": "parcial",
+            "comentario": "Critica o teto e o ajuste fiscal, mas não apresenta a própria política fiscal."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:49:10",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Mostre outro país com regra fiscal igual ou semelhante ao teto de gastos com status constitucional.",
+            "timestamp_resposta": "1:08:00",
+            "trecho": "Agora, o modelo de teto de gastos você tem há 40 anos na Holanda, na Suécia, na Finlândia, no Japão, né?",
+            "classificacao": "parcial",
+            "comentario": "Não responde na réplica; só responde vários minutos depois, quando cobrado."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:58:02",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Por que votou contra o piso de 2 salários mínimos dos agentes comunitários de saúde?",
+            "timestamp_resposta": "1:00:01",
+            "trecho": "Primeiro, porque não se coloca piso salarial na Constituição, tá?",
+            "classificacao": "respondeu",
+            "comentario": "Explica os motivos diretamente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "1:10:16",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Quais são suas propostas de segurança pública para a cidade de São Paulo?",
+            "timestamp_resposta": "1:12:48",
+            "trecho": "O Piauí, ele adotou uma política bem básica. Todo celular tem um IMEI, que é chamado de chassi do celular.",
+            "classificacao": "respondeu",
+            "comentario": "Antes volta ao tema anterior, mas depois apresenta uma proposta concreta."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:21:17",
+            "quem_perguntou": "Chat (William Silveira)",
+            "pergunta": "Explique a teoria de que o Estado não precisa de impostos por emitir moeda e de que emitir moeda não causa inflação.",
+            "timestamp_resposta": "1:21:43",
+            "trecho": "A partir do momento que você imprime mais dinheiro, que tem mais dinheiro circulando no mercado, quanto mais tem uma mercadoria no mercado.",
+            "classificacao": "respondeu",
+            "comentario": "Responde no início da fala e depois se desvia para outros temas."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:27:01",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Mostre um estudo de que aumentar a pena reduz roubos e furtos.",
+            "timestamp_resposta": "1:35:30",
+            "trecho": "o aumento de pena é sempre casado com uma medida para você aumentar a resolução dos crimes.",
+            "classificacao": "parcial",
+            "comentario": "Fala do tema, mas não apresenta o estudo pedido."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "1:30:01",
+            "quem_perguntou": "Chat (Pablo Queiroz)",
+            "pergunta": "Como diz que a inflação não é impactada pelo teto de gastos, se a confiança no teto fez os juros caírem?",
+            "timestamp_resposta": "1:30:20",
+            "trecho": "Então, isso não é verdade, está incorreto. Vamos lá, o FHC criou um negócio chamado Boletim Focus.",
+            "classificacao": "respondeu",
+            "comentario": "Responde diretamente com sua explicação sobre os juros."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:38:20",
+            "quem_perguntou": "Chat (Bruno Cabriari)",
+            "pergunta": "Qual a sua proposta para acolher as pessoas em situação de rua?",
+            "timestamp_resposta": "1:38:43",
+            "trecho": "Primeiro, eu defendo que a gente tenha centros de acolhimento para todo mundo.",
+            "classificacao": "respondeu",
+            "comentario": "Apresenta propostas detalhadas."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:43:37",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Como fazer busca ativa e acolhimento sem aparelhos públicos? De onde vem o dinheiro?",
+            "timestamp_resposta": "1:52:08",
+            "trecho": "Primeiro, que a gente tem 20 bilhões em caixa na prefeitura",
+            "classificacao": "respondeu",
+            "comentario": "Indica fontes de recursos (dinheiro em caixa e corte de cargos)."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "1:46:47",
+            "quem_perguntou": "Chat (Suzana de Oliveira Nunes)",
+            "pergunta": "Qual sua opinião sobre as greves do funcionalismo federal em 2024 e a reação do governo Lula?",
+            "timestamp_resposta": "1:46:47",
+            "trecho": "E o governo tá sendo repressivo, inclusive chegou a cortar aceitar o ponto dos grevistas.",
+            "classificacao": "respondeu",
+            "comentario": "Opina diretamente sobre as greves e sobre a reação do governo."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:55:28",
+            "quem_perguntou": "Chat (Luiz Araújo)",
+            "pergunta": "Se o capitalismo é melhor, por que não resolvemos desemprego e fome com a direita no poder há mais de 100 anos?",
+            "timestamp_resposta": "1:55:40",
+            "trecho": "Aí você parte da falsa premissa de que a maior parte das pessoas eleitas são de direita mais de 100 anos, né?",
+            "classificacao": "respondeu",
+            "comentario": "Contesta a premissa e explica os problemas pelo patrimonialismo."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:03:41",
+            "quem_perguntou": "Chat (Alta Linguagem)",
+            "pergunta": "Por que os comunistas ignoram a bibliografia anticomunista? O comunismo virou nicho de mercado para ganhar dinheiro?",
+            "timestamp_resposta": "2:04:12",
+            "trecho": "o Raymond Aron é um bom autor, conservador e tal, mas é um autor qualificado que vale a pena ser lido.",
+            "classificacao": "parcial",
+            "comentario": "Fala da bibliografia, mas não responde se o comunismo virou nicho de mercado."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:04:12",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Defende a redução da jornada de trabalho?",
+            "timestamp_resposta": "2:09:15",
+            "trecho": "primeiro que essa regulamentação na prática não teria efeito, porque hoje a gente tem 40 milhões de informais",
+            "classificacao": "respondeu",
+            "comentario": "Diz por que é contra a medida."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:09:15",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Estaria tudo bem me matar numa revolução? Defende me mandar para campo de trabalho forçado?",
+            "timestamp_resposta": "2:12:51",
+            "trecho": "Eu vou responder na réplica essa sua provocaçãozinha, mas vamos debater o que interessa, né?",
+            "classificacao": "fugiu",
+            "comentario": "Adia a resposta e muda de assunto."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:12:51",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Qual sua proposta para superar a dependência científica e técnica em fármacos e aumentar a produção de IFAs no Brasil?",
+            "timestamp_resposta": "2:15:57",
+            "trecho": "Minha proposta é o seguinte: a gente começa com a reestruturação do orçamento. Não existe como a gente fazer investimento público se a gente não cortar gasto",
+            "classificacao": "parcial",
+            "comentario": "Fala de orçamento, tabela SUS e prevenção, mas não diz nada concreto sobre produção de fármacos ou IFAs."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:24:33",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Qual sua opinião sobre plano diretor, adensamento e degradação do centro de São Paulo?",
+            "timestamp_resposta": "2:27:05",
+            "trecho": "A gente precisa construir moradia popular no centro. A gente precisa fazer com que o centro não seja só um lugar de pessoas ricas.",
+            "classificacao": "parcial",
+            "comentario": "Responde só depois de um longo desvio sobre patentes."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:39:04",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Por que apoia Ricardo Nunes, a quem acusou de corrupção?",
+            "timestamp_resposta": "2:41:38",
+            "trecho": "Agora, vou fazer voto útil nele sim, contra Guilherme Boulos",
+            "classificacao": "respondeu",
+            "comentario": "Mantém as críticas e justifica o apoio pelo voto útil."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:41:38",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Cite um caso de corrupção ou indiciamento contra mim ou contra o MBL.",
+            "timestamp_resposta": "2:44:27",
+            "trecho": "Você acabou de justificar se lambuzar em corrupção.",
+            "classificacao": "fugiu",
+            "comentario": "Não cita nenhum caso; repete a acusação sobre o apoio a Nunes."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:48:42",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "O que é EIA-RIMA? Defende licenciamento por adesão e bifásico? Qual sua proposta de plano diretor? Me mataria ou me mandaria para campo de trabalho forçado?",
+            "timestamp_resposta": "2:50:58",
+            "trecho": "É, não, deputado, não quero te matar não",
+            "classificacao": "parcial",
+            "comentario": "Responde só à pergunta sobre matar; ignora licenciamento e plano diretor e se recusa a comentar os tweets."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:50:58",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Como desconcentrar o crédito agrícola e garantir crédito e mecanização à pequena e média propriedade?",
+            "timestamp_resposta": "2:55:00",
+            "trecho": "Lembrando que a pergunta é minha, né, Jones Manoel? Nesse bloco não é você que faz pergunta",
+            "classificacao": "fugiu",
+            "comentario": "Não responde e se apoia na regra do bloco."
+          }
+        ],
+        "argumentacao": [
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:22:25",
+            "tipo": "ad_hominem",
+            "trecho": "Porque se você não sabe o que que é um EIA-RIMA, como é que eu vou debater com você?",
+            "comentario": "Põe em dúvida a competência do oponente em vez de responder à crítica sobre o voto no PL."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:32:32",
+            "tipo": "ad_hominem",
+            "trecho": "que o Jones Manoel não entende porque não tem conhecimento, porque ele não sabe nem o que que é um estudo de impacto ambiental",
+            "comentario": "Usa a suposta ignorância do oponente como argumento."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:32:32",
+            "tipo": "generalizacao_apressada",
+            "trecho": "e não tem ninguém falando bem, ninguém lembrando de Erundina",
+            "comentario": "Tira uma conclusão sobre toda a periferia a partir das próprias visitas a alguns bairros."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:46:45",
+            "tipo": "espantalho",
+            "trecho": "Então quer dizer, a gente abre mão completamente da nossa soberania nacional, das nossas instituições, do nosso Congresso Nacional",
+            "comentario": "Transforma a proposta de seguir a lista de agrotóxicos da UE em abrir mão da soberania."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:53:26",
+            "tipo": "espantalho",
+            "trecho": "E toda a culpa da crise foram 6 meses de Joaquim Levy",
+            "comentario": "O oponente citou o ajuste fiscal junto com os efeitos da Lava Jato, não uma causa única."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:17:47",
+            "tipo": "ad_hominem",
+            "trecho": "olha, você claramente nunca visitou um presídio, nunca conversou com um presidiário.",
+            "comentario": "Ataca a experiência pessoal do oponente antes de tratar do argumento sobre o aumento de penas."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:52:08",
+            "tipo": "ad_hominem",
+            "trecho": "eu sinto que eu tô vendo uma criança comer areia no parquinho",
+            "comentario": "Ridiculariza o oponente em vez de rebater a comparação com a política econômica do PT."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:52:08",
+            "tipo": "espantalho",
+            "trecho": "não, é só baixar baixar a taxa de juros, é só dar calote, é só fazer revisão da dívida pública que a gente vai solucionar os problemas",
+            "comentario": "Atribui ao oponente a defesa de calote, que ele não propôs."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:09:15",
+            "tipo": "espantalho",
+            "trecho": "Você defende então campo de concentração?",
+            "comentario": "A frase citada fala em trabalho forçado; a pergunta a transforma em campo de concentração."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:41:38",
+            "tipo": "whataboutism",
+            "trecho": "com sujeito que tem o apoio do PT, que organizou o maior maior escândalo de corrupção da história do país",
+            "comentario": "Responde à crítica sobre o apoio a Nunes apontando a corrupção do outro lado."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:46:33",
+            "tipo": "ad_hominem",
+            "trecho": "E é você que tá lá incomodando o sistema, fazendo vídeo no YouTube, vivendo de doação apoiem.",
+            "comentario": "Ataca a forma como o oponente vive e trabalha em vez de responder sobre coerência."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "3:05:22",
+            "tipo": "ad_hominem",
+            "trecho": "como o sujeito tá absolutamente descolado da realidade e tem uma grande autoestima",
+            "comentario": "Desqualifica a pessoa do oponente no encerramento."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:14:44",
+            "tipo": "ad_hominem",
+            "trecho": "O movimento dele, o MBL, é basicamente o movimento de playboy.",
+            "comentario": "Rotula o grupo do oponente em vez de discutir as ideias."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:14:44",
+            "tipo": "falso_dilema",
+            "trecho": "Porque o ataque à Glauber é fundamentalmente isso. Isso, é defender o Arthur Lira",
+            "comentario": "Trata criticar Glauber como se fosse automaticamente defender Lira."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:20:37",
+            "tipo": "espantalho",
+            "trecho": "270 pessoas, mais de 270 pessoas foram mortas em Brumadinho, e o deputado tá com pena de empresário.",
+            "comentario": "O 'achaque' citado pelo oponente era sobre compensação ambiental, não sobre Brumadinho."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:35:54",
+            "tipo": "apelo_a_autoridade",
+            "trecho": "quem tá certo é você ou é a Fiocruz?",
+            "comentario": "Põe a instituição contra a pessoa em vez de discutir o conteúdo do PL."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:43:35",
+            "tipo": "apelo_a_autoridade",
+            "trecho": "Todos os ministros estão errados?",
+            "comentario": "Usa a posição de ex-ministros como prova, sem o argumento deles."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:58:02",
+            "tipo": "ad_hominem",
+            "trecho": "Veja, o deputado Kim Kataguiri, ele é um mentiroso",
+            "comentario": "Abre a pergunta atacando o caráter do oponente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "1:06:47",
+            "tipo": "ad_hominem",
+            "trecho": "E aí, continuando com deputado que não trabalha",
+            "comentario": "Ataque pessoal no lugar de argumento."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "1:27:01",
+            "tipo": "ad_hominem",
+            "trecho": "Ele não tá preocupado com você não ter o celular roubado, ele tá preocupado com fazer graça.",
+            "comentario": "Ataca a motivação do oponente em vez da proposta."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "1:43:37",
+            "tipo": "ad_hominem",
+            "trecho": "Vai vai contratar o quê, ONG privada do MBL para desviar dinheiro?",
+            "comentario": "Insinua corrupção do grupo do oponente sem apresentar base."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:04:12",
+            "tipo": "falso_dilema",
+            "trecho": "Deputado, você é igual Marcos Feliciano, que quer que o trabalhador trabalhe até exaustão e morra trabalhar, ou defende a redução da jornada de trabalho?",
+            "comentario": "Oferece só duas opções extremas."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:39:04",
+            "tipo": "ad_hominem",
+            "trecho": "Kim Kataguiri, porque você está lambuzado, melado na corrupção.",
+            "comentario": "Atribui corrupção à pessoa por apoiar um candidato."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:47:36",
+            "tipo": "ad_hominem",
+            "trecho": "Agora tá pagando de coitadinho, tá pagando de vítima pra justificar.",
+            "comentario": "Zomba da postura do oponente em vez de responder ao que ele disse."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:50:58",
+            "tipo": "espantalho",
+            "trecho": "Tu tá numa lógica meio que, ah, eles roubaram, meu lado pode roubar também.",
+            "comentario": "O oponente disse que mantém as críticas a Nunes; não defendeu que o próprio lado pode roubar."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:50:58",
+            "tipo": "desvio_de_assunto",
+            "trecho": "Você quer falar de Twitter? O Twitter tá fora do ar, o Xandão já resolveu.",
+            "comentario": "Deixa de lado as perguntas feitas (tweets, EIA-RIMA, plano diretor) e passa para a questão agrária."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "3:00:20",
+            "tipo": "whataboutism",
+            "trecho": "O que eu acho engraçado, porque o deputado ficava postando foto armado com os irmãos do Bolsonaro",
+            "comentario": "Responde à crítica sobre violência revolucionária apontando a conduta do oponente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "3:00:20",
+            "tipo": "ad_hominem",
+            "trecho": "Então é um sujeito que já defendeu tudo que não presta que você imaginar",
+            "comentario": "Desqualificação genérica da pessoa no encerramento."
+          }
+        ],
+        "engajamento": [
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:14:44",
+            "argumento_do_oponente": "Kim Kataguiri votou contra o PL 2788/2019, que criminalizava rompimento de barragens por negligência.",
+            "timestamp_resposta": "0:17:47",
+            "trecho": "Você precisa separar, e esse projeto não separava, o que vai a uma barragem de rejeitos, o que que é uma barragem de mineração, para uma barragem de infraestrutura de hidrelétrica.",
+            "classificacao": "rebateu",
+            "comentario": "Explica o motivo técnico do voto e cita seu relatório de licenciamento."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:35:54",
+            "argumento_do_oponente": "PL do Veneno libera agrotóxicos cancerígenos, segundo a Fiocruz.",
+            "timestamp_resposta": "0:39:03",
+            "trecho": "O projeto de lei não libera nada. O projeto de lei, ele traça um procedimento",
+            "classificacao": "rebateu",
+            "comentario": "Contesta o conteúdo do PL (procedimento, não lista substâncias) e lança um desafio."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:49:10",
+            "argumento_do_oponente": "Teto de gastos tirou recursos da saúde e matou gente na pandemia.",
+            "timestamp_resposta": "0:53:26",
+            "trecho": "não matou gente durante a pandemia porque durante a pandemia não tinha teto de gastos",
+            "classificacao": "rebateu",
+            "comentario": "Contra-argumento factual (orçamento de guerra) e diz que o teto não impedia aumento real com remanejamento."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:49:10",
+            "argumento_do_oponente": "Queda da inflação não se deve ao teto: um terço são preços administrados e um terço são preços sensíveis ao câmbio.",
+            "timestamp_resposta": "0:49:10",
+            "trecho": "um terço da inflação no Brasil são preços administrados",
+            "classificacao": "ignorou",
+            "comentario": "Na réplica, não trata da composição da inflação."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:57:00",
+            "argumento_do_oponente": "O maior gasto corrente da União são os juros da dívida (mais de R$600 bi), tema que o deputado não aborda.",
+            "timestamp_resposta": "1:52:08",
+            "trecho": "você pegou emprestado, você precisa pagar",
+            "classificacao": "parcial",
+            "comentario": "Diz que juros altos vêm dos gastos e que dívida tem de ser paga, mas não discute o peso dos juros no orçamento."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:58:02",
+            "argumento_do_oponente": "Votou contra o piso de 2 salários mínimos para agentes comunitários de saúde.",
+            "timestamp_resposta": "1:00:01",
+            "trecho": "Primeiro, porque não se coloca piso salarial na Constituição",
+            "classificacao": "rebateu",
+            "comentario": "Dá razões: rigidez constitucional e custo transferido aos municípios."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:12:48",
+            "argumento_do_oponente": "Aumentar pena não reduz crime; o modelo do Piauí (rastreio por IMEI) é mais eficaz.",
+            "timestamp_resposta": "1:17:47",
+            "trecho": "de que adianta você pegar o receptador se o receptador no final das contas nunca vai pra cadeia?",
+            "classificacao": "rebateu",
+            "comentario": "Responde com o argumento da conversão da pena e compara com os resultados das câmeras; abre com um ataque pessoal."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:43:37",
+            "argumento_do_oponente": "O deputado nunca diz de onde vem o dinheiro para suas propostas sociais.",
+            "timestamp_resposta": "1:52:08",
+            "trecho": "a gente tem 20 bilhões em caixa na prefeitura",
+            "classificacao": "rebateu",
+            "comentario": "Aponta fontes concretas: caixa da prefeitura e corte de 5 mil cargos."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:00:36",
+            "argumento_do_oponente": "Comparar a dívida brasileira com a da Argentina e da Grécia é erro, pois o perfil da dívida é diferente.",
+            "timestamp_resposta": "2:09:15",
+            "trecho": "Eu não disse que o perfil da dívida era igual.",
+            "classificacao": "rebateu",
+            "comentario": "Esclarece que comparava a saúde fiscal, não o perfil da dívida."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:12:51",
+            "argumento_do_oponente": "Pergunta sobre como superar a dependência tecnológica em fármacos (IFAs, déficit comercial da saúde).",
+            "timestamp_resposta": "2:15:57",
+            "trecho": "Não existe como a gente fazer investimento público se a gente não cortar gasto",
+            "classificacao": "parcial",
+            "comentario": "Fala de corte de gastos, tabela SUS e emendas, mas não trata da dependência tecnológica nem de patentes."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:39:04",
+            "argumento_do_oponente": "Deputado acusou Ricardo Nunes de corrupção, mas o apoia.",
+            "timestamp_resposta": "2:41:38",
+            "trecho": "Agora, vou fazer voto útil nele sim, contra Guilherme Boulos",
+            "classificacao": "rebateu",
+            "comentario": "Reafirma as críticas, justifica com o voto útil e desafia o oponente a citar um indiciamento."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:27:05",
+            "argumento_do_oponente": "Adensamento é só construir prédio caro e não muda o deslocamento dos pobres.",
+            "timestamp_resposta": "2:31:48",
+            "trecho": "não é só colocar prédio",
+            "classificacao": "rebateu",
+            "comentario": "Apresenta propostas: porto digital, uso misto e habitação popular no centro."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:12:22",
+            "argumento_do_oponente": "Glauber Braga tem produtividade legislativa nula nos rankings.",
+            "timestamp_resposta": "0:14:44",
+            "trecho": "Mas o deputado se doeu e defendeu Arthur Lira",
+            "classificacao": "distorceu",
+            "comentario": "Transforma a crítica à produtividade em defesa de Lira, sem tratar dos números."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:17:47",
+            "argumento_do_oponente": "80% da compensação ambiental não vai para o meio ambiente e é usada para achacar empresários.",
+            "timestamp_resposta": "0:20:37",
+            "trecho": "o deputado tá com pena de empresário",
+            "classificacao": "distorceu",
+            "comentario": "Liga o 'achaque' a Brumadinho, coisa que o oponente nega, e não responde sobre a compensação."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:25:43",
+            "argumento_do_oponente": "Como implementaria o projeto e formaria maioria na Câmara Municipal.",
+            "timestamp_resposta": "0:27:28",
+            "trecho": "Não se implementa um projeto comunista no âmbito municipal",
+            "classificacao": "parcial",
+            "comentario": "Corrige a premissa e fala de governança participativa, mas não diz como formaria maioria."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:25:43",
+            "argumento_do_oponente": "Tweets defendendo trabalho forçado para liberais e mortes na revolução.",
+            "timestamp_resposta": "2:50:58",
+            "trecho": "Veja, eu me recuso a comentar tweet assim, essas montagens que tu tá fazendo, esses negócios.",
+            "classificacao": "parcial",
+            "comentario": "Diz que não quer matar o oponente e recomenda seus livros, mas não comenta o conteúdo das falas atribuídas."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:32:32",
+            "argumento_do_oponente": "Planos diretores da gestão Erundina empurraram os pobres para a periferia.",
+            "timestamp_resposta": "0:35:54",
+            "trecho": "Que ele falou sobre o governo Erundina é mentira, mas me dispenso.",
+            "classificacao": "ignorou",
+            "comentario": "Chama de mentira e se recusa a comentar."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:32:32",
+            "argumento_do_oponente": "Orgânicos têm produtividade menor e aumentariam o desmatamento.",
+            "timestamp_resposta": "0:35:54",
+            "trecho": "o grau de produtividade depende basicamente da escala de produção, do acesso a crédito",
+            "classificacao": "rebateu",
+            "comentario": "Responde com contra-argumento sobre escala e crédito."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:39:03",
+            "argumento_do_oponente": "O PL é procedimental, igual ao da UE; desafio a citar uma instituição que deixou de avaliar.",
+            "timestamp_resposta": "0:43:35",
+            "trecho": "a questão da União Europeia, dos Estados Unidos, sobre consumo de agrotóxicos não é questão de burocracia, de procedimento",
+            "classificacao": "parcial",
+            "comentario": "Defende o uso da Fiocruz como fonte, mas não responde ao desafio nem ao caráter procedimental do PL."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:46:45",
+            "argumento_do_oponente": "Com o teto de gastos, juros e inflação caíram e o PIB voltou a crescer.",
+            "timestamp_resposta": "0:49:10",
+            "trecho": "um terço da inflação no Brasil são preços administrados",
+            "classificacao": "rebateu",
+            "comentario": "Atribui a crise a outras causas e contesta a relação entre teto e inflação."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "1:00:01",
+            "argumento_do_oponente": "Piso nacional na Constituição quebra municípios pequenos sem repasse.",
+            "timestamp_resposta": "1:03:48",
+            "trecho": "para aprovar o piso da enfermagem se criou um fundo para ter uma despesa",
+            "classificacao": "rebateu",
+            "comentario": "Propõe um fundo federal como alternativa e estima o custo."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "1:10:16",
+            "argumento_do_oponente": "Câmeras com IA reduziram o crime em 70% em São José dos Campos; aumento de penas.",
+            "timestamp_resposta": "1:12:48",
+            "trecho": "Mas vamos lá, aumentar a pena reduz o crime?",
+            "classificacao": "parcial",
+            "comentario": "Responde só sobre o aumento de pena e não comenta as câmeras."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:15:57",
+            "argumento_do_oponente": "Déficit da tabela SUS é suprido pelo atendimento privado dos hospitais.",
+            "timestamp_resposta": "2:15:57",
+            "trecho": "Muito desse déficit é suprido, sabe pelo quê? Pelo atendimento privado",
+            "classificacao": "ignorou",
+            "comentario": "Na réplica, trata só de patentes."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:48:42",
+            "argumento_do_oponente": "Perguntas sobre EIA-RIMA, licenciamento por adesão e compromisso e licenciamento bifásico.",
+            "timestamp_resposta": "2:50:58",
+            "trecho": "Vamos lá, gente, como vocês percebem, o deputado, ele tá desesperado.",
+            "classificacao": "ignorou",
+            "comentario": "Muda para crédito agrícola sem tratar de licenciamento."
+          }
+        ],
+        "civilidade": [
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:14:44]",
+            "tipo": "deboche",
+            "trecho": "eu não disse que o deputado era playboy. Ele se doeu.",
+            "comentario": "Zomba da reação do oponente em vez de discutir o ponto."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:27:28]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "combatendo todas as roubalheiras do Ricardo Jones Manoel, que o Kim Kataguiri é cúmplice, já que apoia ele",
+            "comentario": "Chama o oponente de cúmplice de corrupção só porque ele apoia o candidato. O nome de terceiro aparece trocado pela transcrição, mas isso não muda a acusação."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:58:02]",
+            "tipo": "chamar_de_mentiroso",
+            "trecho": "o deputado Kim Kataguiri, ele é um mentiroso",
+            "comentario": "Põe no oponente o rótulo de mentiroso. O voto citado em seguida não mostra uma mentira concreta."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:03:48]",
+            "tipo": "xingamento",
+            "trecho": "aqueles tabacudos do MBL",
+            "comentario": "Ofende o grupo político do oponente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:06:47]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "É óbvio que não, porque só conversa com os empresários, só responde a interesse de empresário.",
+            "comentario": "Atribui má-fé ao oponente sem apresentar base."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:06:47]",
+            "tipo": "deboche",
+            "trecho": "E aí, continuando com deputado que não trabalha",
+            "comentario": "Ridiculariza o oponente como alguém que não trabalha."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:12:48]",
+            "tipo": "deboche",
+            "trecho": "Isso é demagogiazinha de quem não tem proposta.",
+            "comentario": "Usa o diminutivo para desqualificar a proposta, em tom de zombaria."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:27:01]",
+            "tipo": "palavrao",
+            "trecho": "não tem porra nenhuma que mostre que aumentar 4 anos pena",
+            "comentario": "Palavrão dirigido ao argumento do oponente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:27:01]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "Ele não tá preocupado com você não ter o celular roubado, ele tá preocupado com fazer graça.",
+            "comentario": "Atribui má intenção ao oponente sem apresentar base."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:43:37]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "Vai vai contratar o quê, ONG privada do MBL para desviar dinheiro?",
+            "comentario": "Insinua desvio de dinheiro pelas ONGs do grupo do oponente sem apresentar base."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:43:37]",
+            "tipo": "deboche",
+            "trecho": "tudo besteira, entendeu absolutamente nada de política fiscal",
+            "comentario": "Descarta e ridiculariza a fala do oponente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:00:36]",
+            "tipo": "deboche",
+            "trecho": "deputado, você passou uma vergonha aqui, né?",
+            "comentario": "Ridiculariza o oponente. Mais adiante, no mesmo trecho, diz ainda \"festival de ignorância econômica\"."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:20:50]",
+            "tipo": "deboche",
+            "trecho": "provavelmente a equipe dele apresentou e ele nem leu",
+            "comentario": "Diz, por suposição, que o oponente não leu o próprio projeto, para desqualificá-lo."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:34:55]",
+            "tipo": "palavrao",
+            "trecho": "No debate ficou claro que o deputado não entende porra nenhuma.",
+            "comentario": "Palavrão dirigido ao oponente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:39:04]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "Kim Kataguiri, porque você está lambuzado, melado na corrupção.",
+            "comentario": "Acusa o oponente de corrupção pessoal só por apoiar um candidato. Repete a acusação em [2:44:27] e no encerramento."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:47:36]",
+            "tipo": "deboche",
+            "trecho": "Agora tá pagando de coitadinho, tá pagando de vítima pra justificar.",
+            "comentario": "Ridiculariza a postura do oponente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:50:58]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "essas montagens que tu tá fazendo",
+            "comentario": "Acusa o oponente de fabricar prints, sem apresentar base."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[3:00:20]",
+            "tipo": "deboche",
+            "trecho": "Trazendo uns negócios patético, ridículo.",
+            "comentario": "Ridiculariza os argumentos do oponente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[3:00:20]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "Ficava fazendo gracinha quando Marielle foi assassinada",
+            "comentario": "Acusação grave contra o oponente, sem apresentar base."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[3:00:20]",
+            "tipo": "xingamento",
+            "trecho": "é um sujeito que já defendeu tudo que não presta",
+            "comentario": "Desqualifica o oponente de forma ofensiva e genérica."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[3:00:20]",
+            "tipo": "palavrao",
+            "trecho": "Então, porra, deputado, é um dia realmente muito triste pra você.",
+            "comentario": "Palavrão dirigido ao oponente, junto com zombaria."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:08:00]",
+            "tipo": "deboche",
+            "trecho": "Coitado, se eu for limitar pra comunista aqui, você tá lascado, porque sequer consegue eleger gente direito",
+            "comentario": "Ridiculariza o campo político do oponente."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:21:43]",
+            "tipo": "deboche",
+            "trecho": "que o Jones Manoel aprendeu hoje o que que é um EARRIMA",
+            "comentario": "Zomba do suposto desconhecimento do oponente."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:52:08]",
+            "tipo": "deboche",
+            "trecho": "eu sinto que eu tô vendo uma criança comer areia no parquinho",
+            "comentario": "Compara o oponente a uma criança para ridicularizá-lo. Diz ainda que a opinião dele é \"caricata\"."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[2:25:20]",
+            "tipo": "deboche",
+            "trecho": "Você me desmascarou, Jones Manoel, me desculpe. Eu realmente devo me submeter à sua supremacia.",
+            "comentario": "Sarcasmo para ridicularizar a correção feita pelo oponente."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[2:46:33]",
+            "tipo": "palavrao",
+            "trecho": "Porra, que maravilha, hein?",
+            "comentario": "Palavrão no meio da zombaria dirigida ao oponente."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[2:46:33]",
+            "tipo": "deboche",
+            "trecho": "fazendo vídeo no YouTube, vivendo de doação apoiem",
+            "comentario": "Ridiculariza a atividade e a fonte de renda do oponente em vez de responder."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[2:55:00]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "já defendeu arrastar ministro do Supremo Tribunal Federal pelo cabelo também, né?",
+            "comentario": "Acusação sem prova apresentada. O próprio debatedor admite: \"salvo engano\"."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[3:05:22]",
+            "tipo": "deboche",
+            "trecho": "Coitado, depois ele vai sair dessa porta, vai ver a realidade.",
+            "comentario": "Ridiculariza o oponente no encerramento."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[3:05:22]",
+            "tipo": "deboche",
+            "trecho": "Coitado, ele não sabe nem a página",
+            "comentario": "Zomba da suposta incapacidade do oponente."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[3:05:22]",
+            "tipo": "deboche",
+            "trecho": "graças a Deus que não tem representatividade",
+            "comentario": "Ridiculariza a irrelevância eleitoral do oponente e do partido dele."
+          }
+        ]
+      }
+    },
+    {
+      "rotulos": {
+        "Debatedor 1": "jones-manoel",
+        "Debatedor 2": "kim-kataguiri"
+      },
+      "categorias": {
+        "retorica": [
+          {
+            "turno": "T01",
+            "tese_explicita": true,
+            "exemplo_concreto": false,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Quero demonstrar aqui que o Jones Manoel não tem a capacidade de debater políticas públicas concretas",
+            "comentario": "Abertura com objetivo claro; cita países de referência só de forma genérica, sem dados.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:04:28"
+          },
+          {
+            "turno": "T02",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "E tá muito claro que o capitalismo, Vilela e Kim Kataguiri, não tem soluções para esses problemas, né?",
+            "comentario": "Tese clara, com dado de focos de incêndio; o turno termina em temas paralelos (Líbano, Glauber), sem voltar à tese.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:07:05"
+          },
+          {
+            "turno": "T03",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "falar que Glauber Braga é o melhor deputado do Brasil é uma piada",
+            "comentario": "Rebate três pontos com exemplos (origem familiar, ranking Congresso em Foco); fecha o último ponto sem amarrar o conjunto.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:12:22"
+          },
+          {
+            "turno": "T04",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Kim Kataguiri votou contra o PL 2788 de 2019, que criminalizava o rompimento de barragens por negligência.",
+            "comentario": "Pergunta com tese clara, dados de Brumadinho e da votação, e fechamento ligado à tese.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:14:44"
+          },
+          {
+            "turno": "T05",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": false,
+            "trecho": "Você precisa separar, e esse projeto não separava, o que vai a uma barragem de rejeitos",
+            "comentario": "Justifica o voto com distinção técnica; termina mudando para pergunta sobre EIA-RIMA, sigla não explicada.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:17:47"
+          },
+          {
+            "turno": "T06",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "O deputado, ele votou para proteger os empresários.",
+            "comentario": "Tese direta, usa as mortes em Brumadinho e fecha com pergunta ligada à tese.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:20:37"
+          },
+          {
+            "turno": "T07",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": false,
+            "trecho": "Eu não disse que os empresários são coitados no caso de Mariana e de Brumadinho.",
+            "comentario": "Esclarece a própria posição com exemplos de uso da compensação; termina numa série de perguntas sobre EIA-RIMA sem explicar a sigla.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:22:25"
+          },
+          {
+            "turno": "T08",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Então quem tá fugindo do debate é você",
+            "comentario": "Retoma a votação (62 deputados contra) e fecha cobrando a explicação do voto.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:24:02"
+          },
+          {
+            "turno": "T09",
+            "tese_explicita": false,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "Como você vai articular os seus projetos dentro da Câmara dos Vereadores?",
+            "comentario": "Turno de perguntas sem posição própria declarada; cita supostas postagens do oponente; termina em pergunta.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:25:43"
+          },
+          {
+            "turno": "T10",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Não se implementa um projeto comunista no âmbito municipal, né?",
+            "comentario": "Tese clara, com exemplos (merenda orgânica 4%, gestão Erundina) e resumo final; explica 'conflito redistributivo'.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:27:28"
+          },
+          {
+            "turno": "T11",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "Mas vou repetir, porque não separava a barragem feita de mineração com a barragem feita para hidrelétricas.",
+            "comentario": "Responde vários pontos em sequência, com exemplos; termina no tema dos pesticidas sem amarrar o conjunto.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:32:32"
+          },
+          {
+            "turno": "T12",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "O deputado Kim Kataguiri foi e votou a favor junto com a bancada ruralista e mente sobre a produção de orgânicos.",
+            "comentario": "Cita PLs pelo número e a Fiocruz; fecha ligando o voto à saúde. 'Composição orgânica do capital' aparece sem explicação.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:35:54"
+          },
+          {
+            "turno": "T13",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "O projeto de lei não libera nada.",
+            "comentario": "Tese clara, usa procedimento da UE e o caso do Japão, e fecha retomando o desafio.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:39:03"
+          },
+          {
+            "turno": "T14",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Não sei se vocês repararam, quando eu citei a Fiocruz, não é argumento de autoridade, né?",
+            "comentario": "Defende a citação com ex-ministros e Fiocruz; fecha com a crítica ao agronegócio.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:43:35"
+          },
+          {
+            "turno": "T15",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "O PL não lista nenhuma substância.",
+            "comentario": "Rebate e depois pergunta sobre o teto com dados de juros e inflação; termina com perguntas em série.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:46:45"
+          },
+          {
+            "turno": "T16",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Então, a grande desgraça do governo Dilma não foi, não foi gastar demais, foi uma política de ajuste fiscal antipopular tocada por um banqueiro.",
+            "comentario": "Tese clara com dados (perdas de 30 bi e 40 bi); explica preços administrados; fecha com as consequências.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:49:10"
+          },
+          {
+            "turno": "T17",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "Ele impede o aumento do gasto acima da inflação individualizado por poder.",
+            "comentario": "Exemplos de supersalários e 94% de gasto obrigatório; o tempo acaba no meio da frase.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:53:26"
+          },
+          {
+            "turno": "T18",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Então sim, o teto de gasto Temer matou, e quem apoiou isso é corresponsável responsável por essas mortes.",
+            "comentario": "Réplica e pergunta com dados (SUS -20 bi, PEC 22); fecha cobrando o voto contra.",
+            "debatedor": "jones-manoel",
+            "timestamp": "0:57:00"
+          },
+          {
+            "turno": "T19",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Então, primeiro ponto é: não se coloca piso salário em Constituição.",
+            "comentario": "Tese clara, usa o exemplo de município pequeno e a diferença salarial de 70%; fecha com ironia ligada à tese.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:00:01"
+          },
+          {
+            "turno": "T20",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "o deputado faz demagogia, o deputado vota contra e não propõe alternativa.",
+            "comentario": "Usa o fundo da enfermagem e o custo de 2 bi como exemplo; fecha retomando a tese.",
+            "debatedor": "jones-manoel",
+            "timestamp": "1:03:48"
+          },
+          {
+            "turno": "T21",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Você não conhece minha trajetória, você não conhece meu trabalho.",
+            "comentario": "Explica o processo legislativo e 'Constituição prolixa'; cita números de produção; fecha com a tese.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:08:00"
+          },
+          {
+            "turno": "T22",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "você utilizar câmeras como no CSI de São José dos Campos, com reconhecimento facial, inteligência artificial",
+            "comentario": "Apresenta proposta com dados (São José -70%, iluminação LED); termina em pergunta.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:10:16"
+          },
+          {
+            "turno": "T23",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Esse modelo, por exemplo, é muito mais eficiente suficiente para reduzir o roubo de celular e a criminalidade de furto e roubo do que fazer populismozinho penal, aumentei a pena.",
+            "comentario": "Caso do Piauí bem detalhado, explica o IMEI; fecha ligando o caso à tese.",
+            "debatedor": "jones-manoel",
+            "timestamp": "1:12:48"
+          },
+          {
+            "turno": "T24",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "Não é populismo penal você pegar o que funciona.",
+            "comentario": "Exemplos de São José e da ROMU; termina numa lista de propostas, interrompida.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:17:47"
+          },
+          {
+            "turno": "T25",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "O que vai definir, o que vai definir a taxa de juros não é a cabeça do banqueiro central, não são os diretores do Banco Central, mas sim qual que é a situação de saúde fiscal do país.",
+            "comentario": "Exemplos do MEC e da compensação ambiental; termina defendendo o próprio histórico, longe da pergunta.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:21:43"
+          },
+          {
+            "turno": "T26",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Toda criminologia crítica, todo todo debate consolidado mostra que não há nexo causal entre o aumento de pena e a redução daquele delito.",
+            "comentario": "Usa o caso da lei de crimes hediondos e fecha com a pergunta retórica e a resposta.",
+            "debatedor": "jones-manoel",
+            "timestamp": "1:27:01"
+          },
+          {
+            "turno": "T27",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": false,
+            "trecho": "fundamentalmente o Brasil pratica uma taxa de juros criminosa que serve para garantir lucros rentistas para diversos setores do capital.",
+            "comentario": "Exemplos do Boletim Focus e dos 55 bi; ele mesmo admite tecnicidade (mercado interbancário, MMT) e não explica.",
+            "debatedor": "jones-manoel",
+            "timestamp": "1:30:20"
+          },
+          {
+            "turno": "T28",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "E aí, vamos lá, por que a taxa de juros tá tão alta? Porque o governo não para de gastar, né?",
+            "comentario": "Mistura juros, desoneração e segurança; termina em outro tema.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:35:30"
+          },
+          {
+            "turno": "T29",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Primeiro, eu defendo que a gente tenha centros de acolhimento para todo mundo.",
+            "comentario": "Proposta estruturada com exemplos (cães nos abrigos, Salvador) e resumo final.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:38:43"
+          },
+          {
+            "turno": "T30",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Reparem que ele nunca diz de onde vai vir um dinheiro, de onde vai vir investimento, de onde vai vir um orçamento, sabe?",
+            "comentario": "Cita a China e a falta de concursos no SUAS; fecha contrastando as posições.",
+            "debatedor": "jones-manoel",
+            "timestamp": "1:43:37"
+          },
+          {
+            "turno": "T31",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Então somos contra o novo teto de gastos.",
+            "comentario": "Exemplos de greves (INSS, IBAMA) e da Anvisa; fecha retomando a tese.",
+            "debatedor": "jones-manoel",
+            "timestamp": "1:47:01"
+          },
+          {
+            "turno": "T32",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Você sim, eu não vi apresentar nenhuma fonte de financiamento para nenhuma proposta sua.",
+            "comentario": "Cita caixa de 20 bi e corte de 5 mil cargos; fecha devolvendo a cobrança.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:52:08"
+          },
+          {
+            "turno": "T33",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Então dizer que a gente tá 100 anos governado pela direita é uma piada",
+            "comentario": "Contesta a premissa com dados da OCDE e o caso Ambev; fecha retomando a tese.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:55:40"
+          },
+          {
+            "turno": "T34",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "a gente só teve governo de esquerda no Brasil basicamente uma vez, foi o governo João Goulart",
+            "comentario": "Lista governos e diferencia as dívidas da Argentina e da Grécia; termina anunciando o tema das privatizações.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:00:36"
+          },
+          {
+            "turno": "T35",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Então acho que a história do movimento comunista é uma história bonita",
+            "comentario": "Exemplos de jornada de 8h e Jim Crow; fecha a tese e depois faz uma pergunta ao oponente.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:04:12"
+          },
+          {
+            "turno": "T36",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "Vamos lá, falar da falsa dicotomia, né?",
+            "comentario": "Exemplos dos 40 milhões de informais e da ditadura; termina em perguntas sobre outro tema.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:09:15"
+          },
+          {
+            "turno": "T37",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Só que esse negócio de dizer que reduz imposto resolve o problema é uma falácia.",
+            "comentario": "Dados de fármacos e preços de medicamentos; explica IFA; fecha com proposta e pergunta ligada a ela.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:12:51"
+          },
+          {
+            "turno": "T38",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Então, de fato, não há plano estruturado de investimento em nenhuma área enquanto a gente não cortar gasto, porque a gente gasta muito e gasta mal.",
+            "comentario": "Exemplos da tabela SUS e da emenda à UFMG; diferencia investimento de gasto; fecha a tese.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:15:57"
+          },
+          {
+            "turno": "T39",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "Veja, o deputado ele não respondeu concretamente como ele faria para reduzir essa dependência tecnológica",
+            "comentario": "Explica evergreen e licenciamento compulsório, com o caso do Egito; o tempo acaba no meio de uma pergunta.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:20:50"
+          },
+          {
+            "turno": "T40",
+            "tese_explicita": false,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "São Paulo é uma das metrópoles, Jones Manoel, menos densas do mundo.",
+            "comentario": "Pergunta com dados de densidade, sem posição própria declarada; termina pedindo opinião.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:24:06"
+          },
+          {
+            "turno": "T41",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "A gente precisa construir moradia popular no centro.",
+            "comentario": "Dado da Barra Funda contra Cidade Tiradentes; fecha com a crítica ao deslocamento.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:27:05"
+          },
+          {
+            "turno": "T42",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "É, primeiro que mais uma vez tá atacando o espantalho, não é só colocar prédio.",
+            "comentario": "Exemplos do Porto Digital e de Buenos Aires; termina num caso isolado sobre patentes.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:31:48"
+          },
+          {
+            "turno": "T43",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Kim Kataguiri, porque você está lambuzado, melado na corrupção.",
+            "comentario": "Dados de obras sem licitação e do TCM; fecha com a acusação.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:39:04"
+          },
+          {
+            "turno": "T44",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Vamos lá, eu mantenho absolutamente tudo que já falei sobre Ricardo Nunes.",
+            "comentario": "Detalha propostas (seguro anticorrupção, licitação de transporte); fecha com desafio coerente com a tese.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:41:38"
+          },
+          {
+            "turno": "T45",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Mas você está apoiando o candidato que você não só fez as denúncias, como você dizia que era o mais corrupto da história de São Paulo.",
+            "comentario": "Usa dados de obras e IDEB; fecha retomando o apoio.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:44:27"
+          },
+          {
+            "turno": "T46",
+            "tese_explicita": true,
+            "exemplo_concreto": false,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "E a minha candidatura foi sabotada, foi retirada pelo partido justamente por todo o sistema que eu combato, né?",
+            "comentario": "Afirmação com ironia, sem dado concreto; fecha cobrando coerência.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:46:33"
+          },
+          {
+            "turno": "T47",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Você acabou de justificar apoiar o prefeito mais corrupto da história de São Paulo.",
+            "comentario": "Compara com prefeitos anteriores; fecha com a consequência do voto.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:47:36"
+          },
+          {
+            "turno": "T48",
+            "tese_explicita": true,
+            "exemplo_concreto": false,
+            "conclusao": false,
+            "linguagem_acessivel": false,
+            "trecho": "Primeiro vou começar a pergunta dizendo: não, o quem tá votando MBL não tá apoiando o projeto do Ricardo Nunes",
+            "comentario": "Defende o voto útil sem dados e termina em perguntas; usa termos (EIA-RIMA, licenciamento bifásico) sem explicar.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:48:42"
+          },
+          {
+            "turno": "T49",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "É, não, deputado, não quero te matar não",
+            "comentario": "Responde curto e muda para a questão agrária com dados de produção e crédito; fecha com proposta.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:50:58"
+          },
+          {
+            "turno": "T50",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": false,
+            "trecho": "e você se negou a responder as três perguntas.",
+            "comentario": "Cita falas atribuídas ao oponente; menciona licenciamento bifásico sem explicar; o tempo acaba no meio.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:55:00"
+          },
+          {
+            "turno": "T51",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Eu me nego a discutir tweet, né?",
+            "comentario": "Justifica a recusa citando os próprios livros; fecha convidando à leitura.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:57:52"
+          },
+          {
+            "turno": "T52",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "mostrando a incapacidade do deputado Kim Kataguiri de ter uma política coerente, de assumir um projeto para o Brasil.",
+            "comentario": "Encerramento com balanço e dado (70 milhões endividados); fecha com agradecimentos.",
+            "debatedor": "jones-manoel",
+            "timestamp": "2:59:38"
+          },
+          {
+            "turno": "T53",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "Muito bem, acho que a gente viu aqui, né, como o sujeito tá absolutamente descolado da realidade",
+            "comentario": "Encerramento com balanço e o exemplo de Burke e da Revolução Francesa; fecha resumindo a tese.",
+            "debatedor": "kim-kataguiri",
+            "timestamp": "3:05:22"
+          }
+        ],
+        "veracidade": [
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:14:44",
+            "afirmacao": "Em Brumadinho morreram 276 pessoas.",
+            "trecho": "só em Brumadinho morreram 276 pessoas",
+            "veredito": "imprecisa",
+            "comentario": "O número oficial é 270 mortes (272 contando dois bebês em gestação). O próprio debatedor usa 272 e 270 depois."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:14:44",
+            "afirmacao": "O PL 2788/2019, que criminalizava o rompimento de barragens por negligência, teve 62 votos contra, entre eles o do Kim Kataguiri.",
+            "trecho": "Kim Kataguiri votou contra o PL 2788 de 2019, que criminalizava o rompimento de barragens por negligência",
+            "veredito": "inverificavel",
+            "comentario": "O PL 2788/2019 trata da política para atingidos por barragens. A tipificação penal estava em outro PL do mesmo pacote. O placar e o voto individual precisam de checagem."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:14:44",
+            "afirmacao": "A Vale foi vendida por apenas 25% do seu valor total.",
+            "trecho": "foi vendida para iniciativa privada por apenas 25% do seu valor total",
+            "veredito": "inverificavel",
+            "comentario": "A avaliação do preço da privatização é disputada e depende da metodologia."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:27:28",
+            "afirmacao": "Lei municipal de São Paulo de 2015 exige 100% de orgânicos na merenda até 2026.",
+            "trecho": "em 2015 foi aprovada uma legislação na Câmara Municipal de São Paulo que diz que 100% do alimento servido para as crianças na merenda tem que ser a base de orgânicos, né, até 2026",
+            "veredito": "verdadeira",
+            "comentario": "A Lei 16.140/2015 prevê a introdução gradual de orgânicos na merenda até 2026."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:27:28",
+            "afirmacao": "Erundina não foi reeleita porque não havia reeleição na época.",
+            "trecho": "Não foi reeleita porque naquela época não tinha reeleição",
+            "veredito": "verdadeira",
+            "comentario": "A reeleição para o Executivo foi criada pela EC 16/1997."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:36:49",
+            "afirmacao": "O PL do Veneno é o PL 6299 de 2022.",
+            "trecho": "o Projeto de Lei número 6299 de 2022",
+            "veredito": "imprecisa",
+            "comentario": "O número está certo, mas o projeto é de 2002 (PL 6299/2002), aprovado na Câmara em 2022."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:35:54",
+            "afirmacao": "Ex-ministros do Meio Ambiente de vários governos se opuseram ao PL 3729 do licenciamento ambiental.",
+            "trecho": "todos os ministros do Meio Ambiente, ex-ministros do Meio Ambiente do governo Collor, você lembrou, governo FHC, governo Lula, governo Dilma, governo Temer, todos foram contra",
+            "veredito": "imprecisa",
+            "comentario": "Houve carta de ex-ministros contra o projeto. O PL é de 2004 (aprovado na Câmara em 2021), não de 2021, e o 'todos' precisa de checagem."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:49:10",
+            "afirmacao": "Em 2015 a taxa de desemprego dobrou em 10 meses.",
+            "trecho": "A taxa de desemprego em 2015 dobrou em 10 meses",
+            "veredito": "imprecisa",
+            "comentario": "O desemprego subiu forte em 2015 (PNAD de cerca de 6,5% para 9%), mas não dobrou nesse prazo. A duplicação ocorreu até 2017."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:57:00",
+            "afirmacao": "Joaquim Levy ficou cerca de 1 ano no Ministério da Fazenda.",
+            "trecho": "Sim, o Joaquim Levy não passou só 6 meses, ele passou 1 ano",
+            "veredito": "verdadeira",
+            "comentario": "Levy ficou de janeiro a dezembro de 2015."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:57:00",
+            "afirmacao": "Os juros da dívida pública passaram de R$600 bilhões no ano passado (2023).",
+            "trecho": "ano passado correspondeu a mais de R$600 bilhões",
+            "veredito": "verdadeira",
+            "comentario": "Os juros nominais do setor público em 2023 ficaram em torno de R$700 bilhões."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "1:27:01",
+            "afirmacao": "Após o caso Daniella Perez vieram os crimes hediondos, com aumento de penas.",
+            "trecho": "depois dos crimes hediondos, o assassinato da Daniela Pérez, que em seguida aquilo ali veio crimes hediondos",
+            "veredito": "imprecisa",
+            "comentario": "A Lei 8.072 é de 1990, anterior ao crime (1992). O caso levou à inclusão do homicídio qualificado em 1994."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:00:36",
+            "afirmacao": "A Grécia não tem moeda própria; faz parte da zona do euro.",
+            "trecho": "A Grécia não tem moeda, é a zona do euro, é um país sem soberania monetária",
+            "veredito": "verdadeira",
+            "comentario": "Correto."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:04:12",
+            "afirmacao": "Nos anos 50, o governo dos EUA informou à Suprema Corte que a segregação ajudava os comunistas.",
+            "trecho": "sabe o que foi que o Departamento de Estado dos Estados Unidos enviou? Uma cartinha para a Suprema Corte",
+            "veredito": "imprecisa",
+            "comentario": "No caso Brown, o amicus curiae foi do Departamento de Justiça, que citava o secretário de Estado sobre o impacto na Guerra Fria. A essência está certa."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:04:12",
+            "afirmacao": "A jornada de 8 horas foi instituída em 1931, após a Revolução de 30.",
+            "trecho": "foi instituída a jornada de trabalho trabalho de 8 horas em 1931",
+            "veredito": "imprecisa",
+            "comentario": "Os decretos da jornada de 8 horas para comércio e indústria são de 1932."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:27:05",
+            "afirmacao": "A Lei de Genéricos foi aprovada em 1999.",
+            "trecho": "Desde que a Lei de Genéricos foi aprovada em 1999",
+            "veredito": "verdadeira",
+            "comentario": "Lei 9.787/1999."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:17:47",
+            "afirmacao": "Glauber Braga agrediu uma pessoa dentro do parlamento.",
+            "trecho": "ele agrediu uma pessoa dentro do próprio parlamento",
+            "veredito": "verdadeira",
+            "comentario": "Em abril de 2024 ele expulsou a chutes um militante do MBL das dependências da Câmara."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:46:45",
+            "afirmacao": "Após o teto de gastos, a Selic caiu de 14,25% para 6,55% e a inflação de 9,32% para 2,76%.",
+            "trecho": "o juro saiu de 14,25% para 6,55%, a inflação saiu de 9,32% para 2,76%",
+            "veredito": "imprecisa",
+            "comentario": "A Selic caiu de 14,25% para 6,5% (não 6,55%), e a inflação caiu para perto de 2,5–3%. A causalidade com o teto é interpretação dele."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:46:45",
+            "afirmacao": "O PIB saiu de -7% para crescimento de 3%.",
+            "trecho": "o PIB saiu de -7%, a pior crise da história do Brasil",
+            "veredito": "imprecisa",
+            "comentario": "A queda foi de 3,5% em 2015 e 3,3% em 2016 (cerca de 7% somadas). O crescimento depois ficou em torno de 1,3% ao ano, não 3%."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:53:26",
+            "afirmacao": "Durante a pandemia não havia teto de gastos por causa do orçamento de guerra.",
+            "trecho": "durante a pandemia não tinha teto de gastos, né? Gente aprovou o orçamento de guerra",
+            "veredito": "imprecisa",
+            "comentario": "O teto continuou vigente. A EC 106/2020 e os créditos extraordinários permitiram gastos fora dele."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:53:26",
+            "afirmacao": "Joaquim Levy ficou cerca de 6 meses no Ministério da Fazenda.",
+            "trecho": "ela colocar durante, sei lá, 6 meses o Joaquim Levy no Ministério da Fazenda",
+            "veredito": "falsa",
+            "comentario": "Levy ficou quase todo o ano de 2015."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:53:26",
+            "afirmacao": "94% das despesas federais são obrigatórias.",
+            "trecho": "94% das nossas despesas são obrigatórias",
+            "veredito": "verdadeira",
+            "comentario": "As estimativas oficiais ficam em torno de 91–94% das despesas primárias."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:39:03",
+            "afirmacao": "O Japão usa pelo menos 7 vezes mais agrotóxicos que o Brasil.",
+            "trecho": "pelo menos 7 vezes mais do que a gente utiliza aqui no Brasil",
+            "veredito": "falsa",
+            "comentario": "Por hectare, o Japão usa mais, mas nem perto de 7 vezes. Em volume total, o Brasil usa muito mais."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:46:45",
+            "afirmacao": "O PL 6299 não lista substâncias específicas; trata de procedimentos.",
+            "trecho": "O PL não lista nenhuma substância",
+            "veredito": "verdadeira",
+            "comentario": "O projeto trata de registro e procedimentos, não lista princípios ativos."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:08:00",
+            "afirmacao": "O teto de gastos existe há 40 anos na Holanda, Suécia, Finlândia e Japão.",
+            "trecho": "o modelo de teto de gastos você tem há 40 anos na Holanda, na Suécia, na Finlândia, no Japão",
+            "veredito": "imprecisa",
+            "comentario": "Esses países têm tetos de despesa, mas adotados nos anos 1990, não há 40 anos. E não são constitucionais."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:21:43",
+            "afirmacao": "Galípolo e os diretores indicados pelo governo Lula votaram por manter e aumentar a Selic.",
+            "trecho": "Galípolo, votou pra manter e aumentar a taxa de juros do Banco Central, e todos os 4 diretores indicados pelo PT votaram da mesma maneira",
+            "veredito": "verdadeira",
+            "comentario": "As decisões do Copom em meados de 2024 (manutenção e depois alta) foram unânimes."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:55:40",
+            "afirmacao": "A desoneração da folha começou no governo Dilma.",
+            "trecho": "a desoneração da Folha para o setor doações começou no governo Dilma",
+            "veredito": "verdadeira",
+            "comentario": "Começou em 2011, no Plano Brasil Maior."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:52:08",
+            "afirmacao": "O Banco Central pediu empréstimo e só conseguiu 15% do crédito.",
+            "trecho": "Pediu, foi pedir empréstimo, né, publicamente, e só 15% do crédito foi cedido",
+            "veredito": "inverificavel",
+            "comentario": "Provavelmente confunde com um leilão do Tesouro. O fato descrito não é reconhecível."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:10:16",
+            "afirmacao": "As câmeras com reconhecimento facial reduziram a criminalidade em São José dos Campos em 70%.",
+            "trecho": "você conseguiu reduzir o número de crimes na cidade de São José em 70%",
+            "veredito": "inverificavel",
+            "comentario": "Sem dado oficial conhecido que confirme 70%."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:15:57",
+            "afirmacao": "Mais de 8 mil juízes recebem mais de R$100 mil por mês.",
+            "trecho": "mais de 8 mil juízes que recebem mais de R$100 mil por mês",
+            "veredito": "inverificavel",
+            "comentario": "Há levantamentos sobre supersalários, mas o número precisa de checagem."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:21:43",
+            "afirmacao": "92% da população não consegue interpretar um texto com qualidade.",
+            "trecho": "92% da população não é capaz de interpretar um texto com qualidade",
+            "veredito": "inverificavel",
+            "comentario": "O Inaf indica cerca de 12% com alfabetismo proficiente, mas a correspondência com o número citado é incerta."
+          }
+        ],
+        "pertinencia": [
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:14:44",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Por que votou contra o PL 2788/2019, que criminalizava o rompimento de barragens por negligência?",
+            "timestamp_resposta": "0:17:47",
+            "trecho": "Em relação ao PL 2788, uma explicação muito simples, muito técnica na realidade. Você precisa separar, e esse projeto não separava, o que vai a uma barragem de rejeitos",
+            "classificacao": "respondeu",
+            "comentario": "Deu o motivo do voto (não diferenciar barragem de rejeitos e de hidrelétrica), embora o oponente diga que não respondeu."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:20:37",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "A vítima é o empresário ou são as pessoas que perderam tudo nas tragédias?",
+            "timestamp_resposta": "0:22:25",
+            "trecho": "Primeiro, eu não disse que a culpa é da vítima. Eu não disse que os empresários são coitados no caso de Mariana e de Brumadinho.",
+            "classificacao": "respondeu",
+            "comentario": "Respondeu diretamente, rejeitando a atribuição."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:17:47",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "O que acha de 10% virar compensação ambiental e mais de 80% desse dinheiro não ir para compensar os danos ambientais?",
+            "timestamp_resposta": "0:24:02",
+            "trecho": "Ele tá puxando um debate sobre licenciamento ambiental, que tem uma pergunta para fazer para você sobre isso",
+            "classificacao": "fugiu",
+            "comentario": "Não opinou sobre a compensação ambiental; voltou ao PL das barragens."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:22:25",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "O que é um EIA-RIMA?",
+            "timestamp_resposta": "0:24:02",
+            "trecho": "Gente, como vocês percebem, o deputado, ele está fugindo do assunto.",
+            "classificacao": "fugiu",
+            "comentario": "Não explicou o que é EIA-RIMA."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:25:43",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Ganhando a Prefeitura de São Paulo, como implementaria o projeto comunista, como articularia com a Câmara de Vereadores e qual seria a primeira medida?",
+            "timestamp_resposta": "0:27:28",
+            "trecho": "Não se implementa um projeto comunista no âmbito municipal, né?",
+            "classificacao": "parcial",
+            "comentario": "Contestou a premissa e falou de governança participativa e prioridades de orçamento, mas não disse como formaria maioria na Câmara."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:25:43",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Sobre declarações a respeito de campos de trabalho forçado e mortes na revolução: você me mataria para fazer a revolução?",
+            "timestamp_resposta": "0:27:28",
+            "trecho": "Dito isso, vamos diretamente à pergunta. Veja, gente, a pergunta ela tem uma mentira, né?",
+            "classificacao": "fugiu",
+            "comentario": "Na resposta, tratou só da parte municipal e não falou da violência revolucionária."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:32:32",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Como você articularia e construiria maioria na Câmara de Vereadores para aprovar, por exemplo, o orçamento participativo?",
+            "timestamp_resposta": "0:35:54",
+            "trecho": "Então vamos lá. Primeiro, deputado Kim Kataguiri acabou de mentir.",
+            "classificacao": "fugiu",
+            "comentario": "Mudou para o PL do licenciamento e o PL do Veneno sem responder sobre articulação."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:35:54",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Quem está certo sobre o PL do Veneno, você ou a Fiocruz?",
+            "timestamp_resposta": "0:39:03",
+            "trecho": "E que inclusive é uma mentira quando você coloca que o projeto de lei libera agrotóxico. O projeto de lei não libera nada.",
+            "classificacao": "respondeu",
+            "comentario": "Respondeu ao mérito e defendeu o voto."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:39:03",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Cite uma instituição que deixou de avaliar defensivos agrícolas com a aprovação do PL.",
+            "timestamp_resposta": "0:43:35",
+            "trecho": "Vamos lá, qual foi a instituição que disse que o PL do veneno não representava risco à saúde do povo brasileiro?",
+            "classificacao": "fugiu",
+            "comentario": "Não citou nenhuma instituição; devolveu outra pergunta."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:43:35",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Qual instituição disse que o PL do Veneno não representava risco à saúde?",
+            "timestamp_resposta": "0:46:45",
+            "trecho": "O PL não lista nenhuma substância. O PL do tal do PL do veneno que você tá colocando não lista nenhuma substância.",
+            "classificacao": "parcial",
+            "comentario": "Contestou a premissa, mas não citou nenhuma instituição."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:46:45",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Se é contra o teto de gastos, qual política fiscal defende? Sem limite de gasto ou de endividamento?",
+            "timestamp_resposta": "0:49:10",
+            "trecho": "Veja, ele fugiu da pergunta sobre a questão do teto de gastos. Vamos lá. Primeiro, a crise provocada no governo Dilma 2 foi uma crise provocada por uma política de ajuste fiscal.",
+            "classificacao": "parcial",
+            "comentario": "Começou falando de agrotóxicos e depois criticou o teto, mas não apresentou uma política fiscal alternativa."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:49:10",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Que outro país tem uma regra fiscal semelhante ao teto de gastos com status constitucional?",
+            "timestamp_resposta": "1:08:00",
+            "trecho": "O segundo ponto: ah, cite o lugar que tenha isso na Constituição. Não tem.",
+            "classificacao": "respondeu",
+            "comentario": "Respondeu só depois de ser cobrado: nenhum país tem a regra na Constituição, e citou países com teto em lei."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:58:02",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Por que votou contra o piso de 2 salários mínimos para os agentes comunitários de saúde?",
+            "timestamp_resposta": "1:00:01",
+            "trecho": "Primeiro, porque não se coloca piso salarial na Constituição, tá?",
+            "classificacao": "respondeu",
+            "comentario": "Explicou o voto (piso na Constituição e custo para os municípios)."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "1:10:16",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Quais são suas propostas de segurança pública para a cidade de São Paulo?",
+            "timestamp_resposta": "1:12:48",
+            "trecho": "O que é que reduz o crime de celular? E aí vou dar um exemplo para vocês. O Piauí, ele adotou uma política bem básica.",
+            "classificacao": "respondeu",
+            "comentario": "Depois de voltar ao tema do piso, apresentou a proposta de rastreamento de IMEI e combate à receptação."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:27:01",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Mostre um estudo dizendo que aumentar a pena reduz roubos e furtos.",
+            "timestamp_resposta": "1:35:30",
+            "trecho": "o aumento de pena é sempre casado com uma medida para você aumentar a resolução dos crimes",
+            "classificacao": "parcial",
+            "comentario": "Não mostrou nenhum estudo; mudou o foco para a probabilidade de punição."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:21:17",
+            "quem_perguntou": "Chat (William Silveira)",
+            "pergunta": "Explique a teoria de que o Estado não precisa de impostos por ser emissor de moeda e que emitir moeda não causa inflação.",
+            "timestamp_resposta": "1:21:43",
+            "trecho": "Olha, na verdade, eu acho que isso nem é necessariamente comunista. Tem gente keynesiana que defende que você saia imprimindo dinheiro",
+            "classificacao": "respondeu",
+            "comentario": "Respondeu com oferta e demanda e depois desviou para juros e gasto público."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "1:30:01",
+            "quem_perguntou": "Chat (Pablo Queiroz)",
+            "pergunta": "Como a inflação não é impactada pelo teto de gastos, se a confiança nele fez os juros caírem?",
+            "timestamp_resposta": "1:30:20",
+            "trecho": "Então, isso não é verdade, está incorreto. Vamos lá, o FHC criou um negócio chamado Boletim Focus.",
+            "classificacao": "respondeu",
+            "comentario": "Contestou diretamente a relação entre confiança e juros."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:38:20",
+            "quem_perguntou": "Chat (Bruno Cabriari)",
+            "pergunta": "Qual a sua proposta para acolher pessoas em situação de rua?",
+            "timestamp_resposta": "1:38:43",
+            "trecho": "Primeiro, eu defendo que a gente tenha centros de acolhimento para todo mundo.",
+            "classificacao": "respondeu",
+            "comentario": "Apresentou propostas concretas."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "1:46:47",
+            "quem_perguntou": "Chat (Suzana de Oliveira Nunes)",
+            "pergunta": "Qual sua opinião sobre as greves do funcionalismo federal em 2024 e a reação do governo Lula?",
+            "timestamp_resposta": "1:47:06",
+            "trecho": "E o governo tá sendo repressivo, inclusive chegou a cortar aceitar o ponto dos grevistas.",
+            "classificacao": "respondeu",
+            "comentario": "Deu sua opinião sobre as greves e sobre o governo."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:55:28",
+            "quem_perguntou": "Chat (Luiz Araújo)",
+            "pergunta": "Se o capitalismo é melhor, por que não resolvemos desemprego e fome com a direita eleita há mais de 100 anos?",
+            "timestamp_resposta": "1:55:40",
+            "trecho": "Aí você parte da falsa premissa de que a maior parte das pessoas eleitas são de direita mais de 100 anos, né?",
+            "classificacao": "respondeu",
+            "comentario": "Contestou a premissa e atribuiu os problemas ao patrimonialismo e à tributação."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:03:41",
+            "quem_perguntou": "Chat (Alta Linguagem)",
+            "pergunta": "Por que os comunistas ignoram a bibliografia anticomunista? O comunismo virou um nicho de mercado?",
+            "timestamp_resposta": "2:04:12",
+            "trecho": "Eu não acho que marxista tem que só ler marxista, não.",
+            "classificacao": "parcial",
+            "comentario": "Respondeu à primeira parte; não tratou da pergunta sobre nicho de mercado."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:04:12",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Você quer que o trabalhador trabalhe até a exaustão ou defende a redução da jornada de trabalho?",
+            "timestamp_resposta": "2:09:15",
+            "trecho": "Vamos lá, primeiro que essa regulamentação na prática não teria efeito, porque hoje a gente tem 40 milhões de informais, né?",
+            "classificacao": "respondeu",
+            "comentario": "Apontou a falsa dicotomia e deixou claro que é contra a medida."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:09:15",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Estaria tudo bem me matar numa revolução? Defende campo de concentração para liberais?",
+            "timestamp_resposta": "2:12:51",
+            "trecho": "Eu vou responder na réplica essa sua provocaçãozinha, mas vamos debater o que interessa, né?",
+            "classificacao": "fugiu",
+            "comentario": "Adiou a resposta e não a deu na réplica seguinte."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:12:51",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Qual sua proposta para o Brasil superar a dependência científico-técnica no setor de fármacos?",
+            "timestamp_resposta": "2:15:57",
+            "trecho": "Minha proposta é o seguinte: a gente começa com a reestruturação do orçamento. Não existe como a gente fazer investimento público se a gente não cortar gasto",
+            "classificacao": "parcial",
+            "comentario": "Respondeu de forma genérica (corte de gastos, tabela SUS) e não deu medida específica para fármacos."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:24:33",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Qual sua opinião sobre planejamento urbano, plano diretor, baixa densidade e degradação do centro de São Paulo?",
+            "timestamp_resposta": "2:27:05",
+            "trecho": "A gente precisa construir moradia popular no centro. A gente precisa fazer com que o centro não seja só um lugar de pessoas ricas.",
+            "classificacao": "parcial",
+            "comentario": "Passou metade do tempo falando de patentes antes de tratar do tema urbano."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:39:04",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "Por que apoia Ricardo Nunes depois de acusá-lo de corrupção?",
+            "timestamp_resposta": "2:41:38",
+            "trecho": "Agora, vou fazer voto útil nele sim, contra Guilherme Boulos",
+            "classificacao": "respondeu",
+            "comentario": "Disse que mantém as críticas e justificou o apoio como voto útil."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:41:38",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Cite um caso de corrupção ou um indiciamento contra mim ou contra membro do MBL.",
+            "timestamp_resposta": "2:44:27",
+            "trecho": "Vamos lá, perceba a incoerência do deputado.",
+            "classificacao": "fugiu",
+            "comentario": "Não citou nenhum caso; insistiu no apoio a Nunes."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:48:42",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "O que é um EIA-RIMA? Defende licenciamento por adesão e compromisso e licenciamento bifásico para obras lineares?",
+            "timestamp_resposta": "2:50:58",
+            "trecho": "Vamos lá, gente, como vocês percebem, o deputado, ele tá desesperado.",
+            "classificacao": "fugiu",
+            "comentario": "Não tratou de nenhum dos pontos sobre licenciamento."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:48:42",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Qual sua proposta para o plano diretor?",
+            "timestamp_resposta": "2:50:58",
+            "trecho": "a gente poderia debater coisas mais importantes. Por exemplo, o Brasil é um país que ainda tem milhares, milhões de pessoas passando fome",
+            "classificacao": "fugiu",
+            "comentario": "Mudou para estrutura agrária sem falar do plano diretor."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:48:42",
+            "quem_perguntou": "Kim Kataguiri",
+            "pergunta": "Você me mataria para fazer a revolução? Me mandaria para um campo de trabalho forçado?",
+            "timestamp_resposta": "2:50:58",
+            "trecho": "Veja, eu me recuso a comentar tweet assim, essas montagens que tu tá fazendo, esses negócios. É, não, deputado, não quero te matar não",
+            "classificacao": "parcial",
+            "comentario": "Negou querer matá-lo, mas se recusou a discutir as declarações e a violência revolucionária."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:50:58",
+            "quem_perguntou": "Jones Manoel",
+            "pergunta": "O que você defende para desconcentrar o crédito agrícola e dar mais crédito e mecanização à pequena e média propriedade?",
+            "timestamp_resposta": "2:55:00",
+            "trecho": "Lembrando que a pergunta é minha, né, Jones Manoel? Nesse bloco não é você que faz pergunta",
+            "classificacao": "fugiu",
+            "comentario": "Recusou a pergunta por ser fora de vez; só citou o licenciamento por adesão de passagem."
+          }
+        ],
+        "argumentacao": [
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[0:22:25]",
+            "tipo": "ad_hominem",
+            "trecho": "Porque se você não sabe o que que é um EIA-RIMA, como é que eu vou debater com você?",
+            "comentario": "Põe em dúvida a competência do oponente em vez de responder à pergunta sobre o voto no PL 2788."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[0:32:32]",
+            "tipo": "generalizacao_apressada",
+            "trecho": "eu vou pra Aparelheiros, vou pro Parque de Taipas, eu vou pra várias comunidades daqui [...] e não tem ninguém falando bem, ninguém lembrando de Erundina",
+            "comentario": "Conclui que ninguém na periferia lembra bem da gestão a partir de visitas pessoais."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[0:46:45]",
+            "tipo": "espantalho",
+            "trecho": "a gente abre mão completamente da nossa soberania nacional, das nossas instituições, do nosso Congresso Nacional",
+            "comentario": "A proposta era seguir a lista de proibições da UE para agrotóxicos. Ele a trata como abrir mão da soberania."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[0:46:45]",
+            "tipo": "falso_dilema",
+            "trecho": "se você é contra o teto de gastos, né, qual que é a política fiscal que você defende? Você defende um liberô geral?",
+            "comentario": "Apresenta só duas saídas: o teto de gastos ou nenhum limite de gastos."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:08:00]",
+            "tipo": "ad_hominem",
+            "trecho": "Coitado, se eu for limitar pra comunista aqui, você tá lascado, porque sequer consegue eleger gente direito",
+            "comentario": "Ataca o oponente e o partido dele pelo resultado eleitoral, sem responder ao argumento."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:17:47]",
+            "tipo": "ad_hominem",
+            "trecho": "você claramente nunca visitou um presídio, nunca conversou com um presidiário",
+            "comentario": "Diz que o oponente não tem experiência para desqualificar o argumento, em vez de refutá-lo."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:21:43]",
+            "tipo": "ad_hominem",
+            "trecho": "que o Jones Manoel aprendeu hoje o que que é um EARRIMA",
+            "comentario": "Zomba da suposta ignorância do oponente em vez de argumentar."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:52:08]",
+            "tipo": "ad_hominem",
+            "trecho": "eu sinto que eu tô vendo uma criança comer areia no parquinho",
+            "comentario": "Ridiculariza o oponente em vez de responder à comparação com a política econômica do PT."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[2:41:38]",
+            "tipo": "whataboutism",
+            "trecho": "vou fazer voto útil nele sim, contra Guilherme Boulos, que é invasor de propriedade, um líder de organização criminosa",
+            "comentario": "Responde à crítica sobre apoiar Nunes apontando os defeitos do adversário."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[2:46:33]",
+            "tipo": "ad_hominem",
+            "trecho": "E é você que tá lá incomodando o sistema, fazendo vídeo no YouTube, vivendo de doação",
+            "comentario": "Ataca o modo de vida do oponente em vez de responder à acusação de incoerência."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[2:48:42]",
+            "tipo": "whataboutism",
+            "trecho": "Diferente do projeto das esquerdas, da destruição completa que o pessoal tá fazendo em Belém",
+            "comentario": "Volta a responder à crítica sobre Nunes apontando o outro lado."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:14:44]",
+            "tipo": "ad_hominem",
+            "trecho": "O movimento dele, o MBL, é basicamente o movimento de playboy.",
+            "comentario": "Desqualifica o grupo do oponente pela origem social."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:14:44]",
+            "tipo": "falso_dilema",
+            "trecho": "Porque o ataque à Glauber é fundamentalmente isso. Isso, é defender o Arthur Lira",
+            "comentario": "Trata criticar Glauber como se fosse obrigatoriamente defender Lira."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:20:37]",
+            "tipo": "espantalho",
+            "trecho": "270 pessoas, mais de 270 pessoas foram mortas em Brumadinho, e o deputado tá com pena de empresário.",
+            "comentario": "O oponente falou de 'achaque' na compensação ambiental, não de Brumadinho. A fala foi distorcida."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:20:37]",
+            "tipo": "apelo_a_emocao",
+            "trecho": "A vítima é o empresário, é, ou são as pessoas que perderam tudo nessas duas tragédias?",
+            "comentario": "Usa o apelo às vítimas no lugar da discussão técnica sobre o projeto."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:57:00]",
+            "tipo": "apelo_a_emocao",
+            "trecho": "o teto de gasto Temer matou, e quem apoiou isso é corresponsável responsável por essas mortes",
+            "comentario": "Atribui mortes a quem apoiou a medida para reforçar a acusação pela emoção."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:58:02]",
+            "tipo": "ad_hominem",
+            "trecho": "o deputado Kim Kataguiri, ele é um mentiroso, porque ele faz um discurso de demagogia",
+            "comentario": "Abre a pergunta atacando o caráter do oponente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:03:48]",
+            "tipo": "ad_hominem",
+            "trecho": "aqueles tabacudos do MBL",
+            "comentario": "Insulta o grupo do oponente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:06:47]",
+            "tipo": "ad_hominem",
+            "trecho": "É óbvio que não, porque só conversa com os empresários, só responde a interesse de empresário.",
+            "comentario": "Atribui motivos ao oponente sem apresentar prova."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:12:48]",
+            "tipo": "espantalho",
+            "trecho": "eu ia roubar, mas agora que aumentou a pena não vou roubar mais não, porque ele tá lendo o Código Penal",
+            "comentario": "Ridiculariza uma versão simplificada da proposta de aumentar penas."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:27:01]",
+            "tipo": "ad_hominem",
+            "trecho": "Ele não tá preocupado com você não ter o celular roubado, ele tá preocupado com fazer graça.",
+            "comentario": "Ataca a intenção do oponente em vez da proposta."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:43:37]",
+            "tipo": "ad_hominem",
+            "trecho": "Vai vai contratar o quê, ONG privada do MBL para desviar dinheiro?",
+            "comentario": "Insinua desvio de dinheiro sem base em vez de discutir a proposta de assistência social."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:04:12]",
+            "tipo": "falso_dilema",
+            "trecho": "Deputado, você é igual Marcos Feliciano, que quer que o trabalhador trabalhe até exaustão e morra trabalhar, ou defende a redução da jornada de trabalho?",
+            "comentario": "Só oferece duas alternativas, uma delas extrema."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:20:50]",
+            "tipo": "ad_hominem",
+            "trecho": "provavelmente a equipe dele apresentou e ele nem leu",
+            "comentario": "Insinua desleixo pessoal sem prova."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:27:05]",
+            "tipo": "espantalho",
+            "trecho": "Ele quer meter mais prédio onde já tem uma porrada de prédio.",
+            "comentario": "Reduz a proposta de adensamento a 'construir prédio'. O oponente contesta essa leitura."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:34:55]",
+            "tipo": "ad_hominem",
+            "trecho": "No debate ficou claro que o deputado não entende porra nenhuma.",
+            "comentario": "Desqualifica a pessoa em vez de rebater os argumentos."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:39:04]",
+            "tipo": "ad_hominem",
+            "trecho": "Kim Kataguiri, porque você está lambuzado, melado na corrupção.",
+            "comentario": "Acusa o oponente pessoalmente de corrupção por apoiar um candidato."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:50:58]",
+            "tipo": "espantalho",
+            "trecho": "Tu tá numa lógica meio que, ah, eles roubaram, meu lado pode roubar também. Essa é a sua lógica.",
+            "comentario": "Atribui ao oponente uma posição que ele não defendeu: ele falou em voto útil."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:50:58]",
+            "tipo": "desvio_de_assunto",
+            "trecho": "a gente poderia debater coisas mais importantes. Por exemplo, o Brasil é um país que ainda tem milhares, milhões de pessoas passando fome",
+            "comentario": "Na vez de responder sobre EIA-RIMA e plano diretor, muda para a questão agrária."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[3:00:20]",
+            "tipo": "whataboutism",
+            "trecho": "O que eu acho engraçado, porque o deputado ficava postando foto armado com os irmãos do Bolsonaro",
+            "comentario": "Responde ao questionamento sobre violência revolucionária apontando a conduta do oponente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[3:00:20]",
+            "tipo": "ad_hominem",
+            "trecho": "Então é um sujeito que já defendeu tudo que não presta que você imaginar",
+            "comentario": "Ataque genérico ao caráter do oponente."
+          }
+        ],
+        "engajamento": [
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:14:44",
+            "argumento_do_oponente": "D2 votou contra o PL 2788/2019, que criminalizava o rompimento de barragens por negligência após Brumadinho.",
+            "timestamp_resposta": "0:17:47",
+            "trecho": "Você precisa separar, e esse projeto não separava, o que vai a uma barragem de rejeitos, o que que é uma barragem de mineração, para uma barragem de infraestrutura de hidrelétrica.",
+            "classificacao": "rebateu",
+            "comentario": "Explica o motivo técnico do voto e cita o relatório que ele fez sobre licenciamento ambiental, com penas mais duras."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:35:54",
+            "argumento_do_oponente": "D2 votou a favor do PL do Veneno, que segundo a Fiocruz libera substâncias cancerígenas.",
+            "timestamp_resposta": "0:39:03",
+            "trecho": "O projeto de lei não libera nada. O projeto de lei, ele traça um procedimento",
+            "classificacao": "rebateu",
+            "comentario": "Responde ao conteúdo: diz que o projeto só simplifica o procedimento e mantém as mesmas instituições avaliando."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:49:10",
+            "argumento_do_oponente": "O teto de gastos tirou dinheiro do SUS e da educação e matou gente na pandemia; a crise de Dilma veio do ajuste fiscal.",
+            "timestamp_resposta": "0:53:26",
+            "trecho": "não matou gente durante a pandemia porque durante a pandemia não tinha teto de gastos, né?",
+            "classificacao": "rebateu",
+            "comentario": "Contesta com o orçamento de guerra, diz que o teto não impedia investimento real e discute o período de Levy."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "0:58:02",
+            "argumento_do_oponente": "D2 votou contra o piso de 2 salários mínimos para os agentes comunitários de saúde.",
+            "timestamp_resposta": "1:00:01",
+            "trecho": "Primeiro, porque não se coloca piso salarial na Constituição, tá?",
+            "classificacao": "rebateu",
+            "comentario": "Justifica o voto: o piso não deveria estar na Constituição e o custo recairia sobre os municípios."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:12:48",
+            "argumento_do_oponente": "Aumentar penas não reduz o crime; o rastreamento de IMEI no Piauí reduziu roubos e latrocínios.",
+            "timestamp_resposta": "1:17:47",
+            "trecho": "de que adianta você pegar o receptador se o receptador no final das contas nunca vai pra cadeia?",
+            "classificacao": "rebateu",
+            "comentario": "Aceita a medida do Piauí, mas defende o aumento de pena e apresenta o dado das câmeras de São José dos Campos."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:30:20",
+            "argumento_do_oponente": "O Boletim Focus vira uma profecia autorrealizável nos juros; os juros da dívida são o maior gasto corrente da União.",
+            "timestamp_resposta": "1:35:30",
+            "trecho": "por que a taxa de juros tá tão alta? Porque o governo não para de gastar, né?",
+            "classificacao": "parcial",
+            "comentario": "Defende a independência do Banco Central, mas não trata do Focus nem do peso dos juros da dívida no orçamento."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:43:37",
+            "argumento_do_oponente": "As propostas de assistência social de D2 não dizem de onde sai o dinheiro; ele defende austeridade, assim como Haddad.",
+            "timestamp_resposta": "1:52:08",
+            "trecho": "a gente tem 20 bilhões em caixa na prefeitura",
+            "classificacao": "rebateu",
+            "comentario": "Aponta fontes de financiamento: o caixa da prefeitura e o corte de 5 mil cargos. Responde à comparação com Haddad só com zombaria."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "1:47:06",
+            "argumento_do_oponente": "Se D2 é a favor do livre mercado, por que não propõe acabar com o Plano Safra, que destina 400 bilhões ao agronegócio?",
+            "timestamp_resposta": "1:47:06",
+            "trecho": "porque tu não propõe acabar com o Plano Safra, que destina 400 bilhões de dinheiro público pro agronegócio",
+            "classificacao": "ignorou",
+            "comentario": "Na fala seguinte (1:52:08), D2 não comenta o Plano Safra."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:00:36",
+            "argumento_do_oponente": "A comparação da dívida brasileira com a da Argentina e a da Grécia está errada, e o Brasil foi governado majoritariamente pela direita.",
+            "timestamp_resposta": "2:09:15",
+            "trecho": "Eu não disse que o perfil da dívida era igual.",
+            "classificacao": "rebateu",
+            "comentario": "Esclarece que comparou a saúde fiscal, não o perfil da dívida, e diferencia correntes da direita."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:12:51",
+            "argumento_do_oponente": "O déficit comercial em fármacos exige substituir importações usando o poder de compra do SUS. Qual é a proposta de D2?",
+            "timestamp_resposta": "2:15:57",
+            "trecho": "Não existe como a gente fazer investimento público se a gente não cortar gasto, né?",
+            "classificacao": "parcial",
+            "comentario": "Responde de forma genérica, com corte de gastos e tabela paulista, sem tratar de dependência tecnológica ou produção de insumos."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:27:05",
+            "argumento_do_oponente": "O projeto de patentes de D2 tem limites: não proíbe patentear microrganismos nem a prática de evergreen.",
+            "timestamp_resposta": "2:31:48",
+            "trecho": "É justamente por isso que existe o processo legislativo",
+            "classificacao": "parcial",
+            "comentario": "Diz que os ajustes cabem à tramitação, sem discutir as lacunas apontadas."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "2:39:04",
+            "argumento_do_oponente": "D2 acusou Ricardo Nunes de corrupção e agora o apoia.",
+            "timestamp_resposta": "2:41:38",
+            "trecho": "eu mantenho absolutamente tudo que já falei sobre Ricardo Nunes",
+            "classificacao": "rebateu",
+            "comentario": "Responde diretamente: mantém as críticas e justifica o apoio como voto útil contra Boulos."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:17:47",
+            "argumento_do_oponente": "O dinheiro da compensação ambiental (10%) é desviado para obras sem relação com o meio ambiente e serve para achacar empresários.",
+            "timestamp_resposta": "0:20:37",
+            "trecho": "Então os empresários são vítimas.",
+            "classificacao": "distorceu",
+            "comentario": "Transforma a crítica à compensação ambiental em 'ter pena de empresário' no caso de Brumadinho. D2 esclarece depois que não se referia a isso."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:25:43",
+            "argumento_do_oponente": "Como D1 implementaria seu projeto e construiria maioria na Câmara Municipal se fosse prefeito?",
+            "timestamp_resposta": "0:27:28",
+            "trecho": "Não se implementa um projeto comunista no âmbito municipal, né?",
+            "classificacao": "parcial",
+            "comentario": "Corrige a premissa e descreve uma governança participativa, mas não responde como formaria maioria na Câmara."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:25:43",
+            "argumento_do_oponente": "Tweets de D1 defenderiam trabalho forçado para liberais e mortes na revolução. D1 mataria D2?",
+            "timestamp_resposta": "2:50:58",
+            "trecho": "eu me recuso a comentar tweet assim, essas montagens que tu tá fazendo",
+            "classificacao": "parcial",
+            "comentario": "Só responde na última rodada, depois de várias cobranças; diz que não quer matar D2 e chama os prints de montagens sem discutir o conteúdo."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:32:32",
+            "argumento_do_oponente": "Os planos diretores do governo Erundina empurraram os pobres para a periferia.",
+            "timestamp_resposta": "0:36:49",
+            "trecho": "Que ele falou sobre o governo Erundina é mentira, mas me dispenso.",
+            "classificacao": "ignorou",
+            "comentario": "Chama de mentira e se recusa a debater."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:32:32",
+            "argumento_do_oponente": "Orgânicos produzem menos e exigiriam mais desmatamento.",
+            "timestamp_resposta": "0:36:49",
+            "trecho": "o grau de produtividade depende basicamente da escala de produção, do acesso a crédito e das técnicas produtivas",
+            "classificacao": "rebateu",
+            "comentario": "Apresenta um contra-argumento sobre os fatores que determinam a produtividade."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:46:45",
+            "argumento_do_oponente": "O PL do Veneno não lista substâncias, então a Fiocruz não poderia afirmar que ele libera substâncias cancerígenas.",
+            "timestamp_resposta": "0:49:10",
+            "trecho": "Aí ele foge com a proposta, com um negócio retórico",
+            "classificacao": "parcial",
+            "comentario": "Volta à proposta de seguir a lista da União Europeia e não responde ao ponto de que o PL não lista substâncias."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "0:46:45",
+            "argumento_do_oponente": "Depois do teto de gastos, os juros e a inflação caíram e o PIB voltou a crescer. Qual política fiscal D1 defende?",
+            "timestamp_resposta": "0:49:10",
+            "trecho": "um terço da inflação no Brasil são preços administrados",
+            "classificacao": "rebateu",
+            "comentario": "Contesta a relação de causa citando preços administrados, câmbio e a origem da crise."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "1:00:01",
+            "argumento_do_oponente": "Um piso nacional na Constituição quebra os municípios, que ficam com a conta.",
+            "timestamp_resposta": "1:03:48",
+            "trecho": "para aprovar o piso da enfermagem se criou um fundo para ter uma despesa",
+            "classificacao": "rebateu",
+            "comentario": "Propõe um fundo federal como no piso da enfermagem e calcula o custo."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "1:10:16",
+            "argumento_do_oponente": "As câmeras com IA reduziram o crime em 70% em São José dos Campos. Quais são as propostas de D1 para a segurança?",
+            "timestamp_resposta": "1:12:48",
+            "trecho": "Mas vamos lá, aumentar a pena reduz o crime?",
+            "classificacao": "rebateu",
+            "comentario": "Contesta o aumento de penas e apresenta o modelo do Piauí; não comenta as câmeras."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "1:35:30",
+            "argumento_do_oponente": "A independência do Banco Central funciona, os juros são altos por causa do gasto público e o Bolsa Família não é gasto obrigatório.",
+            "timestamp_resposta": "1:43:37",
+            "trecho": "Claro que o Bolsa Família é gasto obrigatório.",
+            "classificacao": "rebateu",
+            "comentario": "Contesta a classificação do Bolsa Família e o risco dos títulos públicos."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:24:33",
+            "argumento_do_oponente": "São Paulo tem baixa densidade, os pobres gastam mais tempo em deslocamento e o centro está degradado. Qual é a opinião de D1 sobre o plano diretor?",
+            "timestamp_resposta": "2:27:05",
+            "trecho": "Como é que ele quer aumentar o densamento urbano? Metendo prédio.",
+            "classificacao": "parcial",
+            "comentario": "Simplifica a proposta como 'só prédio', mas apresenta uma alternativa (moradia popular e empregos nas periferias)."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "2:48:42",
+            "argumento_do_oponente": "Perguntas sobre EIA-RIMA, licenciamento por adesão e compromisso e licenciamento bifásico.",
+            "timestamp_resposta": "2:50:58",
+            "trecho": "reforma agrária. Vamos trazer um debate.",
+            "classificacao": "ignorou",
+            "comentario": "Muda para crédito agrícola e reforma agrária sem responder às perguntas sobre licenciamento."
+          }
+        ],
+        "civilidade": [
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:14:44]",
+            "tipo": "deboche",
+            "trecho": "Ele se doeu. O movimento dele, o MBL, é basicamente o movimento de playboy.",
+            "comentario": "Ridiculariza o oponente e o grupo dele em vez de responder à réplica."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:27:28]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "combatendo todas as roubalheiras do Ricardo Jones Manoel, que o Kim Kataguiri é cúmplice, já que apoia ele",
+            "comentario": "Chama o oponente de cúmplice de corrupção só por apoiar um candidato, sem apresentar base."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:36:49]",
+            "tipo": "chamar_de_mentiroso",
+            "trecho": "Que ele falou sobre o governo Erundina é mentira, mas me dispenso. De de comentar.",
+            "comentario": "Diz que o oponente mentiu e se recusa explicitamente a mostrar por quê."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:58:02]",
+            "tipo": "chamar_de_mentiroso",
+            "trecho": "Veja, o deputado Kim Kataguiri, ele é um mentiroso, porque ele faz um discurso de demagogia",
+            "comentario": "Chama o oponente de mentiroso. Depois cita um voto como incoerência, mas não demonstra nenhuma mentira."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[0:58:02]",
+            "tipo": "deboche",
+            "trecho": "combater privilégio da elite do funcionalismo e pipipi, popopó",
+            "comentario": "Ridiculariza o discurso do oponente com onomatopeia."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:03:48]",
+            "tipo": "xingamento",
+            "trecho": "aqueles tabacudos do MBL",
+            "comentario": "Ofensa direta à base/movimento do oponente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:06:47]",
+            "tipo": "deboche",
+            "trecho": "continuando com deputado que não trabalha",
+            "comentario": "Ridiculariza o oponente como alguém que não trabalha."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:06:47]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "É óbvio que não, porque só conversa com os empresários, só responde a interesse de empresário.",
+            "comentario": "Acusa o oponente de servir só a empresários, sem apresentar base."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:12:48]",
+            "tipo": "deboche",
+            "trecho": "Isso é demagogiazinha de quem não tem proposta.",
+            "comentario": "Ridiculariza a proposta do oponente com diminutivo depreciativo."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:27:01]",
+            "tipo": "palavrao",
+            "trecho": "não tem porra nenhuma que mostre que aumentar 4 anos pena pra roubo de celular vai reduzir roubo de celular",
+            "comentario": "Palavrão dirigido à proposta do oponente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:27:01]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "Ele não tá preocupado com você não ter o celular roubado, ele tá preocupado com fazer graça.",
+            "comentario": "Atribui má-fé ao oponente sem apresentar base."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:43:37]",
+            "tipo": "deboche",
+            "trecho": "esse negócio que o Kim Kataguiri falou, tudo besteira, entendeu absolutamente nada de política fiscal",
+            "comentario": "Desqualifica o oponente em bloco em vez de rebater pontos específicos."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:43:37]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "Vai vai contratar o quê, ONG privada do MBL para desviar dinheiro?",
+            "comentario": "Insinua desvio de dinheiro pelo grupo do oponente sem apresentar base. O oponente contestou depois."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[1:43:37]",
+            "tipo": "deboche",
+            "trecho": "xaveco, conversa, blá blá blá, que não sustenta na prática",
+            "comentario": "Ridiculariza a proposta do oponente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:00:36]",
+            "tipo": "deboche",
+            "trecho": "Então assim, festival de ignorância econômica.",
+            "comentario": "Ridiculariza o oponente. Há argumento antes, mas fecha com desqualificação."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:20:50]",
+            "tipo": "deboche",
+            "trecho": "provavelmente a equipe dele apresentou e ele nem leu",
+            "comentario": "Insinua, sem base, que o oponente não leu o próprio projeto."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:34:55]",
+            "tipo": "palavrao",
+            "trecho": "No debate ficou claro que o deputado não entende porra nenhuma.",
+            "comentario": "Palavrão dirigido diretamente ao oponente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:39:04]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "Kim Kataguiri, porque você está lambuzado, melado na corrupção.",
+            "comentario": "Acusa o oponente de estar envolvido em corrupção. Os dados citados são sobre um terceiro."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:47:36]",
+            "tipo": "deboche",
+            "trecho": "Agora tá pagando de coitadinho, tá pagando de vítima pra justificar.",
+            "comentario": "Ridiculariza o oponente em vez de responder."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[2:50:58]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "Veja, eu me recuso a comentar tweet assim, essas montagens que tu tá fazendo, esses negócios.",
+            "comentario": "Acusa o oponente de fabricar montagens sem apresentar base."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[3:00:20]",
+            "tipo": "deboche",
+            "trecho": "Trazendo uns negócios patético, ridículo.",
+            "comentario": "Ridiculariza os argumentos do oponente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[3:00:20]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "Ficava fazendo gracinha quando Marielle foi assassinada, e por aí vai.",
+            "comentario": "Acusação grave contra o oponente, feita no encerramento, sem base apresentada."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[3:00:20]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "a gente viu aqui que o deputado Kim Kataguiri tá lambuzado na corrupção",
+            "comentario": "Repete a acusação de corrupção sem base que envolva o próprio oponente."
+          },
+          {
+            "debatedor": "jones-manoel",
+            "timestamp": "[3:00:20]",
+            "tipo": "deboche",
+            "trecho": "Então, porra, deputado, é um dia realmente muito triste pra você.",
+            "comentario": "Zomba do oponente no encerramento, com palavrão."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:08:00]",
+            "tipo": "deboche",
+            "trecho": "Coitado, se eu for limitar pra comunista aqui, você tá lascado, porque sequer consegue eleger gente direito, né?",
+            "comentario": "Ridiculariza o oponente e o campo político dele."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:21:43]",
+            "tipo": "deboche",
+            "trecho": "que o Jones Manoel aprendeu hoje o que que é um EARRIMA",
+            "comentario": "Zomba do conhecimento do oponente fora do contexto da resposta."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[1:52:08]",
+            "tipo": "deboche",
+            "trecho": "eu sinto que eu tô vendo uma criança comer areia no parquinho, né?",
+            "comentario": "Ridiculariza o oponente comparando-o a uma criança."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[2:25:20]",
+            "tipo": "deboche",
+            "trecho": "Você me desmascarou, Jones Manoel, me desculpe. Eu realmente devo me submeter à sua supremacia.",
+            "comentario": "Sarcasmo para ridicularizar uma correção do oponente."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[2:46:33]",
+            "tipo": "deboche",
+            "trecho": "E é você que tá lá incomodando o sistema, fazendo vídeo no YouTube, vivendo de doação apoiem.",
+            "comentario": "Ridiculariza a atividade e o sustento do oponente."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[2:55:00]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "já defendeu arrastar ministro do Supremo Tribunal Federal pelo cabelo também, né?",
+            "comentario": "Acusação feita sem base e com ressalva ('salvo engano', 'não me recordo')."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[3:05:22]",
+            "tipo": "deboche",
+            "trecho": "Coitado, depois ele vai sair dessa porta, vai ver a realidade.",
+            "comentario": "Zomba do oponente no encerramento."
+          },
+          {
+            "debatedor": "kim-kataguiri",
+            "timestamp": "[3:05:22]",
+            "tipo": "deboche",
+            "trecho": "Coitado, ele não sabe nem a página",
+            "comentario": "Ridiculariza o oponente em vez de argumentar."
+          }
+        ]
+      }
+    }
+  ],
+  "uso_tokens": {
+    "input": 24,
+    "cache_lido": 15024,
+    "cache_escrito": 1085742,
+    "output": 131675
+  },
+  "extraido_em": "2026-11-30T16:19:50+00:00"
+}

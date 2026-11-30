@@ -1,0 +1,195 @@
+itens:
+- id: arg-024
+  categoria: argumentacao
+  debatedor: kim-kataguiri
+  timestamp: 0:22:25
+  trecho: Porque se você não sabe o que que é um EIA-RIMA, como é que eu vou debater com você?
+  classificacao_ia: ad_hominem
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=1345s
+- id: arg-027
+  categoria: argumentacao
+  debatedor: kim-kataguiri
+  timestamp: 0:46:45
+  trecho: Então quer dizer, a gente abre mão completamente da nossa soberania nacional, das nossas instituições, do nosso
+    Congresso Nacional
+  classificacao_ia: espantalho
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=2805s
+- id: civ-006
+  categoria: civilidade
+  debatedor: jones-manoel
+  timestamp: '1:03:48'
+  trecho: aqueles tabacudos do MBL
+  classificacao_ia: xingamento
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=3828s
+- id: civ-012
+  categoria: civilidade
+  debatedor: jones-manoel
+  timestamp: '1:43:37'
+  trecho: Vai vai contratar o quê, ONG privada do MBL para desviar dinheiro?
+  classificacao_ia: acusacao_sem_prova
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=6217s
+- id: civ-017
+  categoria: civilidade
+  debatedor: jones-manoel
+  timestamp: '2:34:55'
+  trecho: No debate ficou claro que o deputado não entende porra nenhuma.
+  classificacao_ia: palavrao
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=9295s
+- id: civ-027
+  categoria: civilidade
+  debatedor: kim-kataguiri
+  timestamp: '1:52:08'
+  trecho: eu sinto que eu tô vendo uma criança comer areia no parquinho
+  classificacao_ia: deboche
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=6728s
+- id: eng-004
+  categoria: engajamento
+  debatedor: jones-manoel
+  timestamp: 0:25:43
+  trecho: Veja, eu me recuso a comentar tweet assim, essas montagens que tu tá fazendo, esses negócios.
+  classificacao_ia: parcial
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=1543s
+- id: eng-028
+  categoria: engajamento
+  debatedor: kim-kataguiri
+  timestamp: '2:27:05'
+  trecho: não é só colocar prédio
+  classificacao_ia: rebateu
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=8825s
+- id: per-008
+  categoria: pertinencia
+  debatedor: jones-manoel
+  timestamp: '1:10:16'
+  trecho: O Piauí, ele adotou uma política bem básica. Todo celular tem um IMEI, que é chamado de chassi do celular.
+  classificacao_ia: respondeu
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=4216s
+- id: per-009
+  categoria: pertinencia
+  debatedor: jones-manoel
+  timestamp: '1:30:01'
+  trecho: Então, isso não é verdade, está incorreto. Vamos lá, o FHC criou um negócio chamado Boletim Focus.
+  classificacao_ia: respondeu
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=5401s
+- id: per-013
+  categoria: pertinencia
+  debatedor: jones-manoel
+  timestamp: '2:24:33'
+  trecho: A gente precisa construir moradia popular no centro. A gente precisa fazer com que o centro não seja só um lugar
+    de pessoas ricas.
+  classificacao_ia: parcial
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=8673s
+- id: ret-005
+  categoria: retorica
+  debatedor: jones-manoel
+  timestamp: 0:27:28
+  trecho: '[0:27:28] Não se implementa um projeto comunista no âmbito municipal, né?'
+  classificacao_ia:
+    tese_explicita: true
+    exemplo_concreto: true
+    conclusao: true
+    linguagem_acessivel: true
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=1648s
+- id: ret-015
+  categoria: retorica
+  debatedor: jones-manoel
+  timestamp: '1:47:01'
+  trecho: '[1:47:01] Então somos contra o novo teto de gastos.'
+  classificacao_ia:
+    tese_explicita: true
+    exemplo_concreto: true
+    conclusao: true
+    linguagem_acessivel: true
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=6421s
+- id: ret-026
+  categoria: retorica
+  debatedor: jones-manoel
+  timestamp: '2:59:38'
+  trecho: '[2:59:38] Então acho que que ficou muito claro a incapacidade do deputado de realmente sustentar um projeto'
+  classificacao_ia:
+    tese_explicita: true
+    exemplo_concreto: true
+    conclusao: true
+    linguagem_acessivel: true
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=10778s
+- id: ret-034
+  categoria: retorica
+  debatedor: kim-kataguiri
+  timestamp: 0:46:45
+  trecho: '[0:46:45] O PL não lista nenhuma substância.'
+  classificacao_ia:
+    tese_explicita: 1.0
+    exemplo_concreto: 1.0
+    conclusao: 0.5
+    linguagem_acessivel: 1.0
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=2805s
+- id: ret-043
+  categoria: retorica
+  debatedor: kim-kataguiri
+  timestamp: '1:52:08'
+  trecho: '[1:52:08] Você sim, eu não vi apresentar nenhuma fonte de financiamento para nenhuma proposta sua.'
+  classificacao_ia:
+    tese_explicita: true
+    exemplo_concreto: true
+    conclusao: true
+    linguagem_acessivel: true
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=6728s
+- id: ret-052
+  categoria: retorica
+  debatedor: kim-kataguiri
+  timestamp: '2:55:00'
+  trecho: '[2:55:00] e você se negou a responder as três perguntas.'
+  classificacao_ia:
+    tese_explicita: true
+    exemplo_concreto: true
+    conclusao: false
+    linguagem_acessivel: false
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=10500s
+- id: ver-web-002
+  categoria: veracidade
+  debatedor: kim-kataguiri
+  timestamp: 0:46:45
+  trecho: null
+  classificacao_ia: imprecisa
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=2805s
+- id: ver-web-015
+  categoria: veracidade
+  debatedor: kim-kataguiri
+  timestamp: '2:31:48'
+  trecho: null
+  classificacao_ia: verdadeira
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=9108s
+- id: ver-web-016
+  categoria: veracidade
+  debatedor: kim-kataguiri
+  timestamp: 0:32:32
+  trecho: null
+  classificacao_ia: imprecisa
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=1952s
+- id: ver-web-029
+  categoria: veracidade
+  debatedor: jones-manoel
+  timestamp: '1:48:45'
+  trecho: null
+  classificacao_ia: verdadeira
+  status: pendente
+  link: https://www.youtube.com/watch?v=q4T7plSBdJE&t=6525s

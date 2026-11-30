@@ -1,0 +1,182 @@
+itens:
+- id: arg-005
+  categoria: argumentacao
+  debatedor: elias-jabbour
+  timestamp: '1:11:25'
+  trecho: E a democracia que você defende é democracia que permite que a PM mate pobre
+  classificacao_ia: espantalho
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=4285s
+- id: arg-011
+  categoria: argumentacao
+  debatedor: elias-jabbour
+  timestamp: '1:31:19'
+  trecho: Liberal tem dificuldade de sair do simples para o complexo.
+  classificacao_ia: ad_hominem
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=5479s
+- id: civ-001
+  categoria: civilidade
+  debatedor: elias-jabbour
+  timestamp: 0:15:37
+  trecho: no mínimo, é muito desonesto falar que a Dilma produziu a maior crise da história do Brasil
+  classificacao_ia: acusacao_sem_prova
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=937s
+- id: civ-003
+  categoria: civilidade
+  debatedor: elias-jabbour
+  timestamp: '1:11:25'
+  trecho: quando for discutir a China, estude, por favor, sabe? Estude a China. Quando for discutir, pelo menos comigo, porque
+    vira piada pronta.
+  classificacao_ia: deboche
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=4285s
+- id: civ-007
+  categoria: civilidade
+  debatedor: elias-jabbour
+  timestamp: '1:31:19'
+  trecho: A Batalha de Stalingrado, você conhece? Já ouviu falar?
+  classificacao_ia: deboche
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=5479s
+- id: civ-int-014
+  categoria: civilidade
+  debatedor: marina-helena
+  timestamp: '1:31:37'
+  trecho: Não houve uma festa ali não.
+  classificacao_ia: interrupcao
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=5497s
+- id: eng-001
+  categoria: engajamento
+  debatedor: elias-jabbour
+  timestamp: 0:14:25
+  trecho: A Dilma começa 2015, ela não governa entre 2015 e 2016. O Eduardo Cunha, ele impõe pautas bomba no Congresso.
+  classificacao_ia: rebateu
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=865s
+- id: eng-012
+  categoria: engajamento
+  debatedor: elias-jabbour
+  timestamp: '1:13:33'
+  trecho: A receita do Paulo Guedes foi o quê? Foi venda de ativos, desinvestimento.
+  classificacao_ia: rebateu
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=4413s
+- id: per-001
+  categoria: pertinencia
+  debatedor: elias-jabbour
+  timestamp: 0:14:25
+  trecho: A Dilma termina o primeiro mandato, por exemplo, com crescimento econômico
+  classificacao_ia: respondeu
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=865s
+- id: per-014
+  categoria: pertinencia
+  debatedor: marina-helena
+  timestamp: 0:27:12
+  trecho: foi simplesmente abertura, abriu para as empresas irem para lá.
+  classificacao_ia: parcial
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=1632s
+- id: per-024
+  categoria: pertinencia
+  debatedor: marina-helena
+  timestamp: '2:09:11'
+  trecho: Ela só foi pelo Lula, ela foi pelo Lula, ué, e pelos países dos BRICS.
+  classificacao_ia: respondeu
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=7751s
+- id: ret-001
+  categoria: retorica
+  debatedor: elias-jabbour
+  timestamp: 0:09:23
+  trecho: '[0:09:23] a necessidade do Brasil se reencontrar consigo mesmo através de um grande projeto nacional de desenvolvimento'
+  classificacao_ia:
+    tese_explicita: true
+    exemplo_concreto: true
+    conclusao: true
+    linguagem_acessivel: true
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=563s
+- id: ret-004
+  categoria: retorica
+  debatedor: elias-jabbour
+  timestamp: 0:34:17
+  trecho: '[0:34:17] Todos os países do mundo que chegaram lá seguiram essa mesma receita, intervenção maciça do Estado'
+  classificacao_ia:
+    tese_explicita: true
+    exemplo_concreto: true
+    conclusao: false
+    linguagem_acessivel: false
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=2057s
+- id: ret-008
+  categoria: retorica
+  debatedor: elias-jabbour
+  timestamp: '1:02:47'
+  trecho: '[1:02:47] ditadura e democracia, elas são conceitos, categorias que têm conceitos muito, muito frágeis para sustentar'
+  classificacao_ia:
+    tese_explicita: true
+    exemplo_concreto: true
+    conclusao: true
+    linguagem_acessivel: false
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=3767s
+- id: ret-030
+  categoria: retorica
+  debatedor: marina-helena
+  timestamp: 0:46:53
+  trecho: '[0:47:01] Então foi um mecanismo de defesa de governos gastadores.'
+  classificacao_ia:
+    tese_explicita: true
+    exemplo_concreto: true
+    conclusao: true
+    linguagem_acessivel: true
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=2813s
+- id: ret-041
+  categoria: retorica
+  debatedor: marina-helena
+  timestamp: '1:56:52'
+  trecho: '[1:56:52] Eu não, eu particularmente, eu acho que a lei, da maneira como foi feita, foi errada.'
+  classificacao_ia:
+    tese_explicita: true
+    exemplo_concreto: true
+    conclusao: true
+    linguagem_acessivel: true
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=7012s
+- id: ver-web-005
+  categoria: veracidade
+  debatedor: elias-jabbour
+  timestamp: 0:25:09
+  trecho: null
+  classificacao_ia: inverificavel
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=1509s
+- id: ver-web-020
+  categoria: veracidade
+  debatedor: elias-jabbour
+  timestamp: '1:23:09'
+  trecho: null
+  classificacao_ia: imprecisa
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=4989s
+- id: ver-web-021
+  categoria: veracidade
+  debatedor: marina-helena
+  timestamp: 0:14:25
+  trecho: null
+  classificacao_ia: verdadeira
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=865s
+- id: ver-web-034
+  categoria: veracidade
+  debatedor: marina-helena
+  timestamp: '1:56:52'
+  trecho: null
+  classificacao_ia: imprecisa
+  status: pendente
+  link: https://www.youtube.com/watch?v=552WvHu7n4s&t=7012s

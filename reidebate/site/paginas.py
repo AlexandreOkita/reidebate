@@ -518,7 +518,8 @@ def _bloco_debatedor(video: Video, slug: str, cat_id: str, base: Base, mapa) -> 
   <header><h4><a href="../debatedores/{e(slug)}.html">{e(nome)}</a></h4>
   <p class="nota-cat">{nota_txt(item['nota'])}</p></header>
   {revisar}
-  {_checagem_web(video, slug) if cat_id == "veracidade" else ""}
+  {_bloco_ocorrencias(item, video) if "ocorrencias" in item else ""}
+  {_checagem_web(video, slug) if cat_id == "veracidade" and "ocorrencias" not in item else ""}
   {''.join(rodadas)}
 </article>"""
 

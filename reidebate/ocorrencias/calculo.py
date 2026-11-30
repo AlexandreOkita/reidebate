@@ -39,7 +39,10 @@ def calcular_video(video: dict, transcricao: dict, extraido: dict, checagem: dic
     for cat, itens in oc.items():
         ia = [o for o in itens if not o.get("automatica") and o.get("fonte_veredito") != "checagem_web"]
         if ia and len(extraido["rodadas"]) > 1:
-            conf = sum(1 for o in ia if 2 in o.get("rodadas", []) and 1 in o.get("rodadas", []))
+            if cat == "retorica":  # os turnos são fixos: mede se o checklist bateu entre as rodadas
+                conf = sum(1 for o in ia if not o.get("classificacao_divergente"))
+            else:
+                conf = sum(1 for o in ia if 2 in o.get("rodadas", []) and 1 in o.get("rodadas", []))
             concordancia[cat] = round(conf / len(ia), 2)
 
     notas: dict[str, dict] = {}

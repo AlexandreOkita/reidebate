@@ -1,0 +1,2982 @@
+{
+  "video": "3-irmaos-elias-x-marina",
+  "versao_metodologia": "2026-11-30.auditavel-1",
+  "backend": "claude-code",
+  "modelo": "opus",
+  "rodadas": [
+    {
+      "rotulos": {
+        "Debatedor 1": "elias-jabbour",
+        "Debatedor 2": "marina-helena"
+      },
+      "categorias": {
+        "retorica": [
+          {
+            "turno": "T01",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:05:33] eu acredito que o Estado brasileiro é grande demais e ele toma conta de coisa demais e acaba não entregando nem o básico",
+            "comentario": "Diz claramente o que defende (livre mercado, segurança, reforma do Judiciário). Dá um exemplo concreto: o governo levou quase um ano para levantar em quantas empresas tinha participação. Fecha retomando as bandeiras.",
+            "debatedor": "marina-helena",
+            "timestamp": "0:04:50"
+          },
+          {
+            "turno": "T02",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:09:23] a necessidade do Brasil se reencontrar consigo mesmo através de um grande projeto nacional de desenvolvimento",
+            "comentario": "Tese clara: reindustrialização. Dá um dado: o Brasil foi a 7ª economia industrial nos anos 80. Fecha resumindo a pauta. Usa um pouco de jargão ('sine qua non', 'contradições'), mas explica a ideia central.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:09:23"
+          },
+          {
+            "turno": "T03",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:14:25] Então, para mim, o saldo foi tenebroso em termos de da vida da população",
+            "comentario": "Posição clara contra o governo Dilma. Traz dados: renda média de 2013 só recuperada em 2024, queda de 7 pontos do PIB, 4 milhões a mais de desempregados. Termina com uma pergunta ligada a esses dados.",
+            "debatedor": "marina-helena",
+            "timestamp": "0:14:25"
+          },
+          {
+            "turno": "T04",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": false,
+            "trecho": "[0:15:55] a crise que começa em 2015 não é uma crise provocada por uma política heterodoxa, é uma crise provocada por uma política ortodoxa",
+            "comentario": "Tese clara. Dá exemplos: pautas-bomba de Eduardo Cunha, desemprego de 4,5% para 10%, Joaquim Levy. Fecha com 'a Dilma não governou a partir de 2015'. Os termos 'ortodoxa/heterodoxa' são centrais e não foram explicados.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:15:37"
+          },
+          {
+            "turno": "T05",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:21:05] É um Estado inchado que se mete onde não deve e que traz depois um monte de problema que quem assume tem que resolver.",
+            "comentario": "Exemplos concretos: Abreu e Lima superfaturada 9 vezes, Comperj, plano de investimento de 200 bilhões da Petrobras. A frase final liga esses casos à tese.",
+            "debatedor": "marina-helena",
+            "timestamp": "0:20:44"
+          },
+          {
+            "turno": "T06",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:24:00] Taxa de juros é o seguinte: é o sequestro do Banco Central pelo sistema financeiro",
+            "comentario": "Dá dados: cerca de 500 estatais no Brasil contra 6 mil nos EUA; dívida/PIB de 80% com juros de 14%. Fecha dizendo que os juros altos não têm a ver com o tamanho do Estado.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:24:00"
+          },
+          {
+            "turno": "T07",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[0:29:04] é exatamente o que o Brasil tentou diversas vezes e deu muito, muito errado",
+            "comentario": "Exemplos: ditadura militar, PND, PAC, China de Mao. Termina numa afirmação nova ('ditadura de mercado') em vez de amarrar os exemplos à tese de que o modelo estatal fracassou.",
+            "debatedor": "marina-helena",
+            "timestamp": "0:29:04"
+          },
+          {
+            "turno": "T08",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": false,
+            "trecho": "[0:34:17] Todos os países do mundo que chegaram lá seguiram essa mesma receita, intervenção maciça do Estado",
+            "comentario": "Exemplos: Bismarck, Hamilton, 96 conglomerados estatais na China. Acaba numa pergunta solta sobre expectativa de vida, sem fechar. Usa jargão sem explicar ('efeitos de encadeamento', 'ciclo de acumulação', 'policymaker').",
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:34:17"
+          },
+          {
+            "turno": "T09",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:37:39] Então o Brasil tem taxas de juros altas porque o nosso governo e os 20 anos do PT foram exatamente isso, gastam demais.",
+            "comentario": "Exemplos: 9 calotes externos, confisco, inflação de 80% num mês. Explica a diferença entre juros de curto e de longo prazo. Fecha a tese e faz a pergunta.",
+            "debatedor": "marina-helena",
+            "timestamp": "0:37:39"
+          },
+          {
+            "turno": "T10",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": false,
+            "trecho": "[0:42:07] A taxa de juros brasileira é alta porque o Banco Central é capturado, é um instrumento de poder no Brasil",
+            "comentario": "Exemplos: diretores do Copom que vêm do mercado e voltam para ele, os 8 'BNDES' da Alemanha, os chaebols coreanos. Fecha cobrando um exemplo histórico. 'Copom', 'overnight' e 'base material' não são explicados.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:41:39"
+          },
+          {
+            "turno": "T11",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:47:01] Então foi um mecanismo de defesa de governos gastadores.",
+            "comentario": "Contesta que a moeda seja criação do Estado e defende o Banco Central. Exemplos: troca com sal, Argentina, inflação média de 6% com meta de 4% no governo Dilma. Fecha ligando gasto do governo à inflação.",
+            "debatedor": "marina-helena",
+            "timestamp": "0:46:53"
+          },
+          {
+            "turno": "T12",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:52:08] O princípio fundante da economia americana é o protecionismo desde Alexander Hamilton",
+            "comentario": "Exemplos: estatização de semicondutores por Trump, Banco da Inglaterra, investimento privado de 16% a 17% desde 2016. Fecha reafirmando o protecionismo americano. Usa 'fiduciária' sem explicar, mas é ponto secundário.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:50:38"
+          },
+          {
+            "turno": "T13",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:52:44] O teto de gastos funcionou e ele reduziu drasticamente a taxa de juros.",
+            "comentario": "Dados: juro real de quase 9% para 2%, dívida 3,6% menor, impulso fiscal de 4,5% do PIB. Fecha explicando a inflação por oferta e demanda.",
+            "debatedor": "marina-helena",
+            "timestamp": "0:52:44"
+          },
+          {
+            "turno": "T14",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:58:46] toda a história do capitalismo é a história em que o Estado é o investidor em primeira instância",
+            "comentario": "Exemplos: de cada US$100, só 25 vão para a produção nos EUA e 97 na China; R$1 trilhão do orçamento vai para os bancos. Fecha na dívida pública como instrumento do Estado. Explica 'financeirização' com exemplo.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:57:41"
+          },
+          {
+            "turno": "T15",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:01:11] nas mais de 300 páginas desse livro, em nenhum momento você fala a palavra ditadura",
+            "comentario": "Critica omissões do livro. Exemplos: Grande Salto Adiante, 40 milhões de famintos, Praça da Paz Celestial. Fecha com uma pergunta direta.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:01:11"
+          },
+          {
+            "turno": "T16",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": false,
+            "trecho": "[1:02:47] ditadura e democracia, elas são conceitos, categorias que têm conceitos muito, muito frágeis para sustentar",
+            "comentario": "Exemplos: 800 bases militares dos EUA, população carcerária negra, expectativa de vida na China de 35 para 60 anos. Fecha na crítica à democracia liberal. 'Formações econômico-sociais' não é explicado.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:02:47"
+          },
+          {
+            "turno": "T17",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:07:55] Primeiro, ditadura e democracia, isso para mim é fundamental, Elias Jabbour.",
+            "comentario": "Defende a alternância de poder. Exemplos: foto do tanque na Paz Celestial, Venezuela, vídeo citado sobre pena de morte. Fecha ligando esses exemplos à defesa da democracia.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:07:55"
+          },
+          {
+            "turno": "T18",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:11:25] Marina Helena, você defende a sua democracia, a democracia dos banqueiros, dos ricos",
+            "comentario": "Exemplos: 8 partidos na China, 30% da pesquisa em ciências humanas, venda da TAG por 8,6 bilhões de dólares. Fecha a tese antes de perguntar.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:11:25"
+          },
+          {
+            "turno": "T19",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:14:16] Então essas empresas todas que você tá falando aí, por venda de ativos, por colocar gente técnica e competente, elas foram muito melhores do que no governo Dilma.",
+            "comentario": "Dados: prejuízo de 60 bi, ativos de 500 para 850 bi, dívida de 500 para 250 bi, lucro de 700 bi. Fecha ligando esses números ao enfrentamento da pandemia.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:13:33"
+          },
+          {
+            "turno": "T20",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:18:21] Esse gráfico de liberdade econômica, Marina Helena, é uma piada, né?",
+            "comentario": "Exemplos: lucro das estatais via venda de ativos, 700 mil mortes, dívida 3,6% menor. Fecha acusando crime na pandemia.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:18:21"
+          },
+          {
+            "turno": "T21",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:21:02] Não, só um ponto, não tem nada a ver 700 mil mortes.",
+            "comentario": "Exemplos: Pix, auxílio emergencial, devolução de recursos do BNDES. Depois amarra Hamas, Cuba e China na pergunta sobre ditaduras.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:21:02"
+          },
+          {
+            "turno": "T22",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:23:09] Eu defendo a China porque ela retirou 1 bilhão de pessoas da linha da pobreza em 40 anos.",
+            "comentario": "Exemplos: 50 milhões de pessoas com insegurança alimentar nos EUA, sanções a Cuba, Iraque. Fecha invertendo a acusação ('quem defende ditadura aqui é você').",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:23:09"
+          },
+          {
+            "turno": "T23",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:28:11] a gente precisa garantir a alternância de poder.",
+            "comentario": "Exemplos: Venezuela, Itália de Mussolini. Fecha com a alternância de poder como garantia contra ditaduras.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:28:11"
+          },
+          {
+            "turno": "T24",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:31:38] Então, comparar fascismo com comunismo não cabe.",
+            "comentario": "Exemplos: Stalingrado, aulas em universidade chinesa, venda de ações do BB ao BTG. Fecha dizendo que há vários modelos de democracia e então pergunta.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:31:19"
+          },
+          {
+            "turno": "T25",
+            "tese_explicita": false,
+            "exemplo_concreto": false,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[1:34:05] não faço a menor ideia, não sei que operação foi essa",
+            "comentario": "Diálogo curto em que ela admite não conhecer o caso. Não há tese nem argumento.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:33:34"
+          },
+          {
+            "turno": "T26",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:35:07] Nós somos uma das economias mais fechadas do mundo.",
+            "comentario": "Exemplos: protecionismo maior que o da Coreia, 48h trabalhadas na China, crescimento do Paraguai. Fecha no ciclo gasto–juros–poupança. Promete checar o caso do BB.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:34:51"
+          },
+          {
+            "turno": "T27",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:39:02] Porque investimento gera renda, renda gera poupança, não é o contrário.",
+            "comentario": "Dados: carga tributária de EUA, Brasil e UE; investimento de 42% do PIB na China; carga de 10% no Paraguai. Fecha recapitulando os pontos.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:39:02"
+          },
+          {
+            "turno": "T28",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:42:59] Minha proposta para melhorar a educação no Brasil é ter direito de escolha",
+            "comentario": "Exemplos: custo por aluno, Liceu Coração de Jesus, homeschooling. Fecha retomando a liberdade de escolha com financiamento público.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:42:59"
+          },
+          {
+            "turno": "T29",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:46:32] Então é impossível discutir educação sem falar que país nós queremos, qual o nosso projeto nacional.",
+            "comentario": "Exemplos: US$1 trilhão de Biden, programa 6G coreano com 1 milhão de empregos. Retoma a tese, mas termina numa digressão sobre os liberais.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:46:32"
+          },
+          {
+            "turno": "T30",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:50:55] O ponto da questão da escala 6 por 1, pessoal, isso é uma questão que é civilizacional.",
+            "comentario": "Exemplos: multas à escala 996 na China, lucro dos supermercados, MEIs. Fecha comparando com o fim da escravidão.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:50:27"
+          },
+          {
+            "turno": "T31",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:53:37] O problema é que você não muda isso por decreto.",
+            "comentario": "Exemplos: 48h semanais na China contra 39h no Brasil, robotização nos supermercados. Fecha: mudar por lei não resolve.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:53:37"
+          },
+          {
+            "turno": "T32",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:56:52] Eu não, eu particularmente, eu acho que a lei, da maneira como foi feita, foi errada.",
+            "comentario": "Dado: 3 de cada R$10 do Bolsa Família vão para apostas; propaganda para crianças. Fecha: 'não teria votado assim'.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:56:52"
+          },
+          {
+            "turno": "T33",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:58:28] Proibir, pô, proibir, simples assim.",
+            "comentario": "Exemplo: França e Inglaterra restringindo redes para jovens. Fecha dizendo que as bets prejudicam o país.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:58:28"
+          },
+          {
+            "turno": "T34",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:00:25] Corta os impostos. A minha resposta para ela é essa: cortar imposto.",
+            "comentario": "Dados: gasto de mais de 40% do PIB, R$1 trilhão em juros, Bolsa Família de 1,5% do PIB. Fecha: corte de gastos leva a impostos menores e a emprego.",
+            "debatedor": "marina-helena",
+            "timestamp": "2:00:25"
+          },
+          {
+            "turno": "T35",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:03:41] A única forma de reduzir desigualdade é taxar rico, juros e dividendos.",
+            "comentario": "Exemplos: R$1 trilhão para os bancos, Bolsa Família no Nordeste, 144 bancos estatais na China. Fecha no financiamento da produção pelos bancos.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:03:41"
+          },
+          {
+            "turno": "T36",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:07:11] Hoje viver na China não é por uma questão ideológica, não. É muito melhor do que viver nos Estados Unidos.",
+            "comentario": "Exemplos: população de 1,4 bilhão, sem-teto nos EUA, 50 milhões com insegurança alimentar. Fecha convidando o público a visitar os dois países.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:07:11"
+          },
+          {
+            "turno": "T37",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:09:31] Mas a Dilma só foi para os BRICS por isso, porque foi nomeada pelo presidente Lula",
+            "comentario": "Exemplo: lobby pela entrada do Irã nos BRICS. Fecha: foi indicação, não mérito.",
+            "debatedor": "marina-helena",
+            "timestamp": "2:09:31"
+          },
+          {
+            "turno": "T38",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:12:21] E eu realmente acredito que menos impostos dá mais retorno para a sociedade.",
+            "comentario": "Exemplos: menos mortes por habitante nos EUA; Brasil com o pior retorno de impostos pelo 15º ano seguido. Fecha: reduzir o Estado para entregar mais.",
+            "debatedor": "marina-helena",
+            "timestamp": "2:12:21"
+          },
+          {
+            "turno": "T39",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[2:14:36] Estados Unidos entrega guerra, matança, pilhagem no mundo",
+            "comentario": "Exemplos: 45 mil km de trem de alta velocidade, metrô em 44 cidades, tratamento de US$25 mil nos EUA. Termina num bate-boca sobre desigualdade, sem fechar o raciocínio.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:14:36"
+          },
+          {
+            "turno": "T40",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:20:56] é um setor no Brasil que deu certo porque é forte, com forte intervenção do governo, é uma grande mentira.",
+            "comentario": "Exemplos: abertura feita por Antônio Cabrera, concorrência com a Parmalat no leite. Fecha reafirmando que a abertura explica o sucesso do agro.",
+            "debatedor": "marina-helena",
+            "timestamp": "2:20:56"
+          },
+          {
+            "turno": "T41",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[2:23:18] O agro brasileiro, ele é produto do Estado brasileiro.",
+            "comentario": "Exemplos: Embrapa, imposto de 1% do agro, o paper 'Forests There, Agriculture Here'. Termina em outro tema (EUA e Caiado) sem amarrar a tese. Explica a competitividade cambial versus a estrutural.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:23:18"
+          },
+          {
+            "turno": "T42",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:26:19] uma das coisas que me preocupam demais é a censura, que foi trazida para o nosso país por conta do nosso Judiciário",
+            "comentario": "Exemplos: o inquérito aberto em 2018, prisão de jornalista. Fecha com perguntas sobre impeachment e sobre a China.",
+            "debatedor": "marina-helena",
+            "timestamp": "2:26:19"
+          },
+          {
+            "turno": "T43",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:28:16] primeiro que eu sou contra impeachment do Alexandre de Moraes",
+            "comentario": "Exemplos: Moro, Gilmar Mendes, big techs chinesas. Fecha defendendo big techs nacionais para o Brasil.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:28:16"
+          },
+          {
+            "turno": "T44",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:33:23] Então, é só para deixar isso bem claro, que na China existe censura.",
+            "comentario": "Exemplos: TikTok, pontuação social na China, condenação de Lula por 9 juízes em 3 instâncias. Fecha na preocupação com censura no Brasil.",
+            "debatedor": "marina-helena",
+            "timestamp": "2:33:23"
+          },
+          {
+            "turno": "T45",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:36:46] Na China é público e nos Estados Unidos tá na mão de meia dúzia de bilionários.",
+            "comentario": "Exemplos: minuta de golpe, livro do brigadeiro, promessa de Flávio Bolsonaro sobre terras raras. Fecha o ponto sobre Bolsonaro e faz a pergunta.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:36:46"
+          },
+          {
+            "turno": "T46",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[2:38:49] Hoje, nós temos, sim, liberdade de expressão no mundo e uma difusão de ideias porque nós temos eh redes livres",
+            "comentario": "Exemplos: IOF, Lei das Estatais, emendas de 100 milhões. Termina abrindo outra pergunta (crime organizado) sem amarrar.",
+            "debatedor": "marina-helena",
+            "timestamp": "2:38:49"
+          },
+          {
+            "turno": "T47",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[2:44:18] E as big techs, elas são um braço fundamental do poder político dos Estados Unidos hoje no mundo",
+            "comentario": "Exemplos: 20 milhões de disparos de WhatsApp em 2018, Zuckerberg, eleição na Colômbia. Termina na relação com a China, outro tema.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:44:18"
+          },
+          {
+            "turno": "T48",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:52:00] E ao contrário do Elias Jabbour, eu acredito que isso é possível graças às redes sociais.",
+            "comentario": "Considerações finais. Dados: emendas de 100 milhões, 90% dos eleitores decidem na última semana. Fecha pedindo indicação de voto.",
+            "debatedor": "marina-helena",
+            "timestamp": "2:52:00"
+          },
+          {
+            "turno": "T49",
+            "tese_explicita": true,
+            "exemplo_concreto": false,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[2:53:51] A nossa ideia é muito objetiva, nós trabalhamos com o Projeto Nacional de Desenvolvimento pela via da nossa reindustrialização.",
+            "comentario": "Considerações finais com agradecimentos e divulgação da campanha. Não traz exemplo concreto nem fecha um argumento.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:53:51"
+          }
+        ],
+        "veracidade": [
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:14:25",
+            "afirmacao": "O PIB caiu cerca de 7 pontos percentuais na crise do governo Dilma.",
+            "trecho": "A gente tá falando de 7 pontos percentuais da produção, do PIB que despencou.",
+            "veredito": "verdadeira",
+            "comentario": "Na recessão de 2015-2016, o PIB caiu cerca de 3,5% e 3,3%, o que dá uma queda acumulada próxima de 7%."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:14:25",
+            "afirmacao": "A crise gerou 4 milhões de desempregados a mais.",
+            "trecho": "Nós tivemos 4 milhões a mais de desempregados.",
+            "veredito": "imprecisa",
+            "comentario": "O número de desempregados subiu bem mais do que 4 milhões. Foi de cerca de 6,5 milhões em 2014 para mais de 11 milhões em meados de 2016 (PNAD Contínua)."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:20:44",
+            "afirmacao": "A Petrobras anunciou um programa de investimentos de US$ 200 bilhões.",
+            "trecho": "Petrobras anunciou um programa de investimento de 200 bilhões de dólares na época.",
+            "veredito": "verdadeira",
+            "comentario": "O Plano de Negócios 2010-2014 previa cerca de US$ 224 bilhões e era apontado como um dos maiores do setor de energia."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:20:44",
+            "afirmacao": "A refinaria Abreu e Lima foi superfaturada 9 vezes.",
+            "trecho": "Abreu e Lima, 9 vezes superfaturada.",
+            "veredito": "imprecisa",
+            "comentario": "O custo final ficou cerca de 8 a 9 vezes acima da estimativa inicial, mas esse aumento não foi todo superfaturamento. Houve superfaturamento apurado, só que em parcela menor."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:37:39",
+            "afirmacao": "O Brasil deu 9 calotes na dívida externa.",
+            "trecho": "9 calotes externos, tivemos confisco, calote interno",
+            "veredito": "verdadeira",
+            "comentario": "Levantamentos históricos (Reinhart e Rogoff) registram cerca de 9 episódios de calote externo do Brasil. O confisco do Plano Collor de fato ocorreu."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:37:39",
+            "afirmacao": "O Brasil já teve 80% de inflação em um mês.",
+            "trecho": "Aqui a gente já teve 80% de inflação num mês.",
+            "veredito": "verdadeira",
+            "comentario": "Em março de 1990, a inflação mensal ficou em torno de 82%."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:49:18",
+            "afirmacao": "No governo Dilma a meta de inflação era 4% e a inflação média foi 6%.",
+            "trecho": "A meta era 4%, a inflação foi em média de 6%",
+            "veredito": "imprecisa",
+            "comentario": "O centro da meta era 4,5%. A média do IPCA entre 2011 e 2015 ficou perto de 7%, puxada pelos 10,7% de 2015."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:52:44",
+            "afirmacao": "Com o teto de gastos, o juro real caiu de quase 9% no governo Dilma para 2%.",
+            "trecho": "a taxa de juro real do Brasil viesse de quase 9% no governo Dilma para 2%",
+            "veredito": "imprecisa",
+            "comentario": "A queda forte é real. Mas os juros reais ficaram em torno de 7% a 8% no pico, em 2015-2016, e a queda abaixo de 2% veio também com a Selic de pandemia."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:52:44",
+            "afirmacao": "O governo Bolsonaro terminou com uma dívida 3,6% menor do que quando começou.",
+            "trecho": "conseguiu sair sair dos 4 anos com uma dívida 3,6% menor do que entrou",
+            "veredito": "imprecisa",
+            "comentario": "A dívida bruta em relação ao PIB caiu de fato entre 2018 e 2022, mas a queda foi de cerca de 2 a 3 pontos percentuais, conforme a série. O valor de 3,6 é discutível."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:42:59",
+            "afirmacao": "O Brasil gasta 6% do PIB com educação.",
+            "trecho": "Nós gastamos 6% de tudo aquilo que a gente, da renda que a gente produz, com educação.",
+            "veredito": "verdadeira",
+            "comentario": "O gasto público com educação fica em torno de 5,5% a 6% do PIB, acima da média da OCDE."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:53:37",
+            "afirmacao": "Na China se trabalham 48 horas semanais em média, contra 39 no Brasil.",
+            "trecho": "48 horas versus 39 vive no Brasil.",
+            "veredito": "verdadeira",
+            "comentario": "O órgão oficial de estatística da China aponta cerca de 48-49 horas semanais. No Brasil, a média de horas habituais fica perto de 39."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:56:52",
+            "afirmacao": "De cada R$ 10 do Bolsa Família, R$ 3 são gastos em bets.",
+            "trecho": "de cada R$10 que vai para o Bolsa Família, R$10 que vai pro Bolsa Família, 3 são gastos em bets",
+            "veredito": "imprecisa",
+            "comentario": "Nota do Banco Central de 2024 estimou cerca de R$ 3 bilhões enviados a bets num mês por beneficiários. Isso equivale a cerca de 20% do valor pago, não 30%."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "2:00:25",
+            "afirmacao": "O governo Lula vai aumentar a carga tributária em quase 10% do PIB.",
+            "trecho": "nesse governo do Lula, ele vai aumentar a carga tributária em quase 10% do PIB",
+            "veredito": "falsa",
+            "comentario": "A carga tributária subiu poucos pontos percentuais do PIB no período, longe de 10 pontos."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "2:20:56",
+            "afirmacao": "Antônio Cabrera virou ministro da Agricultura aos 29 anos.",
+            "trecho": "o Antônio Cabrera, que com 29 anos ele entrou no Ministério da Agricultura",
+            "veredito": "verdadeira",
+            "comentario": "Antônio Cabrera assumiu o ministério em 1990, no governo Collor, ainda muito jovem."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "2:33:23",
+            "afirmacao": "Lula foi condenado por 9 juízes em 3 instâncias.",
+            "trecho": "A condenação do Lula aconteceu por 9 juízes em 3 instâncias.",
+            "veredito": "verdadeira",
+            "comentario": "No caso do triplex: Moro, 3 desembargadores do TRF-4 e 5 ministros do STJ, total de 9 juízes. O STF depois anulou as condenações."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:15:55",
+            "afirmacao": "Em 2015 o desemprego saiu de 4,5% para 10% em 2 ou 3 meses.",
+            "trecho": "a sair de 4,5% de desemprego para 10%",
+            "veredito": "imprecisa",
+            "comentario": "O desemprego subiu de cerca de 4-6,5% (conforme a pesquisa) para cerca de 10-11%, mas ao longo de 1 a 2 anos, não em poucos meses."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:15:55",
+            "afirmacao": "Dilma cortou de 20% a 40% dos gastos correntes.",
+            "trecho": "ela cortou de 20 a 40% dos gastos correntes",
+            "veredito": "falsa",
+            "comentario": "O ajuste de 2015 foi bem menor que isso. Os gastos correntes não caíram de 20% a 40%. O próprio debatedor admite que não tem o número de cabeça."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:25:09",
+            "afirmacao": "O Brasil tem dívida de 80% do PIB e juros de 14%.",
+            "trecho": "o Brasil ter uma relação dívida-PIB de 80% e uma taxa de juros de 14%",
+            "veredito": "verdadeira",
+            "comentario": "A dívida bruta fica perto de 77-80% do PIB e a Selic ficou entre 14% e 15% nesse período."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:02:47",
+            "afirmacao": "Os EUA têm 800 bases militares no mundo.",
+            "trecho": "uma democracia com 800 bases militares no mundo",
+            "veredito": "verdadeira",
+            "comentario": "As estimativas mais citadas ficam entre 750 e 800 bases no exterior."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:02:47",
+            "afirmacao": "Os negros são 14% da população dos EUA, mas 80% dos presos.",
+            "trecho": "14% da população é negra, só que 80% da população encarcerada nos Estados Unidos é negra",
+            "veredito": "falsa",
+            "comentario": "Os negros são cerca de 13-14% da população dos EUA e cerca de 35-38% dos presos, não 80%."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:02:47",
+            "afirmacao": "A expectativa de vida na China passou de 35 anos em 1949 para 60 em 1978.",
+            "trecho": "expectativa de vida da China em 49, 35 anos, expectativa de vida na China em 78, 60 anos de idade",
+            "veredito": "imprecisa",
+            "comentario": "A tendência está certa. Mas as estimativas para 1978 ficam em torno de 65-66 anos."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:02:47",
+            "afirmacao": "Documentos da CIA dizem que não houve massacre na Praça da Paz Celestial.",
+            "trecho": "Hoje, as cartas classificadas pelos Estados Unidos, pela CIA, falam que não houve massacre.",
+            "veredito": "falsa",
+            "comentario": "Os 'Tiananmen Papers' não são documentos da CIA. Telegramas diplomáticos que já perderam o sigilo registram centenas ou milhares de mortos. Alguns só dizem que as mortes não ocorreram dentro da praça em si."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:11:25",
+            "afirmacao": "A China tem 8 partidos políticos.",
+            "trecho": "a China tem 8 partidos políticos",
+            "veredito": "verdadeira",
+            "comentario": "Existem 8 partidos menores legalizados, além do Partido Comunista, todos subordinados à liderança do PCCh."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:23:09",
+            "afirmacao": "A China tirou 1 bilhão de pessoas da pobreza em 40 anos.",
+            "trecho": "ela retirou 1 bilhão de pessoas da linha da pobreza em 40 anos",
+            "veredito": "imprecisa",
+            "comentario": "As estimativas do Banco Mundial e do governo chinês falam em cerca de 800 milhões de pessoas."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:23:09",
+            "afirmacao": "Os EUA têm 50 milhões de pessoas em insegurança alimentar.",
+            "trecho": "tem 50 milhões de pessoas vivendo em insegurança alimentar",
+            "veredito": "verdadeira",
+            "comentario": "O Departamento de Agricultura dos EUA (USDA) estimou cerca de 44 a 47 milhões nos anos recentes. O número foi arredondado."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:31:38",
+            "afirmacao": "O Banco do Brasil vendeu ao BTG ativos de valor de face de R$ 2,9 bilhões por R$ 371 milhões.",
+            "trecho": "venda de ações do Banco do Brasil para o BTG Pactual, com valor de face de 2,9 bilhões para 371 milhões de reais",
+            "veredito": "imprecisa",
+            "comentario": "Os valores conferem com a cessão de uma carteira de crédito em grande parte em perdas, feita em 2020. Não foi venda de ações."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:39:02",
+            "afirmacao": "A carga tributária é de 25% a 27% do PIB nos EUA, 32% no Brasil e 40% na União Europeia.",
+            "trecho": "Estados Unidos, a carga tributária de 25 a 27% do PIB. Brasil é 32 e a União Europeia 40%.",
+            "veredito": "verdadeira",
+            "comentario": "Os números são compatíveis com os dados da OCDE e da Receita Federal."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:03:41",
+            "afirmacao": "O Bolsa Família paga R$ 200.",
+            "trecho": "Qual que é o valor do Bolsa Família? R$200.",
+            "veredito": "falsa",
+            "comentario": "Desde 2023 o benefício mínimo é de R$ 600 por família, com adicionais."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:14:36",
+            "afirmacao": "A China construiu 45 mil km de trem de alta velocidade em 20 anos.",
+            "trecho": "A China, a China construiu em 20 anos 45 mil quilômetros de trem de alta velocidade.",
+            "veredito": "verdadeira",
+            "comentario": "A rede chinesa passou de 45 mil km por volta de 2023-2024, quase toda construída desde 2008."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:28:16",
+            "afirmacao": "Gilmar Mendes impediu Dilma de nomear Lula ministro.",
+            "trecho": "Gilmar Mendes proibiu, o que que o Gilmar Mendes proibiu, proibiu a Dilma de nomear o ministro",
+            "veredito": "verdadeira",
+            "comentario": "Em março de 2016, Gilmar Mendes suspendeu em decisão liminar a posse de Lula na Casa Civil."
+          }
+        ],
+        "pertinencia": [
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:14:25",
+            "quem_perguntou": "Marina Helena",
+            "pergunta": "Por que você acredita que a Dilma é uma líder tão boa? O que de bom a Dilma fez?",
+            "timestamp_resposta": "0:15:55",
+            "trecho": "A Dilma termina o primeiro mandato, por exemplo, com crescimento econômico",
+            "classificacao": "respondeu",
+            "comentario": "Nega a premissa de que ela foi a maior líder, cita resultados do primeiro mandato e atribui a crise de 2015 a outros fatores."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:27:12",
+            "quem_perguntou": "Elias Jabbour",
+            "pergunta": "Qual a receita, a partir de Estado mínimo e livre comércio, para o Brasil se reindustrializar e chegar à fronteira tecnológica? Cite um país que conseguiu isso.",
+            "timestamp_resposta": "0:29:04",
+            "trecho": "foi simplesmente abertura, abriu para as empresas irem para lá.",
+            "classificacao": "parcial",
+            "comentario": "Critica o modelo desenvolvimentista e diz que a China cresceu por abertura, mas não apresenta uma receita liberal. Só cita os EUA depois (0:41:46), sem desenvolver."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:41:33",
+            "quem_perguntou": "Marina Helena",
+            "pergunta": "Por que você acredita que as taxas de juros no Brasil são altas?",
+            "timestamp_resposta": "0:41:48",
+            "trecho": "A taxa de juros brasileira é alta porque o Banco Central é capturado, é um instrumento de poder no Brasil, a taxa de juros.",
+            "classificacao": "respondeu",
+            "comentario": "Responde diretamente e desenvolve a tese da captura do Banco Central."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:52:08",
+            "quem_perguntou": "Elias Jabbour",
+            "pergunta": "Se o teto de gastos deveria abrir espaço para o setor privado, por que o investimento privado ficou tão baixo desde 2016?",
+            "timestamp_resposta": "0:52:44",
+            "trecho": "foi exatamente o teto de gasto que permitiu que a taxa de juro real do Brasil viesse de quase 9% no governo Dilma para 2%, despencou.",
+            "classificacao": "respondeu",
+            "comentario": "Contesta a premissa, diz que houve boom privado e atribui a interrupção à pandemia."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:52:44",
+            "quem_perguntou": "Marina Helena",
+            "pergunta": "Por que você não defende o modelo americano em vez do chinês?",
+            "timestamp_resposta": "0:57:41",
+            "trecho": "O que eu não defendo é o grau de financeirização pela qual passa a economia americana.",
+            "classificacao": "respondeu",
+            "comentario": "Diz que defende o nível de intervenção estatal dos EUA, mas não a financeirização."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:01:11",
+            "quem_perguntou": "Marina Helena",
+            "pergunta": "O que aconteceu no Grande Salto Adiante e na Praça da Paz Celestial, e por que não cita esses episódios no livro?",
+            "timestamp_resposta": "1:02:47",
+            "trecho": "Eu não falo do grande salto à frente. Eu falo do grande salto à frente. Foi uma política equivocada de Mao Tsé-Tung.",
+            "classificacao": "respondeu",
+            "comentario": "Antes discute os conceitos de ditadura e democracia, mas depois fala dos dois episódios e dá sua visão."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:11:25",
+            "quem_perguntou": "Elias Jabbour",
+            "pergunta": "Qual o balanço da desestatização no governo Bolsonaro, em especial da TAG e da NTS, já que a Petrobras hoje paga pelos dutos que vendeu?",
+            "timestamp_resposta": "1:14:16",
+            "trecho": "e as vendas, as vendas de participação, dentre elas a TAG, foram mais de 300 bilhões de vendas",
+            "classificacao": "parcial",
+            "comentario": "Faz um balanço geral das estatais, mas cita a TAG só de passagem e não responde ao ponto sobre os custos dos dutos."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:14:15",
+            "quem_perguntou": "Elias Jabbour",
+            "pergunta": "Quais são os países com liberdade econômica do gráfico?",
+            "timestamp_resposta": "1:14:16",
+            "trecho": "A gente tem Singapura, Irlanda, Noruega, Estados Unidos",
+            "classificacao": "respondeu",
+            "comentario": "Lista os países, como foi pedido."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:21:02",
+            "quem_perguntou": "Marina Helena",
+            "pergunta": "Por que você defende tanto ditaduras?",
+            "timestamp_resposta": "1:23:09",
+            "trecho": "Eu defendo a dinâmica econômica da Coreia do Sul, que não é ditadura.",
+            "classificacao": "respondeu",
+            "comentario": "Contesta a premissa e explica por que defende China, Cuba e a causa palestina."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:31:19",
+            "quem_perguntou": "Elias Jabbour",
+            "pergunta": "O que você achou da venda de ações do Banco do Brasil ao BTG Pactual, com valor de face de 2,9 bilhões, por 371 milhões?",
+            "timestamp_resposta": "1:34:51",
+            "trecho": "Tão fora do- nem sei que ações são essas, sinceramente, mas eu faço questão de olhar, Elias Jabbour.",
+            "classificacao": "fugiu",
+            "comentario": "Não responde. Admite que não conhece a operação e promete se informar."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:42:18",
+            "quem_perguntou": "Apresentador (a partir do chat)",
+            "pergunta": "Qual sua proposta para melhorar a educação no Brasil se for eleita?",
+            "timestamp_resposta": "1:42:59",
+            "trecho": "Minha proposta para melhorar a educação no Brasil é ter direito de escolha",
+            "classificacao": "respondeu",
+            "comentario": "Responde diretamente e detalha a proposta de liberdade de escolha dos pais."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:46:25",
+            "quem_perguntou": "Apresentador",
+            "pergunta": "Se eleito, qual seria sua bandeira para a educação?",
+            "timestamp_resposta": "1:46:32",
+            "trecho": "a minha grande bandeira para educação é definir primeiro qual que é o nosso projeto de país.",
+            "classificacao": "parcial",
+            "comentario": "Vincula a educação ao projeto nacional, mas não traz proposta concreta para a área."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:49:57",
+            "quem_perguntou": "Apresentador",
+            "pergunta": "Você defende o fim da escala 6x1? Isso vai ajudar a desenvolver o Brasil?",
+            "timestamp_resposta": "1:50:55",
+            "trecho": "O ponto da questão da escala 6 por 1, pessoal, isso é uma questão que é civilizacional.",
+            "classificacao": "respondeu",
+            "comentario": "Começa rebatendo o tema da escala 996 na China, depois defende o fim da 6x1."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:50:53",
+            "quem_perguntou": "Apresentador",
+            "pergunta": "A escala 996 não foi um fator do desenvolvimento chinês?",
+            "timestamp_resposta": "1:50:55",
+            "trecho": "O que fez a China se desenvolver foi investimento público, investimento, Estado, banco público.",
+            "classificacao": "respondeu",
+            "comentario": "Nega e aponta outro fator."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:53:32",
+            "quem_perguntou": "Apresentador",
+            "pergunta": "Qual seria seu voto sobre o fim da escala 6x1?",
+            "timestamp_resposta": "1:53:37",
+            "trecho": "Eu seria contrária por um principal fator.",
+            "classificacao": "respondeu",
+            "comentario": "Diz o voto e justifica."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:56:43",
+            "quem_perguntou": "Apresentador",
+            "pergunta": "Qual sua opinião sobre as bets?",
+            "timestamp_resposta": "1:56:52",
+            "trecho": "Eu acho um grande problema, né?",
+            "classificacao": "respondeu",
+            "comentario": "Responde diretamente e critica a lei e a propaganda."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:58:26",
+            "quem_perguntou": "Apresentador",
+            "pergunta": "Qual sua opinião sobre as bets?",
+            "timestamp_resposta": "1:58:28",
+            "trecho": "Proibir, pô, proibir, simples assim.",
+            "classificacao": "respondeu",
+            "comentario": "Responde diretamente."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "2:00:04",
+            "quem_perguntou": "Chat (Rita Carolina Guimarães)",
+            "pergunta": "Como os impostos deveriam ser destinados para amenizar a desigualdade social?",
+            "timestamp_resposta": "2:00:25",
+            "trecho": "Corta os impostos. A minha resposta para ela é essa: cortar imposto.",
+            "classificacao": "respondeu",
+            "comentario": "Reformula a premissa, mas dá uma resposta direta e desenvolve."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:06:51",
+            "quem_perguntou": "Chat (Realista Moderado)",
+            "pergunta": "Se a China é melhor para viver, por que mais chineses emigram para os EUA do que o contrário?",
+            "timestamp_resposta": "2:07:11",
+            "trecho": "A China tem 1,4 bilhão de habitantes e a imigração chinesa para os Estados Unidos, ela é muito anterior à Revolução de 49.",
+            "classificacao": "respondeu",
+            "comentario": "Dá uma explicação (população e histórico da imigração) e depois compara os dois países."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "2:09:11",
+            "quem_perguntou": "Apresentador (a partir do chat)",
+            "pergunta": "Se a Dilma é tão ruim, por que foi designada para o banco dos BRICS?",
+            "timestamp_resposta": "2:09:31",
+            "trecho": "Ela só foi pelo Lula, ela foi pelo Lula, ué, e pelos países dos BRICS.",
+            "classificacao": "respondeu",
+            "comentario": "Responde diretamente: atribui a escolha à indicação política."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "2:12:06",
+            "quem_perguntou": "Chat",
+            "pergunta": "Qual o retorno que os estadunidenses têm sobre os impostos que pagam?",
+            "timestamp_resposta": "2:12:21",
+            "trecho": "então eu tô menos preocupada em que que o governo entrega em termos de bem-estar",
+            "classificacao": "parcial",
+            "comentario": "Fala sobretudo da carga tributária menor e só cita a segurança como exemplo de retorno."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:12:06",
+            "quem_perguntou": "Chat",
+            "pergunta": "Cite 5 exemplos de retorno que o Partido Comunista dá aos chineses.",
+            "timestamp_resposta": "2:14:36",
+            "trecho": "A China, a China construiu em 20 anos 45 mil quilômetros de trem de alta velocidade.",
+            "classificacao": "respondeu",
+            "comentario": "Cita vários exemplos: trens, metrô, educação, saúde e empregos."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "2:20:44",
+            "quem_perguntou": "Chat (Christian)",
+            "pergunta": "O que você acha dos 400 bilhões do Plano Safra? Deveriam ser zerados para reduzir a tributação?",
+            "timestamp_resposta": "2:20:56",
+            "trecho": "comparando com outros países do mundo, o Brasil não dá muito subsídio, tá?",
+            "classificacao": "parcial",
+            "comentario": "Defende a eficiência do agro e o baixo subsídio, mas não diz se o Plano Safra deveria ser zerado."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:26:19",
+            "quem_perguntou": "Marina Helena",
+            "pergunta": "Você é a favor de reduzir os poderes do STF e do impeachment de Alexandre de Moraes? Você é a favor da censura, como na China?",
+            "timestamp_resposta": "2:28:16",
+            "trecho": "primeiro que eu sou contra impeachment do Alexandre de Moraes",
+            "classificacao": "respondeu",
+            "comentario": "Responde às duas partes: é contra o impeachment, a favor de uma reforma dependendo do conteúdo e diz ser contra a censura."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "2:36:46",
+            "quem_perguntou": "Elias Jabbour",
+            "pergunta": "O que acha da política externa dos EUA para a América Latina e das promessas de Flávio Bolsonaro (governo de transição e terras raras para os EUA)?",
+            "timestamp_resposta": "2:38:49",
+            "trecho": "É, não, não acho que a gente tem que entregar o país para ninguém, né? Muito menos para China.",
+            "classificacao": "parcial",
+            "comentario": "Só responde depois de um longo trecho sobre mídia e STF. Fala de forma genérica sobre entregar o país e terras raras e não comenta a política externa dos EUA em si."
+          }
+        ],
+        "argumentacao": [
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:58:46",
+            "tipo": "ad_hominem",
+            "trecho": "o problema dos liberais no Brasil hoje é que eles não sabem nem o que é capitalismo",
+            "comentario": "Desqualifica o grupo do oponente em vez de rebater a defesa do teto de gastos."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:02:47",
+            "tipo": "ad_hominem",
+            "trecho": "Eu não vou perguntar para um liberal o que é o modo pós-asiático, porque liberal não estuda história.",
+            "comentario": "Desqualifica a ignorância atribuída ao grupo da oponente no lugar de responder sobre o uso do conceito de ditadura."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:02:47",
+            "tipo": "whataboutism",
+            "trecho": "A China é uma ditadura? Vai viver numa favela no Brasil, você vai ver que é uma ditadura.",
+            "comentario": "Responde à crítica sobre a Praça da Paz Celestial apontando a violência policial no Brasil."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:11:25",
+            "tipo": "espantalho",
+            "trecho": "E a democracia que você defende é democracia que permite que a PM mate pobre",
+            "comentario": "Atribui à oponente a defesa da letalidade policial, algo que ela não disse."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:11:25",
+            "tipo": "ad_hominem",
+            "trecho": "fale de algo que você conheça, Marina Helena, por favor",
+            "comentario": "Ataca a competência da oponente em vez de rebater os pontos dela sobre a China."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:23:09",
+            "tipo": "espantalho",
+            "trecho": "Você seria contra essa rebelião de escravos.",
+            "comentario": "Atribui à oponente uma posição que ela não expressou, para atacá-la."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:23:09",
+            "tipo": "ad_hominem",
+            "trecho": "os liberais é de uma indigência intelectual absurda",
+            "comentario": "Ofende a capacidade intelectual do grupo da oponente em vez de responder à pergunta."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:23:09",
+            "tipo": "whataboutism",
+            "trecho": "Então quem defende ditadura aqui é você, Marina Helena, desculpa.",
+            "comentario": "Responde à pergunta sobre a defesa de ditaduras virando a acusação contra a oponente (EUA, Israel)."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:31:19",
+            "tipo": "ad_hominem",
+            "trecho": "Liberal tem dificuldade de sair do simples para o complexo.",
+            "comentario": "Desqualifica o grupo da oponente no lugar de rebater a comparação com o fascismo."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:46:32",
+            "tipo": "ad_hominem",
+            "trecho": "eles não escondem que eles não gostam de pobre",
+            "comentario": "Atribui uma motivação moral aos liberais em vez de discutir a proposta de liberdade de escolha na educação."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:50:27",
+            "tipo": "ad_hominem",
+            "trecho": "elas seriam contra o fim da escravidão, por exemplo. Elas seriam contra a CLT, por exemplo.",
+            "comentario": "Associa quem é contra o fim da escala 6x1 a defensores da escravidão, sem discutir os argumentos dessas pessoas."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:28:16",
+            "tipo": "whataboutism",
+            "trecho": "Agora é ruim porque condenou o Bolsonaro à prisão por conta daquilo tudo.",
+            "comentario": "Responde à crítica ao STF apontando a suposta incoerência do outro lado em casos passados."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:28:16",
+            "tipo": "espantalho",
+            "trecho": "Faz no Brasil, organiza uma guerrilha no Brasil, tenta tomar poder.",
+            "comentario": "A oponente falou de protestos pedindo o direito de votar; ele responde como se ela falasse de guerrilha armada."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:21:02",
+            "tipo": "espantalho",
+            "trecho": "você não defende o Hamas porque é um regime inclusivo que vai trazer benefícios para os trabalhadores",
+            "comentario": "Supõe que o oponente defende o Hamas, coisa que ele não disse no debate."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:28:11",
+            "tipo": "espantalho",
+            "trecho": "Cuba democracia? Já vou, pelo amor de Deus. Cuba democracia, cara?",
+            "comentario": "Ataca a afirmação de que Cuba seria uma democracia, que o oponente não fez."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:28:11",
+            "tipo": "espantalho",
+            "trecho": "Então, eu vivi pra ver isso, um comunista defendendo o fascismo",
+            "comentario": "Reduz a defesa da intervenção estatal feita pelo oponente a uma defesa do fascismo."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:42:59",
+            "tipo": "espantalho",
+            "trecho": "E quais que são as propostas sempre da esquerda? Jogar mais dinheiro e garantir.",
+            "comentario": "Simplifica as propostas do outro lado para educação a uma versão caricata."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "2:43:14",
+            "tipo": "whataboutism",
+            "trecho": "se depender do governo atual, você vai entregar totalmente na mão da China",
+            "comentario": "Perguntada sobre a promessa de entrega aos EUA, desvia para uma suposta entrega à China pelo outro lado."
+          }
+        ],
+        "engajamento": [
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:14:25",
+            "argumento_do_oponente": "O governo Dilma foi um desastre: a renda de 2013 só foi recuperada em 2024, o PIB caiu 7 pontos e houve 4 milhões a mais de desempregados.",
+            "timestamp_resposta": "0:15:55",
+            "trecho": "A Dilma começa 2015, ela não governa entre 2015 e 2016. O Eduardo Cunha, ele impõe pautas bomba no Congresso.",
+            "classificacao": "rebateu",
+            "comentario": "Responde com uma explicação alternativa para a crise: o Congresso travou o governo e o ajuste ortodoxo de Levy."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:21:05",
+            "argumento_do_oponente": "O superfaturamento de Abreu e Lima e o Comperj mostram o fracasso do programa desenvolvimentista da Petrobras.",
+            "timestamp_resposta": "0:24:00",
+            "trecho": "Eu acho que os agentes que foram corrompidos e quem corrompeu tinham que estar presos, não destruir empresas.",
+            "classificacao": "parcial",
+            "comentario": "Critica a Lava Jato, mas não fala do superfaturamento nem do resultado dos investimentos."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:29:04",
+            "argumento_do_oponente": "O Brasil já tentou o modelo de desenvolvimento puxado pelo Estado várias vezes (ditadura, PT) e sempre fracassou.",
+            "timestamp_resposta": "0:34:17",
+            "trecho": "Todos os países do mundo que chegaram lá seguiram essa mesma receita, intervenção maciça do Estado",
+            "classificacao": "rebateu",
+            "comentario": "Contrapõe com exemplos históricos (Bismarck, Hamilton) e com o crescimento do Brasil de 1930 a 1980."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:29:04",
+            "argumento_do_oponente": "A China cresceu graças à abertura e a um capitalismo selvagem; as estatais respondem por menos de 20% dos empregos.",
+            "timestamp_resposta": "0:34:17",
+            "trecho": "A China, o centro da sua economia são 96 conglomerados empresariais estatais públicos.",
+            "classificacao": "rebateu",
+            "comentario": "Responde com o papel dos conglomerados estatais, dos bancos públicos e da transferência obrigatória de tecnologia."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:37:39",
+            "argumento_do_oponente": "Os juros são altos por causa do histórico de calotes (9 externos, confisco) e da gastança do governo.",
+            "timestamp_resposta": "0:41:48",
+            "trecho": "Não existe histórico do Brasil de calote na dívida interna brasileira, muito pelo contrário.",
+            "classificacao": "parcial",
+            "comentario": "Contesta só a parte da dívida interna. Não responde aos calotes externos nem ao argumento fiscal."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:37:39",
+            "argumento_do_oponente": "O Estado é capturado por grupos de interesse (BNDES, cupinchas); quanto maior o Estado, maior a captura.",
+            "timestamp_resposta": "0:42:07",
+            "trecho": "O interessante que você colocou aqui é o seguinte, de que o Estado brasileiro é capturado, mas o Banco Central não é.",
+            "classificacao": "rebateu",
+            "comentario": "Usa o próprio argumento da captura para defender que o Banco Central também é capturado."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:52:44",
+            "argumento_do_oponente": "O teto de gastos funcionou: derrubou o juro real de quase 9% para 2%, até a pandemia interromper.",
+            "timestamp_resposta": "0:58:46",
+            "trecho": "Primeiro que a inflação, a taxa de juros cai porque existe um arrosto da demanda absurda a partir de 2016.",
+            "classificacao": "rebateu",
+            "comentario": "Dá outra causa para a queda dos juros: a demanda deprimida."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:52:44",
+            "argumento_do_oponente": "Se os EUA são intervencionistas, por que não defender o modelo americano em vez do chinês?",
+            "timestamp_resposta": "0:57:41",
+            "trecho": "Eu defendo o nível de intervenção do Estado americano tendo sobre sua economia no Brasil, a mesmíssima coisa.",
+            "classificacao": "rebateu",
+            "comentario": "Responde diretamente e aponta a diferença que vê: a financeirização da economia americana."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:01:11",
+            "argumento_do_oponente": "O livro dele omite a palavra ditadura, a grande fome do Grande Salto Adiante e o massacre da Paz Celestial.",
+            "timestamp_resposta": "1:02:47",
+            "trecho": "Foi uma política equivocada de Mao Tsé-Tung. Só que eu só falo a metade dessa história.",
+            "classificacao": "rebateu",
+            "comentario": "Fala dos dois episódios e dá a sua interpretação, além de criticar o conceito de ditadura."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:07:55",
+            "argumento_do_oponente": "Cita um vídeo em que ele teria defendido a pena de morte para dissidentes do socialismo.",
+            "timestamp_resposta": "1:07:55",
+            "trecho": "Você disse que defendia a pena de morte de dissidentes do socialismo",
+            "classificacao": "ignorou",
+            "comentario": "Na fala seguinte (1:11:25) ataca a 'democracia dos banqueiros' e não comenta a citação."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:13:33",
+            "argumento_do_oponente": "As estatais tiveram prejuízo de R$ 60 bi no último ano de Dilma e lucro de mais de R$ 700 bi na gestão Guedes.",
+            "timestamp_resposta": "1:18:21",
+            "trecho": "A receita do Paulo Guedes foi o quê? Foi venda de ativos, desinvestimento.",
+            "classificacao": "rebateu",
+            "comentario": "Atribui o resultado à venda de ativos e explica o endividamento pelos investimentos feitos antes."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:21:02",
+            "argumento_do_oponente": "Ele defende ditaduras (China, Cuba, Hamas).",
+            "timestamp_resposta": "1:23:09",
+            "trecho": "Eu defendo a dinâmica econômica da Coreia do Sul, que não é ditadura.",
+            "classificacao": "rebateu",
+            "comentario": "Responde com democracias que diz defender e com indicadores sociais da China."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:15:55",
+            "argumento_do_oponente": "Dilma não governou em 2015–16; a crise veio do ajuste ortodoxo de Levy e das pautas-bomba de Cunha.",
+            "timestamp_resposta": "0:21:05",
+            "trecho": "Você sabe muito bem que na economia não é assim, você não vira uma chavinha e de uma hora para outra tá funcionando",
+            "classificacao": "rebateu",
+            "comentario": "Diz que a crise veio com atraso das intervenções anteriores e cita os investimentos da Petrobras."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:25:09",
+            "argumento_do_oponente": "Os juros altos vêm da captura do Banco Central pelo sistema financeiro; o Estado não é inchado (os EUA têm mais de 6 mil estatais).",
+            "timestamp_resposta": "0:37:39",
+            "trecho": "o grande problema do Brasil nas taxas de juros não é o mercado financeiro rentista, Elias Jabbour",
+            "classificacao": "rebateu",
+            "comentario": "Explica os juros de longo prazo pelo risco fiscal. Não comenta a comparação do número de estatais."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:27:12",
+            "argumento_do_oponente": "Pede um exemplo de país que chegou à fronteira tecnológica com livre comércio e Estado mínimo.",
+            "timestamp_resposta": "0:41:46",
+            "trecho": "Estados Unidos, mas a gente vai chegar nisso depois.",
+            "classificacao": "parcial",
+            "comentario": "Cita os EUA, mas sem desenvolver. Em 0:29:04 não respondeu à pergunta."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:42:07",
+            "argumento_do_oponente": "O Banco Central é capturado pelo mercado financeiro (porta giratória do Copom).",
+            "timestamp_resposta": "0:47:01",
+            "trecho": "Tem vários bancos centrais no mundo, E são todos capturados pelo mercado financeiro?",
+            "classificacao": "rebateu",
+            "comentario": "Contrapõe com outros bancos centrais e com o risco de inflação sem autonomia."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:02:47",
+            "argumento_do_oponente": "Os liberais falam de ditadura na China, mas ignoram a letalidade policial contra pobres e negros nas favelas.",
+            "timestamp_resposta": "1:02:47",
+            "trecho": "O grau de letalidade da polícia contra jovens negros é uma coisa impressionante.",
+            "classificacao": "ignorou",
+            "comentario": "Nas falas de 1:07:55 e 1:13:33 não toca no ponto, que foi repetido em 1:11:25."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:02:47",
+            "argumento_do_oponente": "Ditadura e democracia são categorias frágeis; a Paz Celestial foi uma rebelião contrarrevolucionária.",
+            "timestamp_resposta": "1:07:55",
+            "trecho": "Primeiro, ditadura e democracia, isso para mim é fundamental, Elias Jabbour.",
+            "classificacao": "rebateu",
+            "comentario": "Defende a alternância de poder e contesta a justificativa da repressão."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:11:25",
+            "argumento_do_oponente": "Pergunta sobre a venda da TAG e da NTS: hoje a Petrobras paga caro pelos dutos que privatizou.",
+            "timestamp_resposta": "1:13:33",
+            "trecho": "as vendas de participação, dentre elas a TAG, foram mais de 300 bilhões de vendas",
+            "classificacao": "parcial",
+            "comentario": "Fala dos resultados gerais das estatais e cita a TAG de passagem. Não responde sobre o custo dos dutos."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:23:09",
+            "argumento_do_oponente": "Se o socialismo não funciona, por que os EUA precisam de sanções contra Cuba? A democracia americana é hipócrita.",
+            "timestamp_resposta": "1:28:11",
+            "trecho": "Cuba democracia? Já vou, pelo amor de Deus. Cuba democracia, cara?",
+            "classificacao": "distorceu",
+            "comentario": "Ele não disse que Cuba é democracia; criticou os EUA. Ela também não responde sobre as sanções."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:31:38",
+            "argumento_do_oponente": "Pergunta sobre a venda de ações do Banco do Brasil ao BTG por valor muito abaixo do valor de face.",
+            "timestamp_resposta": "1:31:38",
+            "trecho": "o que a senhora achou da ação de venda de ações do Banco do Brasil para o BTG Pactual",
+            "classificacao": "ignorou",
+            "comentario": "Em 1:34:51 disse que não conhecia a operação e se comprometeu a verificar. Não respondeu ao mérito."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:50:27",
+            "argumento_do_oponente": "O fim da escala 6x1 é uma pauta civilizatória: as pessoas têm direito a descanso e a parte dos ganhos de produtividade.",
+            "timestamp_resposta": "1:53:37",
+            "trecho": "O problema é que você não muda isso por decreto.",
+            "classificacao": "rebateu",
+            "comentario": "Argumenta com demissões, automação e quebra de pequenos negócios."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "2:28:16",
+            "argumento_do_oponente": "A crítica ao Judiciário é seletiva: os abusos de Moro, Gilmar e Toffoli eram aceitos quando atingiam o PT.",
+            "timestamp_resposta": "2:33:23",
+            "trecho": "A condenação do Lula aconteceu por 9 juízes em 3 instâncias.",
+            "classificacao": "rebateu",
+            "comentario": "Contrapõe que a condenação de Lula passou por várias instâncias e que a anulação veio do STF."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "2:36:46",
+            "argumento_do_oponente": "Na China a mídia é pública; nos EUA está nas mãos de meia dúzia de bilionários.",
+            "timestamp_resposta": "2:38:49",
+            "trecho": "Quem tá ali sou eu e você, não é meia dúzia de bilionários que decide.",
+            "classificacao": "rebateu",
+            "comentario": "Contrapõe com a descentralização das redes sociais."
+          }
+        ],
+        "civilidade": [
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[0:15:37]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "no mínimo, é muito desonesto falar que a Dilma produziu a maior crise da história do Brasil",
+            "comentario": "Diz que a tese da oponente é desonesta, ou seja, atribui má-fé em vez de só discordar."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:02:47]",
+            "tipo": "deboche",
+            "trecho": "Eu não vou perguntar para um liberal o que é o modo pós-asiático, porque liberal não estuda história.",
+            "comentario": "Responde à pergunta da oponente, que é liberal, insinuando que ela é ignorante."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:11:25]",
+            "tipo": "deboche",
+            "trecho": "quando for discutir a China, estude, por favor, sabe? Estude a China. Quando for discutir, pelo menos comigo, porque vira piada pronta.",
+            "comentario": "Ridiculariza a oponente diretamente. No mesmo trecho também diz 'fale de algo que você conheça, Marina Helena'."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:18:21]",
+            "tipo": "deboche",
+            "trecho": "Esse gráfico de liberdade econômica, Marina Helena, é uma piada, né?",
+            "comentario": "Chama de piada o dado que a oponente apresentou. Dá uma justificativa metodológica, mas o tom é de escárnio."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:23:09]",
+            "tipo": "deboche",
+            "trecho": "que aliás é um conceito pobre, que é essa coisa dos liberais, os liberais é de uma indigência intelectual absurda",
+            "comentario": "Fala diretamente com a oponente e desqualifica a capacidade intelectual dela e do grupo dela."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:31:19]",
+            "tipo": "deboche",
+            "trecho": "A Batalha de Stalingrado, você conhece? Já ouviu falar?",
+            "comentario": "Pergunta condescendente para insinuar que a oponente não conhece um fato histórico básico."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:39:02]",
+            "tipo": "deboche",
+            "trecho": "é o maior terraplanismo do mundo, acreditar que o país poupa para depois crescer",
+            "comentario": "Compara o argumento da oponente sobre poupança a terraplanismo."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:46:32]",
+            "tipo": "deboche",
+            "trecho": "essa ladainha liberal de escolha individual",
+            "comentario": "Chama de 'ladainha' a proposta de educação da oponente."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:46:32]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "eles não escondem que eles não gostam de pobre",
+            "comentario": "Responde ao exemplo da escola dado pela oponente atribuindo desprezo pelos pobres, sem apresentar base."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[2:28:16]",
+            "tipo": "chamar_de_mentiroso",
+            "trecho": "Não existe isso de que uma pessoa não pode dar uma opinião na China. Isso é mentira.",
+            "comentario": "Chama de mentira a afirmação da oponente sobre censura e só oferece outra afirmação em troca, sem demonstrar."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[0:29:04]",
+            "tipo": "deboche",
+            "trecho": "isso tudo é uma historinha. É uma historinha.",
+            "comentario": "Diz que a proposta do oponente é 'historinha' e, em seguida, ironiza 'seres iluminados, intelectuais'."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[0:47:01]",
+            "tipo": "chamar_de_mentiroso",
+            "trecho": "também não foi, também é uma é uma mentira",
+            "comentario": "Chama de mentira a afirmação do oponente sobre a Revolução Industrial e não apresenta demonstração."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[1:28:11]",
+            "tipo": "deboche",
+            "trecho": "eu vivi pra ver isso, um comunista defendendo o fascismo",
+            "comentario": "Ridiculariza o oponente dizendo que ele defende o fascismo."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[2:38:49]",
+            "tipo": "chamar_de_mentiroso",
+            "trecho": "Não é verdade, isso é uma mentira.",
+            "comentario": "Chama de mentira a fala do oponente sobre o controle das redes por bilionários. Dá contra-exemplos, mas não demonstra que é mentira."
+          }
+        ]
+      }
+    },
+    {
+      "rotulos": {
+        "Debatedor 1": "marina-helena",
+        "Debatedor 2": "elias-jabbour"
+      },
+      "categorias": {
+        "retorica": [
+          {
+            "turno": "T01",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:04:50] Eu acredito em um livre mercado, eu acredito que o Estado brasileiro é grande demais e ele toma conta de coisa demais e acaba não entregando nem o básico.",
+            "comentario": "Apresentação com bandeiras claras. Exemplo: o governo levou quase um ano para levantar quantas estatais tinha. Fecha resumindo as bandeiras.",
+            "debatedor": "marina-helena",
+            "timestamp": "0:04:50"
+          },
+          {
+            "turno": "T02",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:09:23] Eu tô falando de um projeto nacional que tem uma base, que é a recuperação do tecido produtivo brasileiro, ou seja, a reindustrialização.",
+            "comentario": "Tese clara e explicada com 'ou seja'. Exemplo: Brasil foi a 7ª economia industrial nos anos 80. Tem alguns termos sem explicação ('sine qua non'), mas o turno é compreensível no geral.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:09:23"
+          },
+          {
+            "turno": "T03",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:14:25] Então, para mim, o saldo foi tenebroso em termos de da vida da população",
+            "comentario": "Pergunta com posição explícita. Dados: renda de 2013 só recuperada em 2024 e 4 milhões a mais de desempregados. Fecha com a pergunta.",
+            "debatedor": "marina-helena",
+            "timestamp": "0:14:25"
+          },
+          {
+            "turno": "T04",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": false,
+            "trecho": "[0:15:55] O que criou a crise no Brasil foi Joaquim Levy, a política econômica de Joaquim Levy e o Congresso Nacional",
+            "comentario": "Tese clara: a crise veio do ajuste ortodoxo e das pautas-bomba. Exemplo: desemprego de 4,5% para 10%. Usa 'heterodoxa/ultraortodoxa' e 'precificado' sem explicar.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:15:37"
+          },
+          {
+            "turno": "T05",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:21:05] É um Estado inchado que se mete onde não deve e que traz depois um monte de problema que quem assume tem que resolver.",
+            "comentario": "Exemplos: Abreu e Lima 9 vezes superfaturada e Comperj. A frase final retoma a tese.",
+            "debatedor": "marina-helena",
+            "timestamp": "0:20:44"
+          },
+          {
+            "turno": "T06",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:25:09] Isso é sequestro, do Banco Central pelo sistema financeiro.",
+            "comentario": "Dados: cerca de 500 estatais no Brasil contra mais de 6 mil nos EUA, e dívida/PIB de 80% com juros de 14%. Fecha resumindo a opinião sobre os juros.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:24:00"
+          },
+          {
+            "turno": "T07",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:29:04] Essa forma de perseguir um grande projeto do Estado proporcionando um o desenvolvimento de uma indústria brasileira de ponta é exatamente o que o Brasil tentou diversas vezes e deu muito, muito errado.",
+            "comentario": "Exemplos: ditadura militar, PND, PAC e a abertura da China. Amarra a China à tese (abertura), mas termina com uma afirmação nova: 'ditadura de mercado'.",
+            "debatedor": "marina-helena",
+            "timestamp": "0:29:04"
+          },
+          {
+            "turno": "T08",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": false,
+            "trecho": "[0:34:17] Todos os países do mundo que chegaram lá seguiram essa mesma receita, intervenção maciça do Estado",
+            "comentario": "Exemplos: 96 conglomerados estatais chineses e a transferência de tecnologia exigida. Termina numa pergunta solta sobre Mao. Usa 'efeitos de encadeamento', 'ciclo de acumulação' e 'policymaker' sem explicar.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:34:17"
+          },
+          {
+            "turno": "T09",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:37:39] Então o Brasil tem taxas de juros altas porque o nosso governo e os 20 anos do PT foram exatamente isso, gastam demais.",
+            "comentario": "Exemplos: 9 calotes externos e 80% de inflação em um mês. Explica a diferença entre juro curto e longo. Fecha com a pergunta.",
+            "debatedor": "marina-helena",
+            "timestamp": "0:37:39"
+          },
+          {
+            "turno": "T10",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": false,
+            "trecho": "[0:42:07] A taxa de juros brasileira é alta porque o Banco Central é capturado, é um instrumento de poder no Brasil, a taxa de juros.",
+            "comentario": "Exemplos: membros do Copom vindos do mercado, 8 'BNDES' na Alemanha, chaebols na Coreia. Usa 'base material', 'overnight' e 'economia política' sem explicar.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:41:39"
+          },
+          {
+            "turno": "T11",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:49:18] se não houvesse Banco Central no Brasil, pode escrever aí, com a gastança que a gente tem hoje no governo do PT, a gente já teria aqui inflação de 2 dígitos",
+            "comentario": "Exemplos: Argentina e a inflação média de 6% com Dilma contra meta de 4%. Fecha ligando governo gastador e inflação.",
+            "debatedor": "marina-helena",
+            "timestamp": "0:46:53"
+          },
+          {
+            "turno": "T12",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[0:52:08] O princípio fundante da economia americana é o protecionismo desde Alexander Hamilton, que é seguido até hoje.",
+            "comentario": "Exemplos: Banco da Inglaterra e investimento privado de 16% a 17% após o teto. A pergunta saiu confusa e precisou ser refeita.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:50:38"
+          },
+          {
+            "turno": "T13",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:52:44] O teto de gastos funcionou e ele reduziu drasticamente a taxa de juros.",
+            "comentario": "Dados: juro real de 9% para 2%, dívida 3,6% menor e impulso fiscal de 4,5% do PIB. Fecha com oferta, demanda e inflação.",
+            "debatedor": "marina-helena",
+            "timestamp": "0:52:44"
+          },
+          {
+            "turno": "T14",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[0:57:41] Eu defendo o nível de intervenção do Estado americano tendo sobre sua economia no Brasil, a mesmíssima coisa.",
+            "comentario": "Dados: de cada US$ 100, 25 vão à produção nos EUA e 97 na China; R$ 1 trilhão vai para os bancos. Fecha retomando a dívida pública. Explica 'financeirização' com o exemplo.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:57:41"
+          },
+          {
+            "turno": "T15",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:01:11] nas mais de 300 páginas desse livro, em nenhum momento você fala a palavra ditadura.",
+            "comentario": "Pergunta com crítica explícita à omissão no livro. Exemplos: a grande fome e a Praça da Paz Celestial.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:01:11"
+          },
+          {
+            "turno": "T16",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": false,
+            "trecho": "[1:02:47] ditadura e democracia, elas são conceitos, categorias que têm conceitos muito, muito frágeis para sustentar.",
+            "comentario": "Exemplos: expectativa de vida de 35 para 60 anos, encarceramento de negros nos EUA, Tiananmen Papers. Usa 'formações econômico-sociais' e 'modo pós-asiático' sem explicar.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:02:47"
+          },
+          {
+            "turno": "T17",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:07:55] Então eu defendo a democracia só para terminar para evitar exatamente isso, que mortes, mortes de pessoas civis que discordem de um regime sejam justificáveis.",
+            "comentario": "Exemplos: Paz Celestial e uma fala do oponente em outro vídeo sobre pena de morte. Fecha amarrando à tese da alternância de poder.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:07:55"
+          },
+          {
+            "turno": "T18",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:11:25] A democracia que se defende é a democracia da minoria.",
+            "comentario": "Exemplos: 8 partidos na China e 30% de P&D em ciências humanas. Depois faz uma pergunta objetiva sobre a TAG (US$ 8,6 bi).",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:11:25"
+          },
+          {
+            "turno": "T19",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:13:33] É tudo que você defende. Foi tentado e deu completamente errado.",
+            "comentario": "Dados: estatais com prejuízo de R$ 60 bi; ativos de 500 para 850 bi e dívida de 500 para 250 bi. Fecha ligando o resultado das estatais ao enfrentamento da Covid.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:13:33"
+          },
+          {
+            "turno": "T20",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:18:21] Esse gráfico de liberdade econômica, Marina Helena, é uma piada, né?",
+            "comentario": "Contesta o índice e liga a redução da dívida às 700 mil mortes. Fecha nesse ponto.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:18:21"
+          },
+          {
+            "turno": "T21",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:21:02] E a minha pergunta é exatamente essa: por que que você defende tanto ditaduras?",
+            "comentario": "Rebate o ponto da pandemia com auxílio e Pix. Exemplos: Hamas, Cuba, China. Fecha com a pergunta.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:21:02"
+          },
+          {
+            "turno": "T22",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:23:09] Eu defendo a China porque ela retirou 1 bilhão de pessoas da linha da pobreza em 40 anos.",
+            "comentario": "Exemplos: apartheid nos EUA, sanções a Cuba, Iraque. Fecha invertendo a acusação: 'quem defende ditadura aqui é você'.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:23:09"
+          },
+          {
+            "turno": "T23",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:28:11] a gente precisa garantir a alternância de poder. Pra não acabar numa ditadura sanguinária.",
+            "comentario": "Exemplos: Venezuela e a Itália de Mussolini. Fecha retomando a alternância de poder.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:28:11"
+          },
+          {
+            "turno": "T24",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:31:19] Então, comparar fascismo com comunismo não cabe.",
+            "comentario": "Exemplos: Stalingrado e as palestras dele na China. Fecha dizendo que há vários modelos de democracia e passa à pergunta sobre a venda de ações do BB.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:31:19"
+          },
+          {
+            "turno": "T25",
+            "tese_explicita": false,
+            "exemplo_concreto": false,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[1:34:05] É, não faço a menor ideia, não sei que operação foi essa.",
+            "comentario": "Diz que não conhece a operação e não toma posição sobre o mérito.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:33:34"
+          },
+          {
+            "turno": "T26",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:35:07] O Brasil tem imposto alto demais. Os nossos impostos são absurdos.",
+            "comentario": "Promete pesquisar a operação do BB. Exemplos: protecionismo maior que o da Coreia, 9 horas semanais a mais na China, Paraguai. Fecha com 'ciclo vicioso'.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:34:51"
+          },
+          {
+            "turno": "T27",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:39:02] é o maior terraplanismo do mundo, acreditar que o país poupa para depois crescer. Isso não existe.",
+            "comentario": "Dados: carga tributária de 25-27% nos EUA e 10% no Paraguai; investimento de 42% na China e 16,8% no Brasil. Fecha resumindo os pontos.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:39:02"
+          },
+          {
+            "turno": "T28",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:42:59] Minha proposta para melhorar a educação no Brasil é ter direito de escolha, coisa que o Brasil não tem, né?",
+            "comentario": "Exemplos: Liceu Coração de Jesus, gasto de 6% do PIB, custo por aluno. Fecha reafirmando a liberdade de escolha.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:42:59"
+          },
+          {
+            "turno": "T29",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:46:32] Então, acho que a minha grande bandeira para educação é definir primeiro qual que é o nosso projeto de país.",
+            "comentario": "Exemplos: plano de US$ 1 trilhão de Biden e o 6G da Coreia. Amarra a tese; depois emenda um ataque genérico aos liberais.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:46:32"
+          },
+          {
+            "turno": "T30",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:50:55] O ponto da questão da escala 6 por 1, pessoal, isso é uma questão que é civilizacional.",
+            "comentario": "Exemplos: multas à escala 996 na China, Nigéria, MEIs familiares. Fecha comparando com o fim da escravidão.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:50:27"
+          },
+          {
+            "turno": "T31",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:53:37] Eu sou a favor da escala livre, é isso que eu sou a favor.",
+            "comentario": "Exemplos: 48 horas semanais na China contra 39 no Brasil e caixas de autoatendimento. Fecha com as consequências esperadas.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:53:37"
+          },
+          {
+            "turno": "T32",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:56:52] eu acho que a lei, da maneira como foi feita, foi errada.",
+            "comentario": "Dados: 3 de cada R$ 10 do Bolsa Família vão para bets; propaganda para crianças. Fecha: 'Eu não teria votado assim'.",
+            "debatedor": "marina-helena",
+            "timestamp": "1:56:52"
+          },
+          {
+            "turno": "T33",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[1:58:28] Proibir, pô, proibir, simples assim.",
+            "comentario": "Exemplo: França e Inglaterra restringindo redes sociais para jovens. Fecha reafirmando que as bets prejudicam o país.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:58:28"
+          },
+          {
+            "turno": "T34",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:00:25] Corta os impostos. A minha resposta para ela é essa: cortar imposto.",
+            "comentario": "Exemplos: empresas indo para o Paraguai, Bolsa Família custando 1,5% do PIB contra gasto total acima de 40%. Fecha ligando corte de gastos a impostos menores.",
+            "debatedor": "marina-helena",
+            "timestamp": "2:00:25"
+          },
+          {
+            "turno": "T35",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:03:41] A única forma de reduzir desigualdade é taxar rico, juros e dividendos.",
+            "comentario": "Exemplos: R$ 1 trilhão para bancos, restituição do IR, 144 bancos estatais na China. O final se estende para o financiamento bancário.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:03:41"
+          },
+          {
+            "turno": "T36",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:07:11] Então hoje, o único país hoje do mundo que entrega futuro para sua população é a China, não Estados Unidos.",
+            "comentario": "Exemplos: moradores de rua em Washington, 50 milhões em insegurança alimentar. Fecha sugerindo visitar os dois países.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:07:11"
+          },
+          {
+            "turno": "T37",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:09:31] Mas a Dilma só foi para os BRICS por isso, porque foi nomeada pelo presidente Lula, é uma nomeação, né?",
+            "comentario": "Exemplo: o Brasil fez lobby pela entrada do Irã. Fecha reafirmando que foi indicação.",
+            "debatedor": "marina-helena",
+            "timestamp": "2:09:31"
+          },
+          {
+            "turno": "T38",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:12:21] Eu acho que se a gente precisa reduzir esse Estado exatamente para entregar mais para população.",
+            "comentario": "Exemplos: homicídios nos EUA e o 15º ano do Brasil com o pior retorno dos impostos. Fecha com a tese.",
+            "debatedor": "marina-helena",
+            "timestamp": "2:12:21"
+          },
+          {
+            "turno": "T39",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[2:14:36] Estados Unidos entrega guerra, matança, pilhagem no mundo, complexo industrial militar, 800 bases militares espalhadas pelo mundo.",
+            "comentario": "Exemplos: 45 mil km de trem rápido, metrô em 44 cidades. Termina num bate-boca sobre desigualdade, sem fechamento claro.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:14:36"
+          },
+          {
+            "turno": "T40",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:20:56] é um setor no Brasil que deu certo porque é forte, com forte intervenção do governo, é uma grande mentira.",
+            "comentario": "Exemplos: ministro Antônio Cabrera, Parmalat, fim do monopólio estatal do trigo. Fecha com a tese.",
+            "debatedor": "marina-helena",
+            "timestamp": "2:20:56"
+          },
+          {
+            "turno": "T41",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[2:23:18] O agro brasileiro, ele é produto do Estado brasileiro.",
+            "comentario": "Exemplos: Embrapa, agro pagando 1% de imposto, paper 'Forests There'. Explica competitividade cambial vs. estrutural. Termina num assunto paralelo (EUA e Caiado).",
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:23:18"
+          },
+          {
+            "turno": "T42",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:26:19] a gente tá vendo uma perseguição de qualquer um que ouse questionar os nossos ministros do Supremo.",
+            "comentario": "Pergunta com posição clara. Exemplo: inquérito aberto em 2018 e prisão de jornalistas. Fecha com a pergunta sobre censura.",
+            "debatedor": "marina-helena",
+            "timestamp": "2:26:19"
+          },
+          {
+            "turno": "T43",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:28:16] primeiro que eu sou contra impeachment do Alexandre de Moraes, assim como sou contra impeachment do André Mendonça",
+            "comentario": "Exemplos: Moro, Gilmar Mendes, Lula impedido de ir ao enterro. Na parte final defende big techs nacionais e fecha com isso.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:28:16"
+          },
+          {
+            "turno": "T44",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:33:23] Então, é só para deixar isso bem claro, que na China existe censura.",
+            "comentario": "Exemplos: crédito social na China e a condenação de Lula por 9 juízes em 3 instâncias. Fecha com a preocupação com a censura.",
+            "debatedor": "marina-helena",
+            "timestamp": "2:33:23"
+          },
+          {
+            "turno": "T45",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:36:46] Eu acho que fez o que ele fez, tem que pagar.",
+            "comentario": "Exemplos: minuta de golpe e livro do brigadeiro. Fecha o comentário e passa à pergunta sobre os EUA e terras raras.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:36:46"
+          },
+          {
+            "turno": "T46",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:38:49] Então hoje a gente tem um, sim, um Judiciário que pratica censura, que exerce o papel do Congresso",
+            "comentario": "Exemplos: decisão sobre o IOF e a Lei das Estatais. Responde rápido sobre o governo de transição e encerra com uma pergunta sobre crime organizado.",
+            "debatedor": "marina-helena",
+            "timestamp": "2:38:49"
+          },
+          {
+            "turno": "T47",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": false,
+            "linguagem_acessivel": true,
+            "trecho": "[2:44:18] Hoje as big techs, elas exercem um poder de ditadura sobre o mundo impressionante.",
+            "comentario": "Exemplos: disparos de WhatsApp em 2018, Zuckerberg, eleição na Colômbia. Muda para Bolsonaro e para a relação com a China, sem amarrar os temas.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:44:18"
+          },
+          {
+            "turno": "T48",
+            "tese_explicita": true,
+            "exemplo_concreto": true,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:52:00] E ao contrário do Elias Jabbour, eu acredito que isso é possível graças às redes sociais.",
+            "comentario": "Considerações finais. Dados: 100 milhões em emendas e 90% dos eleitores decidindo na última semana. Fecha com chamada para indicar votos.",
+            "debatedor": "marina-helena",
+            "timestamp": "2:52:00"
+          },
+          {
+            "turno": "T49",
+            "tese_explicita": true,
+            "exemplo_concreto": false,
+            "conclusao": true,
+            "linguagem_acessivel": true,
+            "trecho": "[2:53:51] A nossa ideia é muito objetiva, nós trabalhamos com o Projeto Nacional de Desenvolvimento pela via da nossa reindustrialização.",
+            "comentario": "Considerações finais com agradecimentos e divulgação da campanha. Não dá exemplo concreto para a tese.",
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:53:51"
+          }
+        ],
+        "veracidade": [
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[0:14:25]",
+            "afirmacao": "O PIB caiu cerca de 7 pontos percentuais na crise do governo Dilma.",
+            "trecho": "A gente tá falando de 7 pontos percentuais da produção, do PIB que despencou",
+            "veredito": "verdadeira",
+            "comentario": "O PIB caiu cerca de 3,5% em 2015 e 3,3% em 2016, perto de 7% somados."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[0:14:25]",
+            "afirmacao": "A crise gerou 4 milhões de desempregados a mais.",
+            "trecho": "Nós tivemos 4 milhões a mais de desempregados",
+            "veredito": "imprecisa",
+            "comentario": "Pela PNAD, os desocupados passaram de cerca de 6,5 milhões (fim de 2014) para mais de 12 milhões (fim de 2016). O aumento foi maior que o citado."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[0:21:05]",
+            "afirmacao": "A Petrobras anunciou um plano de investimento de cerca de US$ 200 bilhões, o maior entre as empresas de energia do mundo.",
+            "trecho": "Petrobras anunciou um programa de investimento de 200 bilhões de dólares na época",
+            "veredito": "verdadeira",
+            "comentario": "O plano de negócios de 2010-2014 previa cerca de US$ 224 bilhões e foi noticiado como o maior do setor."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[0:21:05]",
+            "afirmacao": "A refinaria Abreu e Lima foi superfaturada 9 vezes.",
+            "trecho": "Abreu e Lima, 9 vezes superfaturada",
+            "veredito": "imprecisa",
+            "comentario": "O custo subiu de cerca de US$ 2,5 bi para quase US$ 20 bi, umas 8 vezes. Mas isso é estouro de custo total, não superfaturamento integral."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[0:37:39]",
+            "afirmacao": "O Brasil deu 9 calotes externos e já teve inflação de 80% em um mês.",
+            "trecho": "9 calotes externos, tivemos confisco, calote interno. Aqui a gente já teve 80% de inflação num mês",
+            "veredito": "verdadeira",
+            "comentario": "Reinhart e Rogoff contam 9 calotes externos. A inflação de março de 1990 passou de 80% no mês."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[0:49:18]",
+            "afirmacao": "No governo Dilma, a meta de inflação era 4% e a inflação média foi de 6%.",
+            "trecho": "A meta era 4%, a inflação foi em média de 6%",
+            "veredito": "imprecisa",
+            "comentario": "A meta era 4,5%. O IPCA médio de 2011 a 2015 ficou perto de 7%, e o de 2015 foi de 10,7%."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[0:52:44]",
+            "afirmacao": "O teto de gastos fez o juro real cair de quase 9% no governo Dilma para 2%.",
+            "trecho": "a taxa de juro real do Brasil viesse de quase 9% no governo Dilma para 2%",
+            "veredito": "imprecisa",
+            "comentario": "Os 2% foram a Selic nominal de 2020; o juro real chegou a ficar negativo. No governo Dilma, o juro real variou bastante, com picos perto de 7-8% só em 2015-2016."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[0:52:44]",
+            "afirmacao": "Os EUA foram o único país do mundo a aumentar a produção de petróleo.",
+            "trecho": "o único país que teve aumento da produção de petróleo a nível global foi os Estados Unidos",
+            "veredito": "falsa",
+            "comentario": "Brasil, Guiana e Canadá, entre outros, também aumentaram bastante a produção."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[0:52:44]",
+            "afirmacao": "Os EUA têm 3 vezes a renda per capita da China.",
+            "trecho": "Estados Unidos tem 3 vezes, 3 vezes a renda da China",
+            "veredito": "imprecisa",
+            "comentario": "Em paridade de poder de compra são cerca de 3 a 3,5 vezes. Em valores nominais, a diferença é de cerca de 6 vezes."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[1:13:33]",
+            "afirmacao": "As estatais tiveram prejuízo de R$ 60 bilhões no último ano do governo Dilma.",
+            "trecho": "No último ano do governo Dilma, as estatais tiveram um prejuízo de R$60 bilhões",
+            "veredito": "inverificavel",
+            "comentario": "O valor depende do conjunto de estatais considerado. Não tenho certeza do número consolidado."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[1:35:07]",
+            "afirmacao": "O Paraguai é o país que mais cresce na América Latina.",
+            "trecho": "O Paraguai tem crescido, país que mais cresce na América Latina",
+            "veredito": "imprecisa",
+            "comentario": "O Paraguai cresce acima da média da região, mas a Guiana cresce muito mais, e outros países ficaram à frente em alguns anos."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[1:53:37]",
+            "afirmacao": "Na China a jornada média semanal é de 48 horas, contra 39 no Brasil.",
+            "trecho": "48 horas versus 39 vive no Brasil",
+            "veredito": "verdadeira",
+            "comentario": "O instituto de estatística da China indica cerca de 48-49 horas semanais. A PNAD indica cerca de 39 horas no Brasil."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[1:56:52]",
+            "afirmacao": "De cada R$ 10 do Bolsa Família, R$ 3 vão para bets.",
+            "trecho": "de cada R$10 que vai para o Bolsa Família, R$10 que vai pro Bolsa Família, 3 são gastos em bets",
+            "veredito": "imprecisa",
+            "comentario": "Nota do Banco Central de 2024: beneficiários gastaram cerca de R$ 3 bi em bets num mês, contra cerca de R$ 14 bi pagos. Isso dá uns 20%, não 30%, e nem todo esse gasto vinha do benefício."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[2:33:23]",
+            "afirmacao": "Lula foi condenado por 9 juízes em 3 instâncias.",
+            "trecho": "A condenação do Lula aconteceu por 9 juízes em 3 instâncias",
+            "veredito": "verdadeira",
+            "comentario": "No caso triplex: Moro (1), TRF-4 (3) e STJ (5) somam 9 juízes."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[2:38:49]",
+            "afirmacao": "Moraes anulou a decisão do Congresso que derrubou o aumento do IOF.",
+            "trecho": "Foi lá o Alexandre de Moraes e fez o quê? Numa canetada anulou a decisão do Congresso",
+            "veredito": "imprecisa",
+            "comentario": "Moraes primeiro suspendeu tanto os decretos quanto a derrubada pelo Congresso. Depois restabeleceu a maior parte do decreto, com exceções. Não foi uma anulação simples."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[0:15:55]",
+            "afirmacao": "Em 2015 o desemprego foi de 4,5% para 10% em 2 ou 3 meses.",
+            "trecho": "a sair de 4,5% de desemprego para 10%",
+            "veredito": "falsa",
+            "comentario": "O desemprego subiu ao longo de cerca de 2 anos (PNAD: de cerca de 6,5% para mais de 11%), não em poucos meses."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[0:25:09]",
+            "afirmacao": "O Brasil tem no máximo 500 estatais; os EUA têm mais de 6 mil empresas com participação estatal.",
+            "trecho": "No máximo não passa de 500 estatais, 500 empresas com participação do Estado. Estados Unidos tem mais de 6 mil empresas com participação do Estado",
+            "veredito": "inverificavel",
+            "comentario": "Depende de como se contam empresas estaduais, municipais e participações. Não há fonte clara para o número dos EUA."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[0:25:09]",
+            "afirmacao": "O Brasil tem dívida de 80% do PIB e juros de 14%.",
+            "trecho": "uma relação dívida-PIB de 80% e uma taxa de juros de 14%, fora inflação",
+            "veredito": "imprecisa",
+            "comentario": "A dívida bruta é de cerca de 78-79% do PIB e a Selic nominal é de 15%. Se 'fora inflação' quer dizer juro real, o valor está alto demais (cerca de 10%)."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[0:34:17]",
+            "afirmacao": "O núcleo da economia chinesa são 96 conglomerados estatais.",
+            "trecho": "o centro da sua economia são 96 conglomerados empresariais estatais públicos",
+            "veredito": "verdadeira",
+            "comentario": "A SASAC supervisiona cerca de 97-98 estatais centrais. O número citado é próximo."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[0:34:17]",
+            "afirmacao": "Não existe banco privado na China.",
+            "trecho": "não tem banco privado na China",
+            "veredito": "falsa",
+            "comentario": "Existem bancos privados, como China Minsheng Bank, WeBank e MYbank."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[0:41:48]",
+            "afirmacao": "O Brasil nunca deu calote na dívida interna.",
+            "trecho": "Não existe histórico do Brasil de calote na dívida interna brasileira",
+            "veredito": "falsa",
+            "comentario": "O bloqueio de ativos do Plano Collor (1990) é classificado na literatura como calote interno, por exemplo por Reinhart e Rogoff."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[0:57:41]",
+            "afirmacao": "R$ 1 trilhão do orçamento vai para os bancos.",
+            "trecho": "R$1 trilhão de do orçamento do Brasil vai para os bancos hoje no Brasil",
+            "veredito": "imprecisa",
+            "comentario": "Os juros nominais da dívida chegam perto de R$ 1 trilhão por ano, mas os credores incluem fundos, previdência, estrangeiros e pessoas físicas, não só bancos."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:02:47]",
+            "afirmacao": "Nos EUA, 14% da população é negra, mas 80% dos presos são negros.",
+            "trecho": "14% da população é negra, só que 80% da população encarcerada nos Estados Unidos é negra",
+            "veredito": "falsa",
+            "comentario": "Os negros são cerca de 13-14% da população e cerca de 33-38% dos presos. É uma sobrerrepresentação grande, mas longe de 80%."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:02:47]",
+            "afirmacao": "Documentos da CIA dizem que não houve massacre na Praça da Paz Celestial.",
+            "trecho": "A própria CIA fala que não houve massacre",
+            "veredito": "falsa",
+            "comentario": "Os documentos americanos e britânicos liberados relatam centenas ou milhares de mortos. Alguns relatos dizem apenas que as mortes não ocorreram dentro da praça."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:39:02]",
+            "afirmacao": "A carga tributária é de 25-27% do PIB nos EUA, 32% no Brasil e 40% na União Europeia.",
+            "trecho": "Estados Unidos, a carga tributária de 25 a 27% do PIB. Brasil é 32 e a União Europeia 40%",
+            "veredito": "verdadeira",
+            "comentario": "Os valores batem com os dados da OCDE e do Eurostat."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:39:02]",
+            "afirmacao": "A China investe 42-43% do PIB e o Brasil 16,8%.",
+            "trecho": "A China tem uma taxa de investimento hoje de 42, 43% do PIB",
+            "veredito": "verdadeira",
+            "comentario": "A taxa de investimento da China fica em torno de 40-42% do PIB, e a do Brasil em cerca de 16-17%."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[2:03:41]",
+            "afirmacao": "O Bolsa Família paga R$ 200.",
+            "trecho": "Qual que é o valor do Bolsa Família? R$200",
+            "veredito": "falsa",
+            "comentario": "O valor mínimo por família é R$ 600 desde 2023."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[2:14:36]",
+            "afirmacao": "A China construiu 45 mil km de trem de alta velocidade em 20 anos.",
+            "trecho": "A China construiu em 20 anos 45 mil quilômetros de trem de alta velocidade",
+            "veredito": "verdadeira",
+            "comentario": "A rede chinesa passava de 45 mil km em 2023-2024."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[2:28:16]",
+            "afirmacao": "O STF proibiu Lula de ir ao enterro do neto.",
+            "trecho": "Quando o Supremo Tribunal Federal proibiu o Lula de visitar o neto dele no enterro",
+            "veredito": "falsa",
+            "comentario": "Lula foi autorizado e foi ao velório do neto em 2019. O episódio de restrição foi no enterro do irmão, e Toffoli autorizou o encontro, mas tarde demais."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[2:28:16]",
+            "afirmacao": "Gilmar Mendes impediu Dilma de nomear Lula ministro.",
+            "trecho": "Gilmar Mendes proibiu, o que que o Gilmar Mendes proibiu, proibiu a Dilma de nomear o ministro",
+            "veredito": "verdadeira",
+            "comentario": "Em março de 2016, Gilmar Mendes suspendeu a posse de Lula na Casa Civil."
+          }
+        ],
+        "pertinencia": [
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:14:25",
+            "quem_perguntou": "Marina Helena",
+            "pergunta": "Por que você acredita que a Dilma é uma líder tão boa? O que de bom a Dilma fez?",
+            "timestamp_resposta": "0:15:55",
+            "trecho": "A Dilma termina o primeiro mandato, por exemplo, com crescimento econômico [...] Pega a taxa de desemprego no final de 2014, do governo Dilma, e com a inflação sob controle",
+            "classificacao": "respondeu",
+            "comentario": "Nega ter dito que ela foi a melhor presidente, mas responde citando os números do primeiro mandato e atribui a crise a outros fatores."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:27:12",
+            "quem_perguntou": "Elias Jabbour",
+            "pergunta": "Qual é a receita, com estado mínimo e livre comércio, para o Brasil se reindustrializar e chegar à fronteira tecnológica? Que país conseguiu isso com livre comércio?",
+            "timestamp_resposta": "0:29:04",
+            "trecho": "o que aconteceu na China que permitiu a sua grande, o seu o grande crescimento, esses 40 anos de crescimento, foi simplesmente abertura",
+            "classificacao": "parcial",
+            "comentario": "Critica o modelo desenvolvimentista e fala da China, mas não apresenta uma receita. Só cita os EUA como exemplo depois, quando é cobrada (0:41:46)."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:37:39",
+            "quem_perguntou": "Marina Helena",
+            "pergunta": "Por que você acredita que as taxas de juros no Brasil são altas? Desenvolva o raciocínio de que a causa é o sistema financeiro.",
+            "timestamp_resposta": "0:42:07",
+            "trecho": "A taxa de juros brasileira é alta porque o Banco Central é capturado, é um instrumento de poder no Brasil, a taxa de juros.",
+            "classificacao": "respondeu",
+            "comentario": "Responde diretamente e desenvolve a tese da captura do Banco Central."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:50:38",
+            "quem_perguntou": "Elias Jabbour",
+            "pergunta": "Se o teto de gastos de Temer era para o setor privado assumir o papel de motor do desenvolvimento, por que o investimento privado foi tão fraco desde 2016?",
+            "timestamp_resposta": "0:52:44",
+            "trecho": "Lógico que chegou ao setor privado, foi exatamente o teto de gasto que permitiu que a taxa de juro real do Brasil viesse de quase 9% no governo Dilma para 2%",
+            "classificacao": "respondeu",
+            "comentario": "Contesta a premissa e explica o desempenho pela queda dos juros e pela pandemia."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:52:44",
+            "quem_perguntou": "Marina Helena",
+            "pergunta": "Por que você não defende o modelo americano em vez do chinês?",
+            "timestamp_resposta": "0:57:41",
+            "trecho": "Eu defendo o nível de intervenção do Estado americano tendo sobre sua economia no Brasil, a mesmíssima coisa.",
+            "classificacao": "respondeu",
+            "comentario": "Responde diretamente, explicando que discorda apenas da financeirização americana."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:01:11",
+            "quem_perguntou": "Marina Helena",
+            "pergunta": "O que aconteceu no Grande Salto Adiante e no massacre da Praça da Paz Celestial, e por que você não cita esses episódios (nem a palavra ditadura) no seu livro?",
+            "timestamp_resposta": "1:02:47",
+            "trecho": "Foi uma política equivocada de Mao Tsé-Tung. [...] eu tenho a Praça da Paz Celestial aqui em Leveque como uma rebelião contra-revolucionária.",
+            "classificacao": "respondeu",
+            "comentario": "Fala dos dois episódios e explica por que não usa o conceito de ditadura."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:11:25",
+            "quem_perguntou": "Elias Jabbour",
+            "pergunta": "Qual o balanço da desestatização no governo Bolsonaro, em especial da TAG e da NTS, já que a Petrobras hoje paga pelos dutos que vendeu?",
+            "timestamp_resposta": "1:13:33",
+            "trecho": "as vendas de participação, dentre elas a TAG, foram mais de 300 bilhões de vendas",
+            "classificacao": "parcial",
+            "comentario": "Faz um balanço geral das estatais, mas não responde ao ponto específico sobre a TAG/NTS e o custo dos dutos para a Petrobras."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:21:02",
+            "quem_perguntou": "Marina Helena",
+            "pergunta": "Por que você defende tanto ditaduras?",
+            "timestamp_resposta": "1:23:09",
+            "trecho": "Eu defendo a dinâmica econômica da Coreia do Sul, que não é ditadura. [...] Eu defendo a China porque ela retirou 1 bilhão de pessoas da linha da pobreza",
+            "classificacao": "respondeu",
+            "comentario": "Contesta a premissa e explica por que defende a China e Cuba."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:31:19",
+            "quem_perguntou": "Elias Jabbour",
+            "pergunta": "O que você acha da venda de ações do Banco do Brasil ao BTG Pactual, com valor de face de 2,9 bilhões, por 371 milhões?",
+            "timestamp_resposta": "1:34:05",
+            "trecho": "É, não faço a menor ideia, não sei que operação foi essa.",
+            "classificacao": "fugiu",
+            "comentario": "Não respondeu ao que foi perguntado. Ela admite abertamente que não conhece a operação e promete verificar."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:42:18",
+            "quem_perguntou": "Apresentador",
+            "pergunta": "Se for eleita deputada federal, qual a sua proposta para melhorar a educação?",
+            "timestamp_resposta": "1:42:59",
+            "trecho": "Minha proposta para melhorar a educação no Brasil é ter direito de escolha",
+            "classificacao": "respondeu",
+            "comentario": "Proposta direta e desenvolvida."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:46:25",
+            "quem_perguntou": "Apresentador",
+            "pergunta": "Se for eleito, qual seria sua bandeira para a educação?",
+            "timestamp_resposta": "1:46:32",
+            "trecho": "acho que a minha grande bandeira para educação é definir primeiro qual que é o nosso projeto de país",
+            "classificacao": "parcial",
+            "comentario": "Condiciona a educação ao projeto nacional e não apresenta uma proposta concreta para a área."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:49:57",
+            "quem_perguntou": "Apresentador",
+            "pergunta": "Você defende o fim da escala 6x1? Isso ajudaria a desenvolver o Brasil?",
+            "timestamp_resposta": "1:50:55",
+            "trecho": "O ponto da questão da escala 6 por 1, pessoal, isso é uma questão que é civilizacional.",
+            "classificacao": "respondeu",
+            "comentario": "Antes contesta a premissa sobre a escala 996, depois se posiciona claramente a favor."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:53:32",
+            "quem_perguntou": "Apresentador",
+            "pergunta": "Qual seria seu voto sobre o fim da escala 6x1?",
+            "timestamp_resposta": "1:53:37",
+            "trecho": "Eu seria contrária por um principal fator.",
+            "classificacao": "respondeu",
+            "comentario": "Responde diretamente e justifica."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:56:43",
+            "quem_perguntou": "Apresentador",
+            "pergunta": "Como liberal, qual a sua opinião sobre as bets?",
+            "timestamp_resposta": "1:56:52",
+            "trecho": "Eu acho um grande problema, né?",
+            "classificacao": "respondeu",
+            "comentario": "Responde diretamente e critica a lei."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:58:26",
+            "quem_perguntou": "Apresentador",
+            "pergunta": "Quer falar sobre as bets?",
+            "timestamp_resposta": "1:58:28",
+            "trecho": "Proibir, pô, proibir, simples assim.",
+            "classificacao": "respondeu",
+            "comentario": "Posição direta."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "2:00:04",
+            "quem_perguntou": "Chat (Rita Carolina Guimarães)",
+            "pergunta": "Como os impostos deveriam ser destinados para amenizar a desigualdade, já que o assistencialismo é ineficaz?",
+            "timestamp_resposta": "2:00:25",
+            "trecho": "Corta os impostos. A minha resposta para ela é essa: cortar imposto.",
+            "classificacao": "respondeu",
+            "comentario": "Resposta direta, recusando a ideia de que a solução é a destinação dos impostos."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:06:51",
+            "quem_perguntou": "Chat (Realista Moderado)",
+            "pergunta": "Se a China é melhor para viver, por que mais chineses emigram para os EUA do que o contrário?",
+            "timestamp_resposta": "2:07:11",
+            "trecho": "A China tem 1,4 bilhão de habitantes e a imigração chinesa para os Estados Unidos, ela é muito anterior à Revolução de 49.",
+            "classificacao": "parcial",
+            "comentario": "Explica brevemente e logo muda de assunto, comparando a qualidade de vida nos dois países."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "2:09:11",
+            "quem_perguntou": "Apresentador (chat)",
+            "pergunta": "Se a Dilma é tão ruim, por que ela foi escolhida para o banco do BRICS?",
+            "timestamp_resposta": "2:09:31",
+            "trecho": "Ela só foi pelo Lula, ela foi pelo Lula, ué, e pelos países dos BRICS.",
+            "classificacao": "respondeu",
+            "comentario": "Resposta direta."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "2:12:06",
+            "quem_perguntou": "Chat",
+            "pergunta": "Qual o retorno que os americanos têm pelos impostos que pagam?",
+            "timestamp_resposta": "2:12:21",
+            "trecho": "então eu tô menos preocupada em que que o governo entrega em termos de bem-estar",
+            "classificacao": "parcial",
+            "comentario": "Fala mais da carga menor do que do retorno em si. Cita só a segurança como exemplo."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:12:06",
+            "quem_perguntou": "Chat",
+            "pergunta": "Cite 5 exemplos de retorno que o Partido Comunista dá aos chineses.",
+            "timestamp_resposta": "2:14:36",
+            "trecho": "A China construiu em 20 anos 45 mil quilômetros de trem de alta velocidade. [...] Hoje ela tem 44 cidades com metrô.",
+            "classificacao": "respondeu",
+            "comentario": "Cita trens, metrô, educação, saúde e empregos."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "2:20:44",
+            "quem_perguntou": "Chat (Christian)",
+            "pergunta": "O que você acha dos 400 bilhões do Plano Safra? Devem ser zerados para diminuir a tributação?",
+            "timestamp_resposta": "2:20:56",
+            "trecho": "comparando com outros países do mundo, o Brasil não dá muito subsídio, tá?",
+            "classificacao": "parcial",
+            "comentario": "Defende o agro e diz que o subsídio é baixo, mas não diz claramente se o Plano Safra deve ser zerado."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:26:19",
+            "quem_perguntou": "Marina Helena",
+            "pergunta": "Você é a favor de reduzir os poderes do STF e do impeachment de Alexandre de Moraes? Você é a favor da censura, como na China?",
+            "timestamp_resposta": "2:28:16",
+            "trecho": "primeiro que eu sou contra impeachment do Alexandre de Moraes [...] E eu sou contra a censura, tá?",
+            "classificacao": "respondeu",
+            "comentario": "Responde às duas partes."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "2:36:46",
+            "quem_perguntou": "Elias Jabbour",
+            "pergunta": "O que acha da política externa dos EUA para a América Latina, da promessa de Flávio Bolsonaro de entregar o governo de transição aos EUA e de resolver a oferta de terras raras para os americanos?",
+            "timestamp_resposta": "2:42:30",
+            "trecho": "É, não, não acho que a gente tem que entregar o país para ninguém, né? Muito menos para China.",
+            "classificacao": "parcial",
+            "comentario": "Só responde depois de um longo desvio sobre big techs e STF, e trata a pergunta de forma genérica, sem falar diretamente da promessa sobre terras raras."
+          }
+        ],
+        "argumentacao": [
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[1:28:11]",
+            "tipo": "espantalho",
+            "trecho": "Cuba democracia? Já vou, pelo amor de Deus.",
+            "comentario": "Rebate a ideia de que Cuba seria uma democracia, mas o Elias Jabbour não disse isso. Ele falou das sanções a Cuba."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[1:28:11]",
+            "tipo": "espantalho",
+            "trecho": "o nome disso é fascismo, Elias Jabbour, o nome disso é fascismo",
+            "comentario": "Diz que a defesa de intervenção estatal e planejamento é o mesmo que defender o fascismo, uma versão mais fraca da posição do oponente."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[2:43:14]",
+            "tipo": "whataboutism",
+            "trecho": "se depender do governo atual, você vai entregar totalmente na mão da China",
+            "comentario": "Perguntada sobre a promessa de entregar terras raras aos EUA, responde apontando um suposto entreguismo do outro lado à China."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:02:47]",
+            "tipo": "ad_hominem",
+            "trecho": "Eu não vou perguntar para um liberal o que é o modo pós-asiático, porque liberal não estuda história.",
+            "comentario": "Desqualifica o grupo da oponente em vez de responder ao argumento."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:02:47]",
+            "tipo": "whataboutism",
+            "trecho": "Os Estados Unidos seria uma democracia, uma democracia com 800 bases militares no mundo",
+            "comentario": "Perguntado sobre a ditadura na China, responde com críticas aos EUA."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:02:47]",
+            "tipo": "whataboutism",
+            "trecho": "Vai viver numa favela no Brasil, você vai ver que é uma ditadura.",
+            "comentario": "Perguntado sobre a Praça da Paz Celestial, responde com a violência policial no Brasil."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:11:25]",
+            "tipo": "espantalho",
+            "trecho": "você defende a sua democracia, a democracia dos banqueiros, dos ricos",
+            "comentario": "Diz que a defesa de alternância de poder feita pela oponente é defesa de uma democracia que permite a polícia matar pobres."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:11:25]",
+            "tipo": "ad_hominem",
+            "trecho": "fale de algo que você conheça, Marina Helena, por favor",
+            "comentario": "Ataca a competência da oponente em vez de rebater o argumento."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:18:21]",
+            "tipo": "apelo_a_emocao",
+            "trecho": "Isso também explica um pouco as 700 mil mortes e o crime que esses caras cometeram na pandemia.",
+            "comentario": "Usa as mortes da pandemia para rebater dados sobre a dívida pública, sem mostrar a ligação causal."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:23:09]",
+            "tipo": "espantalho",
+            "trecho": "Você seria contra essa rebelião de escravos.",
+            "comentario": "Atribui à oponente uma posição que ela não defendeu."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:23:09]",
+            "tipo": "ad_hominem",
+            "trecho": "os liberais é de uma indigência intelectual absurda",
+            "comentario": "Ofende o grupo da oponente em vez de responder ao argumento sobre democracia e ditadura."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:23:09]",
+            "tipo": "whataboutism",
+            "trecho": "Então quem defende ditadura aqui é você, Marina Helena, desculpa.",
+            "comentario": "Perguntado por que defende ditaduras, devolve a acusação à oponente."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:31:19]",
+            "tipo": "ad_hominem",
+            "trecho": "Liberal tem dificuldade de sair do simples para o complexo.",
+            "comentario": "Desqualifica os liberais em vez de rebater o argumento."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:31:19]",
+            "tipo": "espantalho",
+            "trecho": "Hoje o liberal brasileiro fala que o caminho brasileiro é o Paraguai e o Milei",
+            "comentario": "Atribui à oponente uma posição que ela não tinha defendido até ali no debate."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:39:02]",
+            "tipo": "ad_hominem",
+            "trecho": "É difícil sentar hoje com um liberal no Brasil e ter uma conversa de profundidade",
+            "comentario": "Desqualifica os interlocutores em vez de rebater os argumentos."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:46:32]",
+            "tipo": "espantalho",
+            "trecho": "ou privatizar a educação, que é o sonho dos liberais",
+            "comentario": "A oponente propôs escolha dos pais, com escola gratuita e paga com impostos. Ele trata isso como privatização."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:46:32]",
+            "tipo": "ad_hominem",
+            "trecho": "eles não escondem que eles não gostam de pobre",
+            "comentario": "Atribui uma má intenção ao grupo da oponente em vez de discutir a proposta."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:52:33]",
+            "tipo": "ad_hominem",
+            "trecho": "elas seriam contra o fim da escravidão, por exemplo",
+            "comentario": "Diz que quem é contra o fim da escala 6x1 seria contra o fim da escravidão, atacando as pessoas em vez de rebater o argumento."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[2:28:16]",
+            "tipo": "whataboutism",
+            "trecho": "Quando o Sérgio Moro fez o que fez durante a Lava Jato, o sistema judiciário brasileiro era ótimo",
+            "comentario": "Perguntado sobre os poderes do STF e o impeachment de Moraes, aponta a incoerência do outro lado."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[2:28:16]",
+            "tipo": "espantalho",
+            "trecho": "Faz no Brasil, organiza uma guerrilha no Brasil, tenta tomar poder.",
+            "comentario": "A oponente falou de pessoas protestando para poder votar. Ele transforma isso em guerrilha armada para tomar o poder."
+          }
+        ],
+        "engajamento": [
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:14:25",
+            "argumento_do_oponente": "O governo Dilma foi desastroso: a renda média só se recuperou em 2024, o PIB caiu 7 pontos e houve 4 milhões a mais de desempregados.",
+            "timestamp_resposta": "0:15:55",
+            "trecho": "Resumindo aqui, a crise que começa em 2015 não é uma crise provocada por uma política heterodoxa, é uma crise provocada por uma política ortodoxa",
+            "classificacao": "rebateu",
+            "comentario": "Contesta a causa da crise com outra explicação: pautas-bomba no Congresso e o ajuste de Levy."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:21:05",
+            "argumento_do_oponente": "O modelo desenvolvimentista gera corrupção e desperdício: Abreu e Lima foi 9 vezes superfaturada e o Comperj virou sucata.",
+            "timestamp_resposta": "0:24:00",
+            "trecho": "Eu acho que os agentes que foram corrompidos e quem corrompeu tinham que estar presos, não destruir empresas.",
+            "classificacao": "parcial",
+            "comentario": "Critica a Lava Jato, mas não responde se o superfaturamento é consequência do modelo."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:21:05",
+            "argumento_do_oponente": "Os juros reais altos se devem a um Estado inchado e intervencionista.",
+            "timestamp_resposta": "0:24:00",
+            "trecho": "Taxa de juros é o seguinte: é o sequestro do Banco Central pelo sistema financeiro",
+            "classificacao": "rebateu",
+            "comentario": "Apresenta outra explicação e compara o número de estatais com o dos EUA."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:29:04",
+            "argumento_do_oponente": "O Brasil já tentou o projeto estatal de desenvolvimento várias vezes (ditadura, PT) e falhou porque o Estado é capturado.",
+            "timestamp_resposta": "0:34:17",
+            "trecho": "Todos os países do mundo que chegaram lá seguiram essa mesma receita, intervenção maciça do Estado",
+            "classificacao": "rebateu",
+            "comentario": "Responde com exemplos históricos e com o crescimento brasileiro entre 1930 e 1980."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:29:04",
+            "argumento_do_oponente": "A China cresceu com abertura e capitalismo selvagem; as estatais geram menos de 20% dos empregos.",
+            "timestamp_resposta": "0:34:17",
+            "trecho": "A China, o centro da sua economia são 96 conglomerados empresariais estatais públicos.",
+            "classificacao": "rebateu",
+            "comentario": "Contesta diretamente com dados sobre o setor estatal e a transferência forçada de tecnologia."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:37:39",
+            "argumento_do_oponente": "Os juros de longo prazo são altos pelo histórico de calotes e pela gastança do governo.",
+            "timestamp_resposta": "0:41:48",
+            "trecho": "Não existe histórico do Brasil de calote na dívida interna brasileira, muito pelo contrário.",
+            "classificacao": "rebateu",
+            "comentario": "Contesta a premissa dos calotes e compara com países endividados que têm juros baixos."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:52:44",
+            "argumento_do_oponente": "O teto de gastos derrubou os juros reais de 9% para 2% e gerou um boom privado, interrompido pela pandemia.",
+            "timestamp_resposta": "0:58:46",
+            "trecho": "a taxa de juros cai porque existe um arrosto da demanda absurda a partir de 2016",
+            "classificacao": "rebateu",
+            "comentario": "Atribui a queda dos juros a outra causa (queda da demanda)."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "0:52:44",
+            "argumento_do_oponente": "Se os EUA são intervencionistas, por que defender o modelo chinês e não o americano?",
+            "timestamp_resposta": "0:57:41",
+            "trecho": "Eu defendo a mesmíssima coisa.",
+            "classificacao": "rebateu",
+            "comentario": "Responde diretamente e aponta a financeirização como a diferença."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:01:11",
+            "argumento_do_oponente": "O livro dele omite a palavra ditadura, a grande fome do Grande Salto Adiante e o massacre da Paz Celestial.",
+            "timestamp_resposta": "1:02:47",
+            "trecho": "Foi uma política equivocada de Mao Tsé-Tung. Só que eu só falo a metade dessa história.",
+            "classificacao": "rebateu",
+            "comentario": "Trata dos três pontos com a sua visão, embora também desvie para a violência policial no Brasil."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:07:55",
+            "argumento_do_oponente": "Cita um vídeo em que ele teria defendido a pena de morte para dissidentes do socialismo.",
+            "timestamp_resposta": "1:11:25",
+            "trecho": "Marina Helena, você defende a sua democracia, a democracia dos banqueiros, dos ricos, a maioria.",
+            "classificacao": "ignorou",
+            "comentario": "Na sua vez, não comenta a fala atribuída a ele e muda o foco para a polícia no Brasil."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:13:33",
+            "argumento_do_oponente": "As estatais deram prejuízo de 60 bi com Dilma e lucro de mais de 700 bi com Guedes, além de valorizarem e reduzirem dívida.",
+            "timestamp_resposta": "1:18:21",
+            "trecho": "A receita do Paulo Guedes foi o quê? Foi venda de ativos, desinvestimento.",
+            "classificacao": "rebateu",
+            "comentario": "Atribui o lucro à venda de ativos e explica o endividamento pelo investimento."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "1:21:02",
+            "argumento_do_oponente": "Pergunta por que ele defende ditaduras (China, Cuba, Hamas).",
+            "timestamp_resposta": "1:23:09",
+            "trecho": "Eu defendo a dinâmica econômica da Coreia do Sul, que não é ditadura.",
+            "classificacao": "rebateu",
+            "comentario": "Responde diretamente, com justificativas sobre a China, Cuba e a Palestina."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "2:26:19",
+            "argumento_do_oponente": "Há censura promovida pelo Judiciário (cabe impeachment de Moraes?) e há censura na China.",
+            "timestamp_resposta": "2:28:16",
+            "trecho": "Ou seja, primeiro que eu sou contra impeachment do Alexandre de Moraes",
+            "classificacao": "rebateu",
+            "comentario": "Responde às duas partes: aponta a inconsistência das críticas ao STF e nega a censura na China."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:15:55",
+            "argumento_do_oponente": "Dilma não governou a partir de 2015 por causa das pautas-bomba, e a crise veio da política ortodoxa de Levy.",
+            "timestamp_resposta": "0:21:05",
+            "trecho": "Você sabe muito bem que na economia não é assim, você não vira uma chavinha e de uma hora para outra tá funcionando",
+            "classificacao": "rebateu",
+            "comentario": "Contesta a cronologia e atribui a crise a intervenções anteriores e à Petrobras."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:24:00",
+            "argumento_do_oponente": "Os juros altos se explicam pelo sequestro do Banco Central pelo sistema financeiro, não pelo tamanho do Estado.",
+            "timestamp_resposta": "0:37:39",
+            "trecho": "o grande problema do Brasil nas taxas de juros não é o mercado financeiro rentista, Elias Jabbour",
+            "classificacao": "rebateu",
+            "comentario": "Contrapõe com a diferença entre juros curtos e longos e o histórico fiscal; não comenta a comparação do número de estatais com os EUA."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:27:12",
+            "argumento_do_oponente": "Pede um exemplo de país que chegou à fronteira tecnológica com livre mercado e Estado mínimo.",
+            "timestamp_resposta": "0:41:46",
+            "trecho": "Estados Unidos, mas a gente vai chegar nisso depois.",
+            "classificacao": "parcial",
+            "comentario": "Na resposta, fala dos fracassos brasileiros e da China; cita os EUA só depois, em aparte, sem desenvolver."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:34:17",
+            "argumento_do_oponente": "O núcleo da economia chinesa é estatal: conglomerados públicos, bancos estatais e transferência forçada de tecnologia.",
+            "timestamp_resposta": "0:37:39",
+            "trecho": "o que você defende é o Brasil insistir no modelo do BNDES, que claramente toda toda vez deu errado",
+            "classificacao": "parcial",
+            "comentario": "Não contesta os dados sobre a China; desloca a discussão para o BNDES no Brasil."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:41:48",
+            "argumento_do_oponente": "O Banco Central é capturado (porta giratória do Copom), enquanto outros países com Estado grande têm juros baixos.",
+            "timestamp_resposta": "0:47:01",
+            "trecho": "Tem vários bancos centrais no mundo, E são todos capturados pelo mercado financeiro?",
+            "classificacao": "rebateu",
+            "comentario": "Questiona a lógica da captura e defende a função anti-inflacionária do Banco Central."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:50:38",
+            "argumento_do_oponente": "Desde o teto de gastos, o investimento privado ficou baixo (16-17%): o problema não era o Estado?",
+            "timestamp_resposta": "0:52:44",
+            "trecho": "foi exatamente o teto de gasto que permitiu que a taxa de juro real do Brasil viesse de quase 9% no governo Dilma para 2%",
+            "classificacao": "rebateu",
+            "comentario": "Responde diretamente, citando os juros e a pandemia."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "0:58:46",
+            "argumento_do_oponente": "O Estado é o investidor de primeira instância e a dívida pública é um instrumento fundante do capitalismo; liberais erram ao defender teto de gastos.",
+            "timestamp_resposta": "1:01:11",
+            "trecho": "Vamos lá, Elias Jabbour, você escreveu um livro, né, O Socialismo do Século Vinte e um.",
+            "classificacao": "ignorou",
+            "comentario": "Na vez seguinte, passa a outro tema sem tratar do papel da dívida pública."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:02:47",
+            "argumento_do_oponente": "Ditadura e democracia são conceitos frágeis; os EUA têm bases militares e encarceramento em massa; o favelado brasileiro vive sob ditadura.",
+            "timestamp_resposta": "1:07:55",
+            "trecho": "Primeiro, ditadura e democracia, isso para mim é fundamental, Elias Jabbour.",
+            "classificacao": "rebateu",
+            "comentario": "Defende a distinção pela alternância de poder; não trata da violência policial no Brasil."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:11:25",
+            "argumento_do_oponente": "Pergunta sobre a privatização da TAG e da NTS: a Petrobras hoje paga 3 bi por ano pelos dutos que vendeu.",
+            "timestamp_resposta": "1:13:33",
+            "trecho": "as vendas de participação, dentre elas a TAG, foram mais de 300 bilhões de vendas",
+            "classificacao": "parcial",
+            "comentario": "Responde com números gerais das estatais; não trata do custo dos dutos para a Petrobras."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:18:21",
+            "argumento_do_oponente": "Reduzir a dívida durante a pandemia ajuda a explicar as 700 mil mortes.",
+            "timestamp_resposta": "1:21:02",
+            "trecho": "Não, só um ponto, não tem nada a ver 700 mil mortes.",
+            "classificacao": "rebateu",
+            "comentario": "Nega a relação e cita o auxílio emergencial e o Pix."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "1:31:19",
+            "argumento_do_oponente": "Pergunta sobre a venda de ações do Banco do Brasil ao BTG por valor bem abaixo do valor de face.",
+            "timestamp_resposta": "1:35:07",
+            "trecho": "E aí eu te mando tudo isso porque realmente não sei, não gosto de falar do que eu não sei.",
+            "classificacao": "ignorou",
+            "comentario": "Diz abertamente que não conhece a operação e promete responder depois; não responde no debate."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "2:36:46",
+            "argumento_do_oponente": "Nos EUA, a mídia está nas mãos de meia dúzia de bilionários; pergunta também sobre a política externa dos EUA e a promessa sobre terras raras.",
+            "timestamp_resposta": "2:38:49",
+            "trecho": "E que nos Estados Unidos são meia dúzia de bilionários. Isso não é verdade, né?",
+            "classificacao": "rebateu",
+            "comentario": "Contesta o ponto da mídia com o exemplo das redes sociais; trata de forma breve a parte sobre terras raras e o governo de transição."
+          }
+        ],
+        "civilidade": [
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[0:15:37]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "Então, no mínimo, é muito desonesto falar que a Dilma produziu a maior crise da história do Brasil.",
+            "comentario": "Diz que a afirmação da oponente é desonesta, ou seja, atribui má-fé em vez de só discordar."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[0:29:04]",
+            "tipo": "deboche",
+            "trecho": "isso tudo é uma historinha. É uma historinha. É uma historinha por quê? Porque tem esses seres iluminados, intelectuais",
+            "comentario": "Ridiculariza a proposta do oponente chamando-a de 'historinha' e a quem a defende de 'seres iluminados'."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[0:47:01]",
+            "tipo": "chamar_de_mentiroso",
+            "trecho": "como se fosse uma coisa que fosse comandada pelo pelo Estado, e também não foi, também é uma é uma mentira.",
+            "comentario": "Chama de mentira a afirmação do oponente sobre a Revolução Industrial sem demonstrar na hora."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:02:47]",
+            "tipo": "deboche",
+            "trecho": "Eu não vou perguntar para um liberal o que é o modo pós-asiático, porque liberal não estuda história.",
+            "comentario": "Diminui a oponente (liberal) sugerindo ignorância em vez de responder a ela."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:11:25]",
+            "tipo": "deboche",
+            "trecho": "Então sugiro, quando for discutir a China, estude, por favor, sabe? Estude a China. Quando for discutir, pelo menos comigo, porque vira piada pronta.",
+            "comentario": "Ridiculariza a oponente como despreparada ('piada pronta')."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:11:25]",
+            "tipo": "deboche",
+            "trecho": "Ou seja, fale de algo que você conheça, Marina Helena, por favor, sabe?",
+            "comentario": "Desqualifica a oponente pessoalmente em vez de responder ao argumento."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:23:09]",
+            "tipo": "xingamento",
+            "trecho": "que aliás é um conceito pobre, que é essa coisa dos liberais, os liberais é de uma indigência intelectual absurda",
+            "comentario": "Ofende o grupo da oponente ('indigência intelectual') em resposta direta a ela."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[1:28:11]",
+            "tipo": "deboche",
+            "trecho": "Então, eu vivi pra ver isso, um comunista defendendo o fascismo",
+            "comentario": "Ridiculariza o oponente rotulando a posição dele como fascismo."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:31:19]",
+            "tipo": "deboche",
+            "trecho": "A Batalha de Stalingrado, você conhece? Já ouviu falar?",
+            "comentario": "Pergunta condescendente que sugere ignorância da oponente."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[1:46:32]",
+            "tipo": "acusacao_sem_prova",
+            "trecho": "Uma coisa que é impressionante, eles não escondem que eles não gostam de pobre.",
+            "comentario": "Atribui má-fé (desprezo pelos pobres) ao grupo da oponente logo depois do exemplo que ela deu, sem apresentar base."
+          },
+          {
+            "debatedor": "elias-jabbour",
+            "timestamp": "[2:28:16]",
+            "tipo": "chamar_de_mentiroso",
+            "trecho": "Não existe isso de que uma pessoa não pode dar uma opinião na China. Isso é mentira.",
+            "comentario": "Chama de mentira a afirmação da oponente sobre censura, sem demonstrar na hora."
+          },
+          {
+            "debatedor": "marina-helena",
+            "timestamp": "[2:38:49]",
+            "tipo": "chamar_de_mentiroso",
+            "trecho": "e tudo que tá na mão de 6 pessoas. Não é verdade, isso é uma mentira.",
+            "comentario": "Chama de mentira a afirmação do oponente sobre as redes sociais. Ela argumenta, mas não demonstra que a fala dele seja falsa."
+          }
+        ]
+      }
+    }
+  ],
+  "uso_tokens": {
+    "input": 24,
+    "cache_lido": 27544,
+    "cache_escrito": 988597,
+    "output": 129875
+  },
+  "extraido_em": "2026-11-30T16:19:29+00:00"
+}
