@@ -1,0 +1,1593 @@
+{
+  "video": "inteligencia-ltda-1327-kim-x-jones",
+  "backend": "claude-code",
+  "modelo": "opus",
+  "esforco": "padrao-claude-code",
+  "versao_rubrica": "2026-11-30.1",
+  "avaliado_em": "2026-11-30T04:20:51+00:00",
+  "uso_tokens": {
+    "input": 24,
+    "cache_lido": 16564,
+    "cache_escrito": 1063568,
+    "output": 46103
+  },
+  "notas": {
+    "kim-kataguiri": {
+      "retorica": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 6.8,
+            "justificativa": "A fala costuma ser organizada e didática. Ele explica conceitos técnicos de forma acessível (teto de gastos, Constituição 'prolixa e super rígida', investimento versus gasto) e usa exemplos concretos e fáceis de lembrar, como as câmeras de São José dos Campos e os moradores de rua que não querem largar o cachorro. A proposta para população de rua tem a estrutura mais clara do debate, com diagnóstico, etapas e exemplo. Por outro lado, repete muito as mesmas perguntas (o 'teste' do EIA-RIMA e 'você me mataria?'), o que gasta tempo e vira enrolação. Também se desvia com frequência para ironias e ataques ('criança comer areia', 'vagabundo'). Em vários momentos a resposta começa rebatendo pontos anteriores e só depois chega ao tema perguntado, o que dificulta acompanhar.",
+            "evidencias": [
+              {
+                "timestamp": "[1:00:01]",
+                "trecho": "Primeiro, porque não se coloca piso salarial na Constituição, tá?",
+                "comentario": "A tese vem logo no início da resposta e é seguida de argumentos numerados, o que deixa a estrutura clara."
+              },
+              {
+                "timestamp": "[1:38:43]",
+                "trecho": "Uma das razões que eu mais escuto: eu não consigo levar meu cachorro",
+                "comentario": "Exemplo concreto, humano e fácil de lembrar, dentro de uma proposta organizada em etapas (casas modulares, Housing First)."
+              },
+              {
+                "timestamp": "[2:15:57]",
+                "trecho": "Investimento, aquilo que dá- para quem nos assiste entender- investimento, aquilo que dá o retorno no longo prazo.",
+                "comentario": "Traduz um conceito técnico para o público leigo."
+              },
+              {
+                "timestamp": "[1:11:30]",
+                "trecho": "você utilizar câmeras como no CSI de São José dos Campos, com reconhecimento facial",
+                "comentario": "Proposta apresentada com um caso concreto e um número de resultado."
+              },
+              {
+                "timestamp": "[2:23:30]",
+                "trecho": "Você sabe o que que significa o EIA-RIMA? Você sabe o que que significa o processo de licenciamento ambiental?",
+                "comentario": "Perguntas retóricas repetidas que travam o andamento. O mesmo 'teste' volta várias vezes ao longo do debate."
+              },
+              {
+                "timestamp": "[1:52:08]",
+                "trecho": "sei lá, eu sinto que eu tô vendo uma criança comer areia no parquinho",
+                "comentario": "Ironia que ocupa o tempo no lugar da argumentação e dispersa a resposta."
+              },
+              {
+                "timestamp": "[2:50:00]",
+                "trecho": "Você me mataria para fazer a sua revolução comunista? Você me mandaria para um campo de concentração?",
+                "comentario": "Pergunta insistente, feita pela terceira ou quarta vez, que deixa a fala repetitiva."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 7.0,
+            "justificativa": "Várias falas do Debatedor 2 são bem estruturadas, com numeração explícita (\"primeiro ponto, segundo ponto\") e propostas detalhadas, como a de acolhimento da população de rua. Em alguns momentos ele traz exemplos humanos eficazes, como o do morador de rua que não quer deixar o cachorro. Mas usa muito jargão técnico sem explicar (EIA-RIMA, licenciamento bifásico, spending review), o que atrapalha o público leigo. Repete muito os mesmos pontos (os 94% de gastos obrigatórios, a pergunta sobre os tweets). Em algumas respostas muda de assunto sem fechar o raciocínio, como na pergunta do chat sobre emissão de moeda, em que acaba falando de licenciamento ambiental.",
+            "evidencias": [
+              {
+                "timestamp": "1:39:30",
+                "trecho": "eu não consigo levar meu cachorro, ou quando eu levo o meu cachorro ele fica separado de mim.",
+                "comentario": "Exemplo concreto e empático, fácil de entender para o leigo."
+              },
+              {
+                "timestamp": "1:41:55",
+                "trecho": "Então, primeiro ponto, primeira casa, primeira fase é para você isolar",
+                "comentario": "Proposta organizada em etapas sequenciais, com estrutura evidente."
+              },
+              {
+                "timestamp": "0:23:40",
+                "trecho": "Você sabe o que que é um EIA-RIMA? Se você sabe o que que é um processo de licenciamento ambiental",
+                "comentario": "Pergunta repetida e cheia de jargão, sem explicar o termo ao público."
+              },
+              {
+                "timestamp": "1:00:01",
+                "trecho": "Primeiro, porque não se coloca piso salarial na Constituição, tá?",
+                "comentario": "Abre a resposta com a tese clara e depois desenvolve o argumento sobre os municípios."
+              },
+              {
+                "timestamp": "1:25:00",
+                "trecho": "O exemplo que eu coloquei aqui do licenciamento ambiental, que o Debatedor 1 aprendeu hoje o que que é um EARRIMA.",
+                "comentario": "Na pergunta sobre emissão de moeda, desvia para outro tema e dispersa a resposta."
+              },
+              {
+                "timestamp": "2:15:57",
+                "trecho": "94% dos gastos são obrigatórios",
+                "comentario": "Mesmo dado repetido em vários blocos, como resposta genérica a perguntas diferentes."
+              },
+              {
+                "timestamp": "2:49:50",
+                "trecho": "Você me mataria para fazer a sua revolução comunista? Você me mandaria para um campo de concentração?",
+                "comentario": "Retórica de impacto, mas insistida tantas vezes que perde força."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 6.9,
+        "divergencia": 0.2,
+        "revisar": false
+      },
+      "veracidade": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 5.5,
+            "justificativa": "Parte das afirmações institucionais está certa: o teto de gastos era individualizado por poder, cerca de 94% das despesas são obrigatórias, Glauber Braga agrediu um militante na Câmara, a diretoria do BC indicada por Lula votou pela alta dos juros, a desoneração da folha começou no governo Dilma e São Paulo tem a menor taxa de homicídios do país. Mas há erros relevantes. A comparação com o Japão no uso de agrotóxicos ('pelo menos 7 vezes mais') é muito exagerada. É falso que o fundo do piso da enfermagem tenha sido criado pelo STF; ele foi criado por emenda constitucional. Os números do 'efeito do teto' foram escolhidos a dedo e saem do contexto, e a descrição do PL dos agrotóxicos omite a perda de papel de Anvisa e Ibama. Somando o exagero sobre os '40 anos' de teto na Europa, as imprecisões são sistemáticas.",
+            "evidencias": [
+              {
+                "timestamp": "0:47:35",
+                "trecho": "o juro saiu de 14,25% para 6,55%, a inflação saiu de 9,32% para 2,76%, o PIB saiu de -7%",
+                "comentario": "Números selecionados e parcialmente imprecisos: a recessão foi de cerca de 3,5% ao ano, não de -7% num único ano, e o crescimento de 3% não ocorreu."
+              },
+              {
+                "timestamp": "0:39:03",
+                "trecho": "o Japão, usa N vezes mais agrotóxicos nas suas produções do que o Brasil... pelo menos 7 vezes mais",
+                "comentario": "Por hectare, Japão e Brasil têm uso da mesma ordem de grandeza. '7 vezes' é falso."
+              },
+              {
+                "timestamp": "1:17:47",
+                "trecho": "no caso do piso da enfermagem, o piso depois foi criado por decisão do Supremo Tribunal Federal",
+                "comentario": "Falso: a assistência financeira veio da EC 127/2022, aprovada pelo Congresso."
+              },
+              {
+                "timestamp": "1:08:00",
+                "trecho": "o modelo de teto de gastos você tem há 40 anos na Holanda, na Suécia, na Finlândia, no Japão",
+                "comentario": "Os tetos de despesa existem nesses países, mas desde os anos 1990/2000. '40 anos' é exagero."
+              },
+              {
+                "timestamp": "0:17:47",
+                "trecho": "ele agrediu uma pessoa dentro do próprio parlamento",
+                "comentario": "Verdadeiro: é o episódio de abril de 2024."
+              },
+              {
+                "timestamp": "1:21:43",
+                "trecho": "o Galípolo, votou pra manter e aumentar a taxa de juros... e todos os 4 diretores indicados pelo PT",
+                "comentario": "Verdadeiro: a decisão do Copom foi unânime em 2024."
+              }
+            ],
+            "afirmacoes": [
+              {
+                "timestamp": "0:47:35",
+                "afirmacao": "Teto de gastos limita o gasto ao do ano anterior corrigido pela inflação, individualizado por poder",
+                "veredito": "verdadeira",
+                "explicacao": "Corresponde à EC 95/2016."
+              },
+              {
+                "timestamp": "0:47:35",
+                "afirmacao": "Com o teto, juros caíram de 14,25% para 6,55%, inflação de 9,32% para 2,76%, PIB de -7% para +3%",
+                "veredito": "imprecisa",
+                "explicacao": "Selic e inflação caíram de fato. Mas o PIB recuou cerca de 3,5% ao ano em 2015 e 2016, e o crescimento seguinte ficou perto de 1,3%, não 3%."
+              },
+              {
+                "timestamp": "0:53:26",
+                "afirmacao": "Durante a pandemia as regras do teto não se aplicavam por causa do orçamento de guerra",
+                "veredito": "imprecisa",
+                "explicacao": "Os gastos emergenciais ficaram fora do teto (EC 106 e créditos extraordinários), mas o teto continuou vigente para o resto do orçamento."
+              },
+              {
+                "timestamp": "0:55:00",
+                "afirmacao": "94% das despesas da União são obrigatórias",
+                "veredito": "verdadeira",
+                "explicacao": "As despesas obrigatórias ficam em torno de 92 a 94% da despesa primária."
+              },
+              {
+                "timestamp": "0:39:03",
+                "afirmacao": "Japão usa pelo menos 7 vezes mais agrotóxicos que o Brasil",
+                "veredito": "falsa",
+                "explicacao": "Os dados da FAO por hectare são da mesma ordem de grandeza nos dois países."
+              },
+              {
+                "timestamp": "0:39:03",
+                "afirmacao": "O PL dos agrotóxicos mantém todas as instituições que antes analisavam os defensivos",
+                "veredito": "imprecisa",
+                "explicacao": "O registro foi concentrado no MAPA e Anvisa e Ibama perderam poder decisório."
+              },
+              {
+                "timestamp": "1:17:47",
+                "afirmacao": "O fundo do piso da enfermagem foi criado por decisão do STF",
+                "veredito": "falsa",
+                "explicacao": "Foi criado pela EC 127/2022, aprovada pelo Congresso."
+              },
+              {
+                "timestamp": "1:08:00",
+                "afirmacao": "Holanda, Suécia, Finlândia e Japão têm teto de gastos há 40 anos",
+                "veredito": "imprecisa",
+                "explicacao": "As regras de teto existem, mas foram adotadas nos anos 1990/2000."
+              },
+              {
+                "timestamp": "1:21:43",
+                "afirmacao": "Na gestão Haddad no MEC, 92% da população não interpreta texto com qualidade",
+                "veredito": "imprecisa",
+                "explicacao": "O INAF aponta cerca de 12% de proficientes, mas o número e a atribuição causal são exagerados."
+              },
+              {
+                "timestamp": "0:17:47",
+                "afirmacao": "Glauber Braga agrediu uma pessoa dentro da Câmara",
+                "veredito": "verdadeira",
+                "explicacao": "O episódio de abril de 2024 tem ampla cobertura."
+              },
+              {
+                "timestamp": "1:21:43",
+                "afirmacao": "Galípolo e os diretores indicados por Lula votaram por aumentar os juros",
+                "veredito": "verdadeira",
+                "explicacao": "A alta de setembro de 2024 foi decidida por unanimidade."
+              },
+              {
+                "timestamp": "1:55:40",
+                "afirmacao": "A desoneração da folha começou no governo Dilma",
+                "veredito": "verdadeira",
+                "explicacao": "Começou em 2011 com o Plano Brasil Maior."
+              },
+              {
+                "timestamp": "1:17:47",
+                "afirmacao": "São Paulo é o estado com menor número de homicídios do país",
+                "veredito": "verdadeira",
+                "explicacao": "Vale em taxa por 100 mil habitantes, segundo o Anuário de Segurança Pública."
+              },
+              {
+                "timestamp": "1:51:00",
+                "afirmacao": "Banco Central pediu empréstimo e só 15% do crédito foi cedido",
+                "veredito": "inverificavel",
+                "explicacao": "A afirmação é confusa e não dá para verificar com segurança."
+              },
+              {
+                "timestamp": "1:00:01",
+                "afirmacao": "460 deputados votaram a favor do piso dos agentes comunitários",
+                "veredito": "inverificavel",
+                "explicacao": "Não há como confirmar o número exato."
+              }
+            ]
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 5.5,
+            "justificativa": "O Debatedor 2 acerta vários fatos: a votação do Copom com Galípolo, a desoneração da folha começando no governo Dilma, São Paulo como estado com menos homicídios, Buenos Aires mais densa que São Paulo e o episódio do Glauber. Mas várias afirmações centrais saem erradas ou exageradas. Diz que o Japão usa 7 vezes mais agrotóxicos que o Brasil, o que não se sustenta. Atribui ao teto de gastos um crescimento de 3% do PIB, quando a média ficou perto de 1,3%. Afirma que o apoio financeiro ao piso da enfermagem veio só do STF e que nenhum deputado agiu, mas foi o Congresso que aprovou a EC 127/2022. Também diz que a regra de teto existe há 40 anos em países europeus e no Japão, o que é exagero, e fala em 92% de analfabetismo funcional. Isso põe o desempenho na faixa de 'mais de uma falsa relevante', com atenuantes.",
+            "evidencias": [
+              {
+                "timestamp": "0:46:45",
+                "trecho": "o PIB saiu de -7%, a pior crise da história do Brasil [...] para um crescimento de 3%",
+                "comentario": "A queda foi de cerca de -3,5% ao ano (aproximadamente -7% somando 2015–16), e o crescimento depois do teto ficou perto de 1,3% ao ano, não 3%."
+              },
+              {
+                "timestamp": "0:39:03",
+                "trecho": "Japão, usa N vezes mais agrotóxicos [...] pelo menos 7 vezes mais",
+                "comentario": "Por hectare, o Japão usa mais, mas nada próximo de 7 vezes. É um exagero forte."
+              },
+              {
+                "timestamp": "1:17:47",
+                "trecho": "o piso depois foi criado por decisão do Supremo Tribunal Federal [...] nenhum dos 513 fez",
+                "comentario": "O apoio financeiro aos entes veio da EC 127/2022, aprovada pelo Congresso."
+              },
+              {
+                "timestamp": "1:08:00",
+                "trecho": "o modelo de teto de gastos você tem há 40 anos na Holanda, na Suécia, na Finlândia, no Japão",
+                "comentario": "Essas regras de despesa surgiram nos anos 1990, e não são tetos constitucionais."
+              },
+              {
+                "timestamp": "1:21:43",
+                "trecho": "Galípolo, votou pra manter e aumentar a taxa de juros [...] todos os 4 diretores indicados pelo PT votaram da mesma maneira",
+                "comentario": "Correto: as decisões de 2024 foram unânimes."
+              },
+              {
+                "timestamp": "1:21:43",
+                "trecho": "92% da população não é capaz de interpretar um texto com qualidade",
+                "comentario": "O Inaf aponta cerca de 12% de proficientes, ou seja, uns 88% não proficientes. O dado está distorcido."
+              }
+            ],
+            "afirmacoes": [
+              {
+                "timestamp": "0:46:45",
+                "afirmacao": "Com o teto, a Selic caiu de 14,25% para 6,5% e a inflação de cerca de 9% para 2,76%.",
+                "veredito": "imprecisa",
+                "explicacao": "Selic e inflação caíram nessa ordem de grandeza, mas a relação causal é discutível e os números estão arredondados."
+              },
+              {
+                "timestamp": "0:46:45",
+                "afirmacao": "O PIB passou de -7% para crescimento de 3% com o teto.",
+                "veredito": "falsa",
+                "explicacao": "As quedas foram de cerca de -3,5% em 2015 e -3,3% em 2016, e o crescimento em 2017–19 ficou perto de 1,3% ao ano."
+              },
+              {
+                "timestamp": "0:53:26",
+                "afirmacao": "Na pandemia as regras do teto não se aplicavam por causa do orçamento de guerra.",
+                "veredito": "verdadeira",
+                "explicacao": "A EC 106/2020 permitiu gastos extraordinários fora do teto."
+              },
+              {
+                "timestamp": "0:39:03",
+                "afirmacao": "O Japão usa pelo menos 7 vezes mais agrotóxicos que o Brasil.",
+                "veredito": "falsa",
+                "explicacao": "Por hectare, o Japão usa mais, mas a diferença está longe de 7 vezes."
+              },
+              {
+                "timestamp": "0:39:03",
+                "afirmacao": "O PL dos defensivos só simplificou o procedimento e manteve todas as instituições avaliando.",
+                "veredito": "imprecisa",
+                "explicacao": "A lei de 2023 manteve Anvisa e Ibama, mas concentrou a decisão no MAPA."
+              },
+              {
+                "timestamp": "1:08:00",
+                "afirmacao": "Holanda, Suécia, Finlândia e Japão têm regra de teto de gastos há 40 anos.",
+                "veredito": "imprecisa",
+                "explicacao": "As regras de despesa desses países datam dos anos 1990 e não têm status constitucional."
+              },
+              {
+                "timestamp": "0:53:26",
+                "afirmacao": "94% das despesas da União são obrigatórias.",
+                "veredito": "imprecisa",
+                "explicacao": "As estimativas ficam em torno de 90–93%."
+              },
+              {
+                "timestamp": "1:17:47",
+                "afirmacao": "O financiamento do piso da enfermagem veio de decisão do STF, sem ação de nenhum deputado.",
+                "veredito": "falsa",
+                "explicacao": "O Congresso aprovou a EC 127/2022, que prevê assistência financeira da União."
+              },
+              {
+                "timestamp": "0:32:32",
+                "afirmacao": "O Debatedor 2 foi relator do PL geral do licenciamento aprovado na Câmara.",
+                "veredito": "imprecisa",
+                "explicacao": "Foi relator em 2019, mas o texto aprovado em 2021 teve outro relator (Neri Geller)."
+              },
+              {
+                "timestamp": "1:21:43",
+                "afirmacao": "Galípolo e os diretores indicados pelo PT votaram para manter e depois subir a Selic.",
+                "veredito": "verdadeira",
+                "explicacao": "As decisões do Copom em 2024 foram unânimes."
+              },
+              {
+                "timestamp": "1:21:43",
+                "afirmacao": "92% da população não consegue interpretar um texto com qualidade.",
+                "veredito": "imprecisa",
+                "explicacao": "Pelo Inaf, cerca de 12% são proficientes. A cifra de 92% não corresponde ao dado."
+              },
+              {
+                "timestamp": "1:55:40",
+                "afirmacao": "A desoneração da folha começou no governo Dilma.",
+                "veredito": "verdadeira",
+                "explicacao": "Começou em 2011."
+              },
+              {
+                "timestamp": "1:17:47",
+                "afirmacao": "São Paulo é o estado com a menor taxa de homicídios do país.",
+                "veredito": "verdadeira",
+                "explicacao": "Segundo o Anuário de Segurança Pública."
+              },
+              {
+                "timestamp": "2:31:48",
+                "afirmacao": "Buenos Aires é muito mais densa que São Paulo.",
+                "veredito": "verdadeira",
+                "explicacao": "A cidade de Buenos Aires tem cerca de 15 mil hab/km², contra cerca de 7,5 mil em São Paulo."
+              },
+              {
+                "timestamp": "0:17:47",
+                "afirmacao": "Glauber Braga agrediu uma pessoa dentro da Câmara.",
+                "veredito": "verdadeira",
+                "explicacao": "Expulsou a chutes um militante do MBL em 2024."
+              }
+            ]
+          }
+        ],
+        "nota": 5.5,
+        "divergencia": 0.0,
+        "revisar": false
+      },
+      "pertinencia": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 7.5,
+            "justificativa": "O Debatedor 1 respondeu à maioria das perguntas diretas, inclusive as mais incômodas, e sempre deu uma razão para o que fez. Explicou o voto contra o PL das barragens (o projeto não distinguia barragens de rejeitos e de hidrelétricas) e o voto no PL dos agrotóxicos (o texto trata de procedimento, não de substâncias). Justificou também o voto contra o piso dos agentes comunitários: piso não deveria estar na Constituição e o custo recai sobre os municípios. Assumiu a contradição de criticar Ricardo Nunes e votar nele, explicando o voto útil. Respondeu às perguntas do chat sobre moradores de rua e sobre o capitalismo, contestando a premissa desta última. Há desvios, porém. Na pergunta sobre emissão de moeda, desviou para licenciamento ambiental. Na pergunta sobre dependência tecnológica em fármacos, falou de corte de gastos e da tabela SUS e quase não tratou de produção nacional nem de patentes. Sobre a jornada 6x1, criticou a pergunta como falsa dicotomia, mas não disse sua posição. Também puxou várias vezes seus próprios temas (EIA-RIMA, tweets).",
+            "evidencias": [
+              {
+                "timestamp": "0:19:22",
+                "trecho": "Você precisa separar, e esse projeto não separava, o que vai a uma barragem de rejeitos, o que que é uma barragem de mineração, para uma barragem de infraestrutura de hidrelétrica.",
+                "comentario": "Responde diretamente por que votou contra o PL 2788."
+              },
+              {
+                "timestamp": "1:00:01",
+                "trecho": "Primeiro, porque não se coloca piso salarial na Constituição, tá?",
+                "comentario": "Resposta direta à pergunta incômoda sobre o piso dos agentes comunitários."
+              },
+              {
+                "timestamp": "2:41:38",
+                "trecho": "Vamos lá, eu mantenho absolutamente tudo que já falei sobre Ricardo Nunes.",
+                "comentario": "Enfrenta a pergunta sobre a contradição de apoiar Nunes e explica o voto útil."
+              },
+              {
+                "timestamp": "1:38:43",
+                "trecho": "Primeiro ponto, a gente fazer um diagnóstico, né. Hoje a gente tem 758 mil famílias em situação de pobreza.",
+                "comentario": "Responde à pergunta do chat sobre moradores de rua com propostas concretas."
+              },
+              {
+                "timestamp": "1:24:30",
+                "trecho": "O exemplo que eu coloquei aqui do licenciamento ambiental, que o Debatedor 2 aprendeu hoje o que que é um EARRIMA.",
+                "comentario": "Na pergunta sobre emissão de moeda, desvia para o seu próprio tema de licenciamento."
+              },
+              {
+                "timestamp": "2:15:57",
+                "trecho": "Minha proposta é o seguinte: a gente começa com a reestruturação do orçamento. Não existe como a gente fazer investimento público se a gente não cortar gasto",
+                "comentario": "Resposta parcial à pergunta sobre fármacos: não trata de produção nacional nem de patentes."
+              },
+              {
+                "timestamp": "2:09:15",
+                "trecho": "Vamos lá, falar da falsa dicotomia, né? Só existe essas duas alternativas",
+                "comentario": "Critica a forma da pergunta sobre a jornada, mas não declara sua posição."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 6.8,
+            "justificativa": "Respondeu diretamente à maioria das perguntas incômodas. Deu o motivo técnico do voto no PL das barragens, explicou o voto contra o piso dos agentes comunitários, defendeu o PL dos agrotóxicos tratando do procedimento, citou países em resposta ao desafio sobre o teto de gastos e respondeu sem rodeios sobre o apoio a Ricardo Nunes. Também apresentou propostas detalhadas na pergunta do chat sobre pessoas em situação de rua. Houve desvios. Na pergunta sobre emissão de moeda, passou para Banco Central, a gestão de Haddad no MEC e licenciamento. Na pergunta sobre dependência de fármacos, falou genericamente de corte de gastos e da tabela SUS, sem tratar de IFAs nem de patentes. Não citou nenhuma instituição quando lhe pediram uma que contestasse a Fiocruz. Sobre a jornada 6x1, respondeu só pelo lado da informalidade. Com frequência usou o tempo de resposta para cobrar suas próprias perguntas (EIA-RIMA, tweets).",
+            "evidencias": [
+              {
+                "timestamp": "0:17:47",
+                "trecho": "Você precisa separar, e esse projeto não separava, o que vai a uma barragem de rejeitos",
+                "comentario": "Responde ao motivo do voto contra o PL 2788, embora termine pondo em pauta seu próprio tema (EIA-RIMA)."
+              },
+              {
+                "timestamp": "1:00:01",
+                "trecho": "Primeiro, porque não se coloca piso salarial na Constituição",
+                "comentario": "Responde diretamente à pergunta incômoda sobre o voto contra o piso dos agentes comunitários."
+              },
+              {
+                "timestamp": "1:08:00",
+                "trecho": "o modelo de teto de gastos você tem há 40 anos na Holanda, na Suécia, na Finlândia, no Japão",
+                "comentario": "Responde ao desafio sobre outros países com teto de gastos."
+              },
+              {
+                "timestamp": "1:21:43",
+                "trecho": "Um grande exemplo disso foi a gestão do Haddad no Ministério da Educação",
+                "comentario": "Na pergunta sobre emitir moeda e inflação, começa respondendo e depois se desvia para outros temas. Resposta parcial."
+              },
+              {
+                "timestamp": "1:38:43",
+                "trecho": "Primeiro ponto, a gente fazer um diagnóstico",
+                "comentario": "Responde de forma direta e detalhada à pergunta do chat sobre pessoas em situação de rua."
+              },
+              {
+                "timestamp": "2:15:57",
+                "trecho": "a gente começa com a reestruturação do orçamento. Não existe como a gente fazer investimento público se a gente não cortar gasto",
+                "comentario": "Na pergunta sobre dependência de fármacos, responde de forma genérica, sem tratar de IFAs nem de patentes. Resposta parcial."
+              },
+              {
+                "timestamp": "2:41:38",
+                "trecho": "eu mantenho absolutamente tudo que já falei sobre Ricardo Nunes",
+                "comentario": "Responde diretamente à pergunta incômoda sobre a coerência de apoiar Nunes."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 7.15,
+        "divergencia": 0.7,
+        "revisar": false
+      },
+      "argumentacao": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 4.5,
+            "justificativa": "Em vários momentos o Debatedor 1 argumenta com conteúdo técnico e bem encadeado. Ele separa barragens de rejeitos de barragens de hidrelétricas, lembra que o teto de gastos não valia na pandemia por causa do orçamento de guerra e explica a descentralização no caso do piso dos agentes comunitários. Esses argumentos, porém, vêm misturados com falácias que se repetem. Há desvio de assunto: diante da pergunta sobre o PL das barragens, ele passa à compensação ambiental e cobra que o oponente defina o que é EIA-RIMA. Há ataques à pessoa: \"criança comer areia\", \"vagabundo\" e \"playboy de Pinheiros\". Ele usa repetidamente uma pergunta carregada de apelo emocional (\"você me mataria\"). Também é incoerente: acusa o oponente de apelar à autoridade ao citar a Fiocruz, mas apoia os próprios argumentos na OCDE e em outros países. Na questão do apoio a Ricardo Nunes, desloca o foco para a corrupção do PT, numa resposta do tipo \"e vocês também\" (tu quoque).",
+            "evidencias": [
+              {
+                "timestamp": "0:17:47",
+                "trecho": "Ora, engraçado que nenhuma dessas pessoas que falam isso compraram as ações a preço de banana naquela época para ficar rico.",
+                "comentario": "Ataque a quem faz o argumento, e não ao argumento em si. Que os críticos não tenham comprado as ações não refuta a tese de subavaliação."
+              },
+              {
+                "timestamp": "0:22:25",
+                "trecho": "Eu queria até perguntar, você sabe o que que é um EIA-RIMA? [...] Porque se você não sabe o que que é um EIA-RIMA, como é que eu vou debater com você?",
+                "comentario": "Desvio de assunto somado a ataque pessoal: põe em dúvida a competência do oponente em vez de responder sobre o voto no PL 2788."
+              },
+              {
+                "timestamp": "0:25:43",
+                "trecho": "eu como um liberal [...] você me mataria para fazer a revolução? Seria uma coisa ok assim para você?",
+                "comentario": "Pergunta carregada e apelo à emoção. Ela se repete ao longo do debate no lugar de uma discussão de propostas."
+              },
+              {
+                "timestamp": "0:39:03",
+                "trecho": "ele simplesmente utilizou um argumento de autoridade que é uma falácia, né? Ó, quem é que está certo, a Firkuza ou Debatedor 1? O Debatedor 1, né?",
+                "comentario": "Muda de critério conforme convém: recusa a autoridade da Fiocruz, mas se apoia ao longo do debate em OCDE, Banco Mundial e exemplos de outros países."
+              },
+              {
+                "timestamp": "1:52:08",
+                "trecho": "sei lá, eu sinto que eu tô vendo uma criança comer areia no parquinho",
+                "comentario": "Ataque pessoal (ad hominem): ridiculariza o oponente em vez de refutar o argumento sobre a política econômica do PT."
+              },
+              {
+                "timestamp": "2:41:38",
+                "trecho": "vou fazer voto útil nele sim, contra Guilherme Boulos, que é invasor de propriedade, um líder de organização criminosa",
+                "comentario": "Tu quoque e ataque pessoal a terceiro: justifica a incoerência de apoiar alguém que ele próprio criticou apontando a corrupção do adversário."
+              },
+              {
+                "timestamp": "3:05:22",
+                "trecho": "diferente do deputado Glauber, que é um vagabundo que você veio aqui defender",
+                "comentario": "Insulto pessoal no lugar de argumento sobre a produtividade parlamentar."
+              },
+              {
+                "timestamp": "0:53:26",
+                "trecho": "não matou gente durante a pandemia porque durante a pandemia não tinha teto de gastos, né? Gente aprovou o orçamento de guerra",
+                "comentario": "Ponto positivo: contra-argumento lógico e específico contra a tese causal do oponente."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 5.0,
+            "justificativa": "Várias respostas trazem argumentos técnicos estruturados: a distinção entre barragens de rejeito e de hidrelétrica, o impacto do piso nacional sobre os municípios, o funcionamento do teto por poder e a hierarquia de mitigação ambiental. Também reconhece mérito no exemplo do Piauí. Por outro lado, recorre muito a ataques pessoais e ridicularização ('criança comer areia', 'vagabundo' para Glauber, 'playboy de Pinheiros' para Boulos). Usa o 'você sabe o que é EIA-RIMA?' para desqualificar o oponente em vez de responder. Muda de critério: chama de argumento de autoridade a citação da Fiocruz, mas invoca 'diversas instituições' sem nomeá-las e se apoia em OCDE e boas práticas internacionais. Em alguns momentos o raciocínio é frágil, como a ideia de que ninguém comprou ações da Vale. Há generalizações sobre a gestão Haddad e a pergunta 'você me mataria?' repetida como armadilha retórica. A defesa do voto útil em Nunes, depois de chamá-lo de corrupto, é parcialmente explicada, mas tensiona sua coerência.",
+            "evidencias": [
+              {
+                "timestamp": "1:52:08",
+                "trecho": "sei lá, eu sinto que eu tô vendo uma criança comer areia no parquinho",
+                "comentario": "Ad hominem/ridicularização no lugar de refutar a comparação com a política fiscal do PT."
+              },
+              {
+                "timestamp": "0:24:02",
+                "trecho": "Porque se você não sabe o que que é um EIA-RIMA, como é que eu vou debater com você?",
+                "comentario": "Desqualificação pessoal usada para desviar da pergunta sobre o voto no PL das barragens."
+              },
+              {
+                "timestamp": "0:39:03",
+                "trecho": "utilizou um argumento de autoridade que é uma falácia... diversas instituições instituições que respaldaram",
+                "comentario": "Mudança de critério: rejeita a autoridade da Fiocruz, mas apela a instituições que não nomeia."
+              },
+              {
+                "timestamp": "0:17:47",
+                "trecho": "engraçado que nenhuma dessas pessoas que falam isso compraram as ações a preço de banana",
+                "comentario": "Argumento falho: não refuta a tese da subavaliação, ataca quem a sustenta."
+              },
+              {
+                "timestamp": "0:32:32",
+                "trecho": "não separava a barragem feita de mineração com a barragem feita para hidrelétricas",
+                "comentario": "Ponto positivo: justificativa técnica e coerente para o voto."
+              },
+              {
+                "timestamp": "1:00:01",
+                "trecho": "quando quem quem tem que pagar a conta são os municípios, que são saqueados pela União",
+                "comentario": "Ponto positivo: argumento federativo bem encadeado contra o piso nacional sem fonte de custeio."
+              },
+              {
+                "timestamp": "3:05:22",
+                "trecho": "diferente do deputado Glauber, que é um vagabundo que você veio aqui defender",
+                "comentario": "Ad hominem contra um terceiro, sem relação com o argumento."
+              },
+              {
+                "timestamp": "2:41:38",
+                "trecho": "Guilherme Boulos, que é invasor de propriedade, um líder de organização criminosa",
+                "comentario": "Rótulos depreciativos usados para justificar o voto útil em vez de enfrentar a incoerência apontada."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 4.75,
+        "divergencia": 0.5,
+        "revisar": false
+      },
+      "engajamento": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 6.0,
+            "justificativa": "Na maior parte das vezes, responde ao que foi perguntado e apresenta uma justificativa própria. Explica o voto no PL das barragens, defende o PL dos agrotóxicos, responde sobre o piso dos agentes comunitários de saúde, sobre o teto de gastos e sobre o apoio a Ricardo Nunes. Também reconhece mérito na proposta do Piauí e corrige a leitura que o oponente fez da comparação com Argentina e Grécia. Por outro lado, desvia com frequência para temas que ele mesmo escolhe, como o EIA-RIMA e os tweets. Na pergunta sobre a dependência no setor de fármacos, dá uma resposta genérica sobre corte de gastos. Também recorre a ataques pessoais ('criança comer areia') e às vezes caricatura a posição do outro ('liberô geral').",
+            "evidencias": [
+              {
+                "timestamp": "0:19:37",
+                "trecho": "Você precisa separar, e esse projeto não separava, o que vai a uma barragem de rejeitos [...] para uma barragem de infraestrutura de hidrelétrica.",
+                "comentario": "Responde à acusação sobre o voto com uma justificativa técnica."
+              },
+              {
+                "timestamp": "0:46:45",
+                "trecho": "O PL não lista nenhuma substância. [...] Então é impossível inclusive a própria Fiocruz falar",
+                "comentario": "Contesta diretamente o argumento do oponente sobre o PL dos agrotóxicos."
+              },
+              {
+                "timestamp": "0:53:26",
+                "trecho": "não matou gente durante a pandemia porque durante a pandemia não tinha teto de gastos, né? Gente aprovou o orçamento de guerra",
+                "comentario": "Rebate um ponto específico do oponente com um contra-argumento."
+              },
+              {
+                "timestamp": "1:17:47",
+                "trecho": "eu não acho ruim não que foi feito no Piauí, inclusive acho que a gente poderia implementar também no Estado de São Paulo. Porém, não teve o mesmo resultado",
+                "comentario": "Leva a sério a proposta do oponente e compara com a sua."
+              },
+              {
+                "timestamp": "2:09:15",
+                "trecho": "Eu não disse que o perfil da dívida era igual. [...] O que eu coloquei é justamente saúde fiscal desse país",
+                "comentario": "Esclarece o próprio argumento diante de uma leitura que considera distorcida."
+              },
+              {
+                "timestamp": "0:24:02",
+                "trecho": "O que é um EIA-RIMA, Debatedor 2?",
+                "comentario": "Na sequência da primeira pergunta, troca o foco da discussão por um teste de conhecimento do oponente."
+              },
+              {
+                "timestamp": "2:15:57",
+                "trecho": "Minha proposta é o seguinte: a gente começa com a reestruturação do orçamento. Não existe como a gente fazer investimento público se a gente não cortar gasto",
+                "comentario": "Resposta genérica, que não trata de patentes nem de produção nacional, como perguntado."
+              },
+              {
+                "timestamp": "1:52:08",
+                "trecho": "eu sinto que eu tô vendo uma criança comer areia no parquinho",
+                "comentario": "Ridiculariza o oponente em vez de rebater o argumento."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 6.2,
+            "justificativa": "Responde com frequência ao mérito do que o oponente disse. No caso das barragens, explica a distinção técnica entre barragem de rejeitos e hidrelétrica. No PL dos defensivos, diz que o texto trata de procedimento e não lista substâncias. Sobre o teto de gastos, cita o orçamento de guerra da pandemia e afirma que o teto não impedia investimento real. Sobre o piso, aponta o custo para os municípios. Reconhece mérito na proposta do Piauí e corrige o oponente sobre a comparação com Argentina e Grécia. Na primeira pergunta, porém, desvia para a compensação ambiental antes de responder. Repete perguntas do tipo \"pegadinha\" (o que é EIA-RIMA) e a questão dos tweets como forma de desqualificar o oponente. Caricatura a posição fiscal dele (\"liberô geral\") e usa desqualificações como \"criança comendo areia\". Sobre patentes, não responde às propostas concretas (licenciamento compulsório, evergreen).",
+            "evidencias": [
+              {
+                "timestamp": "0:17:47",
+                "trecho": "Você precisa separar, e esse projeto não separava, o que vai a uma barragem de rejeitos",
+                "comentario": "Explica o motivo do voto, mas logo desvia para uma contrapergunta sobre a compensação ambiental."
+              },
+              {
+                "timestamp": "0:46:45",
+                "trecho": "O PL não lista nenhuma substância",
+                "comentario": "Contra-argumenta de forma direta a citação da Fiocruz feita pelo oponente."
+              },
+              {
+                "timestamp": "0:53:26",
+                "trecho": "durante a pandemia não tinha teto de gastos, né? Gente aprovou o orçamento de guerra",
+                "comentario": "Responde ao ponto específico de que o teto matou na pandemia."
+              },
+              {
+                "timestamp": "1:17:47",
+                "trecho": "eu não acho ruim não que foi feito no Piauí, inclusive acho que a gente poderia implementar",
+                "comentario": "Reconhece o argumento do oponente antes de contrapor."
+              },
+              {
+                "timestamp": "2:09:15",
+                "trecho": "Eu não disse que o perfil da dívida era igual. Mais uma vez, estava utilizando falácia do espantalho",
+                "comentario": "Esclarece seu próprio argumento diante da réplica do oponente."
+              },
+              {
+                "timestamp": "0:24:02",
+                "trecho": "Porque se você não sabe o que que é um EIA-RIMA, como é que eu vou debater com você?",
+                "comentario": "Troca o mérito da pergunta por um teste de conhecimento do oponente."
+              },
+              {
+                "timestamp": "0:49:08",
+                "trecho": "Você defende um liberô geral? Você defende que não haja limite de gastos?",
+                "comentario": "Apresenta uma versão caricata da posição fiscal do oponente."
+              },
+              {
+                "timestamp": "1:52:08",
+                "trecho": "eu sinto que eu tô vendo uma criança comer areia no parquinho",
+                "comentario": "Desqualifica o oponente em vez de rebater o argumento."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 6.1,
+        "divergencia": 0.2,
+        "revisar": false
+      },
+      "civilidade": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 4.0,
+            "justificativa": "Respeitou a estrutura do debate na maior parte do tempo e chegou a propor um acordo nas disputas sobre o tempo. Mesmo assim, recorreu com frequência a ataques pessoais e a deboche. Questionou várias vezes, em tom condescendente, se o adversário sabia o que é um EIA-RIMA. Comparou o oponente a uma criança, desafiou-o com 'seja homem', chamou um terceiro de 'vagabundo' e ironizou o sustento do adversário. Também insistiu de forma repetitiva e provocativa na pergunta 'você me mataria?'. Os ataques à pessoa foram recorrentes, e não ironias ocasionais.",
+            "evidencias": [
+              {
+                "timestamp": "0:24:02",
+                "trecho": "Porque se você não sabe o que que é um EIA-RIMA, como é que eu vou debater com você? O que é um EIA-RIMA, Debatedor 2?",
+                "comentario": "Tom condescendente: questiona a capacidade do adversário em vez de rebater o argumento."
+              },
+              {
+                "timestamp": "1:52:08",
+                "trecho": "eu sinto que eu tô vendo uma criança comer areia no parquinho",
+                "comentario": "Deboche pessoal que infantiliza o oponente."
+              },
+              {
+                "timestamp": "2:25:20",
+                "trecho": "Você me desmascarou, Debatedor 2, me desculpe. Eu realmente devo me submeter à sua supremacia.",
+                "comentario": "Sarcasmo em resposta a uma correção factual."
+              },
+              {
+                "timestamp": "2:25:20",
+                "trecho": "Seja homem, tenha coragem de fazer uma acusação aqui na minha cara",
+                "comentario": "Provocação pessoal agressiva, acompanhada de ameaça de processo."
+              },
+              {
+                "timestamp": "2:46:33",
+                "trecho": "fazendo vídeo no YouTube, vivendo de doação apoiem. Isso aí, pelo amor de Deus",
+                "comentario": "Ataque ad hominem contra o modo de vida do adversário."
+              },
+              {
+                "timestamp": "3:05:22",
+                "trecho": "diferente do deputado Glauber, que é um vagabundo que você veio aqui defender",
+                "comentario": "Insulto direto a um terceiro no encerramento."
+              },
+              {
+                "timestamp": "1:03:39",
+                "trecho": "Vamos fazer assim, acrescenta agora e no próximo a gente joga com a regra",
+                "comentario": "Ponto positivo: propõe uma solução conciliadora na disputa sobre o tempo."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 4.5,
+            "justificativa": "É frequentemente condescendente e debochado: questiona se o adversário sabe o que é um EIA-RIMA, compara-o a uma criança comendo areia, desafia-o com \"seja homem\" e usa sarcasmo pesado. Ofende terceiros (chama Glauber de \"vagabundo\" e Boulos de \"líder de organização criminosa\"). Ultrapassou o tempo uma vez. Por outro lado, xinga menos, faz menos acusações diretas de crime contra o adversário e quase sempre volta ao conteúdo. Ainda assim, as provocações são recorrentes e às vezes viram ataque pessoal.",
+            "evidencias": [
+              {
+                "timestamp": "0:24:02",
+                "trecho": "Porque se você não sabe o que que é um EIA-RIMA, como é que eu vou debater com você?",
+                "comentario": "Condescendência que questiona a capacidade do adversário, repetida várias vezes ao longo do debate."
+              },
+              {
+                "timestamp": "1:52:08",
+                "trecho": "eu sinto que eu tô vendo uma criança comer areia no parquinho",
+                "comentario": "Deboche pessoal que infantiliza o oponente."
+              },
+              {
+                "timestamp": "2:24:33",
+                "trecho": "Seja homem, tenha coragem de fazer uma acusação aqui na minha cara",
+                "comentario": "Provocação pessoal em tom de confronto, embora em resposta a uma insinuação."
+              },
+              {
+                "timestamp": "2:25:20",
+                "trecho": "Eu realmente devo me submeter à sua supremacia.",
+                "comentario": "Sarcasmo diante de uma correção simples."
+              },
+              {
+                "timestamp": "3:05:22",
+                "trecho": "diferente do deputado Glauber, que é um vagabundo que você veio aqui defender",
+                "comentario": "Xingamento a terceiro no encerramento."
+              },
+              {
+                "timestamp": "2:41:38",
+                "trecho": "Guilherme Boulos, que é invasor de propriedade, um líder de organização criminosa",
+                "comentario": "Ataque pesado a terceiro, sem comprovação."
+              },
+              {
+                "timestamp": "2:46:33",
+                "trecho": "fazendo vídeo no YouTube, vivendo de doação apoiem",
+                "comentario": "Ataque à pessoa (ad hominem), apontado pelo próprio adversário."
+              },
+              {
+                "timestamp": "0:56:53",
+                "trecho": "acabou, acabou. Ele passou 30 segundos",
+                "comentario": "Ultrapassou o tempo da réplica."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 4.25,
+        "divergencia": 0.5,
+        "revisar": false
+      }
+    },
+    "jones-manoel": {
+      "retorica": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 7.0,
+            "justificativa": "Ele monta acusações e perguntas de forma muito clara e direta, com tese explícita, números e uma conclusão provocativa, como no caso do PL das barragens. A linguagem é coloquial e acessível ao público leigo, com bons exemplos (o IMEI no Piauí, os preços de medicamentos para HIV) e frases fáceis de lembrar ('pão é trigo, trigo é dólar'). Os pontos fracos são a repetição exaustiva das mesmas acusações (Brumadinho, 'o deputado mentiu', 'mais corrupto da história') e as frequentes interrupções para autopromoção ('tá subindo nas minhas redes', livros). A abertura foi dispersa, com recados pessoais, Líbano e Glauber Braga, e há trechos longos e carregados de números, como o da dívida pública e do Boletim Focus, que ficam difíceis de seguir.",
+            "evidencias": [
+              {
+                "timestamp": "[0:17:00]",
+                "trecho": "Debatedor 1 votou contra o PL 2788 de 2019, que criminalizava o rompimento de barragens por negligência.",
+                "comentario": "Pergunta bem construída: contexto, dado concreto, votação e acusação direta, fácil de seguir."
+              },
+              {
+                "timestamp": "[1:14:30]",
+                "trecho": "Todo celular tem um IMEI, que é chamado de chassi do celular.",
+                "comentario": "Exemplo concreto e explicado de forma didática, com resultados mensuráveis."
+              },
+              {
+                "timestamp": "[0:51:30]",
+                "trecho": "a gente não compra dólar dólar, mas compra pão. Pão é trigo, trigo é dólar.",
+                "comentario": "Imagem memorável que torna acessível um ponto técnico sobre inflação e câmbio."
+              },
+              {
+                "timestamp": "[1:17:30]",
+                "trecho": "bandido tá lendo o Código Penal, ele sabe, eita porra, agora aumentou 4 anos a pena",
+                "comentario": "Ironia eficaz para o público leigo, que resume a tese com clareza."
+              },
+              {
+                "timestamp": "[0:36:49]",
+                "trecho": "nunca mais apresentou nenhum projeto de lei para tentar dar conta da questão.",
+                "comentario": "Parte da insistência repetitiva no tema de Brumadinho, que volta várias vezes sem acrescentar nada novo."
+              },
+              {
+                "timestamp": "[2:05:30]",
+                "trecho": "Pegue meu livro A Batalha pela Memória: Reflexões sobre o Socialismo e a Revolução do Século 20, e dê uma lida",
+                "comentario": "Autopromoção que substitui a resposta e dispersa a argumentação."
+              },
+              {
+                "timestamp": "[0:11:30]",
+                "trecho": "deixar meus sentimentos de solidariedade e de pesar a toda a comunidade libanesa do Brasil",
+                "comentario": "Abertura dispersa, que mistura temas sem uma tese central organizada."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 7.5,
+            "justificativa": "As perguntas do Debatedor 1 costumam ser claras e bem montadas, com contexto, dado, votação e pergunta final, como no caso do PL das barragens e do piso dos agentes comunitários. Ele usa exemplos concretos e fáceis de lembrar para o público leigo: o IMEI no Piauí, o preço dos medicamentos, o trigo e o dólar. Por outro lado, abre várias falas retomando o bloco anterior antes de entrar no tema e se repete bastante (\"tá subindo nas minhas redes\", \"o deputado fugiu\"). Também recorre a palavrões e ataques pessoais, o que tira foco da argumentação, e alguns trechos técnicos sobre juros e o Focus ficam confusos.",
+            "evidencias": [
+              {
+                "timestamp": "0:15:58",
+                "trecho": "Debatedor 2 votou contra o PL 2788 de 2019, que criminalizava o rompimento de barragens por negligência.",
+                "comentario": "A pergunta tem tese clara e um exemplo concreto, com contexto, dado e acusação."
+              },
+              {
+                "timestamp": "0:51:14",
+                "trecho": "a gente não compra dólar dólar, mas compra pão. Pão é trigo, trigo é dólar.",
+                "comentario": "Imagem fácil de lembrar, que deixa o argumento acessível ao leigo."
+              },
+              {
+                "timestamp": "1:14:13",
+                "trecho": "Todo celular tem um IMEI, que é chamado de chassi do celular.",
+                "comentario": "Explica uma política pública passo a passo e fecha com o resultado obtido."
+              },
+              {
+                "timestamp": "1:17:30",
+                "trecho": "bandido tá lendo o Código Penal, ele sabe, eita porra, agora aumentou 4 anos a pena",
+                "comentario": "Ironia que persuade, mas com tom vulgar."
+              },
+              {
+                "timestamp": "1:30:20",
+                "trecho": "o FHC criou um negócio chamado Boletim Focus. Que é que o Boletim Focus?",
+                "comentario": "A explicação sobre juros é longa e dispersa e mistura Krugman, MMT e títulos públicos sem fechar o raciocínio."
+              },
+              {
+                "timestamp": "0:35:54",
+                "trecho": "Primeiro, deputado Debatedor 2 acabou de mentir. Maxwell vai subir para as minhas redes sociais agora",
+                "comentario": "Fórmula repetida várias vezes ao longo do debate, que vira enrolação."
+              },
+              {
+                "timestamp": "0:59:00",
+                "trecho": "combater privilégio da elite do funcionalismo e pipipi, popopó.",
+                "comentario": "Retórica de deboche no lugar de argumento estruturado."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 7.25,
+        "divergencia": 0.5,
+        "revisar": false
+      },
+      "veracidade": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 6.5,
+            "justificativa": "Várias afirmações estão corretas: os parâmetros do novo arcabouço fiscal (0,6% a 2,5% e 70% da receita), o Plano Safra de cerca de R$400 bi, a lei paulistana de orgânicos de 2015, o fundo do piso da enfermagem, a queda na produção nacional de IFAs e a manutenção da privatização da refinaria Landulpho Alves. Há porém erros relevantes. É falso que os juros da dívida sejam o maior gasto corrente da União, porque a Previdência é maior. Também é falso que analfabetos só passaram a votar em 1988; o direito veio em 1985. Há imprecisões em números como o desemprego que teria 'dobrado em 10 meses', as perdas da saúde com o teto (20 ou 40 bi, conforme o momento), o ano do PL 6299 e o caso do Egito. A descrição do PL 2788/2019, eixo da primeira pergunta, é duvidosa.",
+            "evidencias": [
+              {
+                "timestamp": "0:57:00",
+                "trecho": "o maior gasto corrente da União é com juros da dívida pública, que ano passado correspondeu a mais de R$600 bilhões",
+                "comentario": "O valor de mais de R$600 bi está correto, mas a Previdência (cerca de R$900 bi) é maior. 'Maior gasto' é falso."
+              },
+              {
+                "timestamp": "1:47:06",
+                "trecho": "Ele tem um piso, tem que crescer no mínimo 0,6% e um teto de 2,5%... até 70% no máximo do arrecadado",
+                "comentario": "Descreve corretamente o novo arcabouço fiscal."
+              },
+              {
+                "timestamp": "2:04:12",
+                "trecho": "Voto para analfabeto no Brasil, até 88 analfabeto não votava",
+                "comentario": "Falso: o voto do analfabeto foi garantido pela EC 25/1985."
+              },
+              {
+                "timestamp": "0:49:10",
+                "trecho": "A taxa de desemprego em 2015 dobrou em 10 meses",
+                "comentario": "Exagero: o desemprego subiu de forma acentuada, mas não dobrou em 10 meses."
+              },
+              {
+                "timestamp": "1:48:45",
+                "trecho": "400 bi pro agronegócio, plano safra",
+                "comentario": "Verdadeiro: o Plano Safra 2024/25 foi de cerca de R$400 bi."
+              },
+              {
+                "timestamp": "0:28:00",
+                "trecho": "em 2015 foi aprovada uma legislação na Câmara Municipal de São Paulo que diz que 100% do alimento servido... orgânicos, né, até 2026",
+                "comentario": "Verdadeiro: Lei municipal 16.140/2015."
+              },
+              {
+                "timestamp": "0:36:49",
+                "trecho": "Projeto de Lei número 6299 de 2022",
+                "comentario": "O número correto é PL 6299/2002. A crítica da Fiocruz ao projeto é real."
+              }
+            ],
+            "afirmacoes": [
+              {
+                "timestamp": "0:14:44",
+                "afirmacao": "Brumadinho teve cerca de 270 a 276 mortos",
+                "veredito": "imprecisa",
+                "explicacao": "O número oficial é 270 a 272. Ele oscila entre os valores."
+              },
+              {
+                "timestamp": "0:14:44",
+                "afirmacao": "PL 2788/2019 criminalizava rompimento de barragem; 367 a 62 votos, com voto contrário do adversário",
+                "veredito": "inverificavel",
+                "explicacao": "O PL 2788/2019 trata principalmente da política para atingidos por barragens. Não é possível confirmar o placar e a descrição."
+              },
+              {
+                "timestamp": "0:14:44",
+                "afirmacao": "A Vale foi vendida por 25% do seu valor",
+                "veredito": "inverificavel",
+                "explicacao": "A avaliação é contestada e não há consenso sobre o número."
+              },
+              {
+                "timestamp": "0:35:54",
+                "afirmacao": "Todos os ex-ministros do Meio Ambiente foram contra o PL do licenciamento",
+                "veredito": "verdadeira",
+                "explicacao": "Houve carta conjunta de ex-ministros contra o projeto em 2021."
+              },
+              {
+                "timestamp": "0:36:49",
+                "afirmacao": "PL do Veneno é o PL 6299 de 2022, criticado pela Fiocruz",
+                "veredito": "imprecisa",
+                "explicacao": "O número correto é 6299/2002. A crítica da Fiocruz é real."
+              },
+              {
+                "timestamp": "0:28:00",
+                "afirmacao": "Lei de 2015 em SP exige 100% de merenda orgânica até 2026",
+                "veredito": "verdadeira",
+                "explicacao": "Lei 16.140/2015."
+              },
+              {
+                "timestamp": "0:49:10",
+                "afirmacao": "Desemprego dobrou em 10 meses em 2015",
+                "veredito": "imprecisa",
+                "explicacao": "Subiu muito, mas não dobrou nesse prazo."
+              },
+              {
+                "timestamp": "0:57:00",
+                "afirmacao": "Joaquim Levy ficou cerca de 1 ano no ministério",
+                "veredito": "verdadeira",
+                "explicacao": "Ficou de janeiro a dezembro de 2015."
+              },
+              {
+                "timestamp": "0:57:00",
+                "afirmacao": "Juros da dívida são o maior gasto corrente da União (mais de R$600 bi)",
+                "veredito": "falsa",
+                "explicacao": "Os juros nominais foram cerca de R$700 bi, mas a Previdência é maior."
+              },
+              {
+                "timestamp": "1:47:06",
+                "afirmacao": "Arcabouço fiscal: crescimento real entre 0,6% e 2,5% e limite de 70% do aumento da receita",
+                "veredito": "verdadeira",
+                "explicacao": "Corresponde à LC 200/2023."
+              },
+              {
+                "timestamp": "1:48:45",
+                "afirmacao": "Plano Safra de R$400 bi",
+                "veredito": "verdadeira",
+                "explicacao": "Plano Safra 2024/25 de cerca de R$400 bi."
+              },
+              {
+                "timestamp": "1:03:48",
+                "afirmacao": "Para o piso da enfermagem foi criado um fundo da União de cerca de R$7 bi",
+                "veredito": "verdadeira",
+                "explicacao": "EC 127/2022, com cerca de R$7,3 bi."
+              },
+              {
+                "timestamp": "0:53:26",
+                "afirmacao": "Teto do Temer tirou R$40 bi da saúde (depois: SUS perdeu R$20 bi)",
+                "veredito": "imprecisa",
+                "explicacao": "Ele dá números inconsistentes. A estimativa do CNS fica perto de R$37 bi até 2022."
+              },
+              {
+                "timestamp": "2:04:12",
+                "afirmacao": "Analfabetos não votavam até 1988",
+                "veredito": "falsa",
+                "explicacao": "O voto foi garantido pela EC 25/1985."
+              },
+              {
+                "timestamp": "2:20:50",
+                "afirmacao": "Egito fez licenciamento compulsório do sofosbuvir",
+                "veredito": "imprecisa",
+                "explicacao": "O Egito negou a patente e negociou preços e genéricos; não houve licença compulsória típica."
+              }
+            ]
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 6.5,
+            "justificativa": "Boa parte do que o Debatedor 1 afirmou se confirma: os mortos em Brumadinho, as regras do arcabouço fiscal (0,6% a 2,5% e 70% da receita), o piso dos agentes comunitários de saúde, a lei paulistana dos orgânicos, a passagem de Levy pelo Bradesco, a falta de soberania monetária da Grécia e o Plano Safra perto de R$ 400 bi. Há, porém, imprecisões que se repetem em pontos importantes. Ele diz que os juros da dívida são o 'maior gasto corrente da União', mas a Previdência gasta mais. Também erra a data do voto do analfabeto (foi 1985, não 1988), dá o número errado do PL do Veneno e exagera ao dizer que o desemprego dobrou em 10 meses. Muitas afirmações sobre votações e números municipais não podem ser verificadas.",
+            "evidencias": [
+              {
+                "timestamp": "0:15:57",
+                "trecho": "só em Brumadinho morreram 276 pessoas",
+                "comentario": "O número oficial é 270 (272 contando gestantes). Ele mesmo corrige para 272 depois. A ordem de grandeza está certa."
+              },
+              {
+                "timestamp": "0:57:00",
+                "trecho": "o maior gasto corrente da União é com juros da dívida pública, que ano passado correspondeu a mais de R$600 bilhões",
+                "comentario": "Os juros nominais passaram de R$ 600 bi em 2023, mas a Previdência é uma despesa maior."
+              },
+              {
+                "timestamp": "1:47:06",
+                "trecho": "Ele tem um piso, tem que crescer no mínimo 0,6% e um teto de 2,5%",
+                "comentario": "Descreve corretamente o arcabouço fiscal."
+              },
+              {
+                "timestamp": "0:36:49",
+                "trecho": "Projeto de Lei número 6299 de 2022",
+                "comentario": "O PL é de 2002, não de 2022. A crítica da Fiocruz ao projeto existiu de fato."
+              },
+              {
+                "timestamp": "2:04:12",
+                "trecho": "Voto para analfabeto no Brasil, até 88 analfabeto não votava",
+                "comentario": "O direito de voto do analfabeto veio com a EC 25/1985."
+              },
+              {
+                "timestamp": "0:49:10",
+                "trecho": "A taxa de desemprego em 2015 dobrou em 10 meses",
+                "comentario": "Exagero. O desemprego subiu cerca de 2 a 3 pontos em 2015 e só dobrou ao longo de 2015–2017."
+              }
+            ],
+            "afirmacoes": [
+              {
+                "timestamp": "0:14:44",
+                "afirmacao": "A Vale foi privatizada no governo FHC por apenas 25% do seu valor.",
+                "veredito": "imprecisa",
+                "explicacao": "A privatização em 1997, no governo FHC, é fato. O percentual de 25% é uma estimativa contestada."
+              },
+              {
+                "timestamp": "0:14:44",
+                "afirmacao": "Em Brumadinho morreram cerca de 270 pessoas.",
+                "veredito": "verdadeira",
+                "explicacao": "São 270 vítimas oficiais (272 contando gestantes)."
+              },
+              {
+                "timestamp": "0:14:44",
+                "afirmacao": "O PL 2788/2019 foi aprovado por 367 votos a 62, e o Debatedor 2 votou contra.",
+                "veredito": "inverificavel",
+                "explicacao": "Não consigo confirmar o placar nem o voto individual, e o número do PL pode estar trocado (2787/2788)."
+              },
+              {
+                "timestamp": "0:35:54",
+                "afirmacao": "Ex-ministros do Meio Ambiente de vários governos foram contra o PL do licenciamento aprovado em 2021.",
+                "veredito": "verdadeira",
+                "explicacao": "Ex-ministros assinaram uma carta conjunta contra o projeto. O número citado (3729/2021) é impreciso: o PL é de 2004."
+              },
+              {
+                "timestamp": "0:36:49",
+                "afirmacao": "O PL do Veneno é o PL 6299 de 2022, criticado pela Fiocruz.",
+                "veredito": "imprecisa",
+                "explicacao": "O PL é de 2002. A Fiocruz de fato criticou o projeto."
+              },
+              {
+                "timestamp": "0:49:10",
+                "afirmacao": "Joaquim Levy, vindo do Bradesco, aplicou o ajuste fiscal de 2015 e ficou cerca de um ano no cargo.",
+                "veredito": "verdadeira",
+                "explicacao": "Ficou de janeiro a dezembro de 2015 e veio do Bradesco."
+              },
+              {
+                "timestamp": "0:49:10",
+                "afirmacao": "O desemprego dobrou em 10 meses em 2015.",
+                "veredito": "imprecisa",
+                "explicacao": "O desemprego subiu bastante, mas não dobrou em 2015."
+              },
+              {
+                "timestamp": "0:49:10",
+                "afirmacao": "Nenhum outro país tem um teto de gastos real com status constitucional como o de Temer.",
+                "veredito": "verdadeira",
+                "explicacao": "O congelamento real por 20 anos na Constituição era visto como algo único no mundo."
+              },
+              {
+                "timestamp": "0:57:00",
+                "afirmacao": "Os juros da dívida são o maior gasto corrente da União, mais de R$ 600 bi em 2023.",
+                "veredito": "imprecisa",
+                "explicacao": "O valor procede, mas os benefícios previdenciários superam os juros."
+              },
+              {
+                "timestamp": "0:58:02",
+                "afirmacao": "O Congresso aprovou o piso de 2 salários mínimos para os agentes comunitários de saúde (PEC 22).",
+                "veredito": "verdadeira",
+                "explicacao": "Virou a EC 120/2022."
+              },
+              {
+                "timestamp": "1:47:06",
+                "afirmacao": "O arcabouço fiscal limita o crescimento real do gasto a 0,6%–2,5% e a 70% do aumento da receita.",
+                "veredito": "verdadeira",
+                "explicacao": "É o que diz a LC 200/2023."
+              },
+              {
+                "timestamp": "1:48:45",
+                "afirmacao": "O Plano Safra destina cerca de R$ 400 bi ao agronegócio.",
+                "veredito": "verdadeira",
+                "explicacao": "O Plano Safra 2024/25 anunciou cerca de R$ 400 bi."
+              },
+              {
+                "timestamp": "2:00:36",
+                "afirmacao": "A Grécia não tem moeda própria, e a dívida argentina é em grande parte externa e em dólar.",
+                "veredito": "verdadeira",
+                "explicacao": "Correto: a Grécia está na zona do euro e grande parte da dívida argentina é em moeda estrangeira."
+              },
+              {
+                "timestamp": "2:04:12",
+                "afirmacao": "Analfabetos não votavam até 1988.",
+                "veredito": "imprecisa",
+                "explicacao": "O voto do analfabeto foi permitido em 1985."
+              },
+              {
+                "timestamp": "2:20:50",
+                "afirmacao": "O Egito acabou com a hepatite C fazendo o licenciamento compulsório do sofosbuvir.",
+                "veredito": "imprecisa",
+                "explicacao": "O Egito ampliou o acesso com genéricos e acordos de preço. Não está claro que tenha havido licenciamento compulsório, e a doença não foi erradicada."
+              }
+            ]
+          }
+        ],
+        "nota": 6.5,
+        "divergencia": 0.0,
+        "revisar": false
+      },
+      "pertinencia": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 5.0,
+            "justificativa": "O Debatedor 2 respondeu bem às perguntas que favoreciam seus temas. Foi direto sobre as greves do funcionalismo e a postura do governo Lula. Na segurança pública, citou o caso do Piauí. Ao responder sobre juros e inflação, falou do Boletim Focus e da dívida pública. Nas perguntas incômodas, porém, tendeu a fugir ou a responder só em parte. Sobre como implementaria seu projeto em São Paulo, negou a premissa e falou de governança participativa e merenda orgânica, sem dizer como formaria maioria na Câmara Municipal. Quando perguntado que regra fiscal defende no lugar do teto de gastos, só atacou o teto e explicou a crise do governo Dilma. Não disse o que é o EIA-RIMA nem opinou sobre as formas de licenciamento ambiental, perguntas repetidas várias vezes. Recusou-se a comentar os tweets sobre violência revolucionária e, na última pergunta, trocou de assunto e passou a falar de crédito agrícola. Na pergunta sobre plano diretor, gastou boa parte do tempo voltando ao tema das patentes. Na pergunta sobre bibliografia anticomunista, comentou só um dos autores citados e ignorou a parte sobre o comunismo como nicho de mercado.",
+            "evidencias": [
+              {
+                "timestamp": "0:27:28",
+                "trecho": "Veja, gente, a pergunta ela tem uma mentira, né? Não se implementa um projeto comunista no âmbito municipal",
+                "comentario": "Contesta a premissa e responde só em parte; não trata da articulação na Câmara nem da pergunta sobre mortes."
+              },
+              {
+                "timestamp": "0:49:10",
+                "trecho": "Primeiro, a crise provocada no governo Dilma 2 foi uma crise provocada por uma política de ajuste fiscal.",
+                "comentario": "Não diz que política fiscal defende no lugar do teto, que era o centro da pergunta."
+              },
+              {
+                "timestamp": "1:47:06",
+                "trecho": "2023 foi aprovado o novo teto de gastos, né? O novo arcabouço fiscal, ele tem fundamentalmente o mesmo modelo",
+                "comentario": "Resposta direta à pergunta do chat sobre as greves e o governo Lula."
+              },
+              {
+                "timestamp": "1:12:48",
+                "trecho": "O Piauí, ele adotou uma política bem básica. Todo celular tem um IMEI",
+                "comentario": "Responde à pergunta sobre segurança com uma proposta concreta, depois de desviar no início."
+              },
+              {
+                "timestamp": "2:27:05",
+                "trecho": "Primeiro, deputado, seu projeto sobre a lei de patentes, na justificativa era até bom",
+                "comentario": "Na pergunta sobre plano diretor, volta primeiro ao tema anterior das patentes."
+              },
+              {
+                "timestamp": "2:50:58",
+                "trecho": "Veja, eu me recuso a comentar tweet assim, essas montagens que tu tá fazendo",
+                "comentario": "Recusa-se a responder à pergunta incômoda feita várias vezes."
+              },
+              {
+                "timestamp": "2:53:00",
+                "trecho": "Por exemplo, o Brasil é um país que ainda tem milhares, milhões de pessoas passando fome, né?",
+                "comentario": "Troca de assunto e não responde sobre EIA-RIMA, licenciamento nem plano diretor."
+              },
+              {
+                "timestamp": "2:04:12",
+                "trecho": "Primeiro dos nomes que ele citou, o Raymond Aron é um bom autor",
+                "comentario": "Comenta só um dos autores citados e não responde à parte sobre nicho de mercado."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 5.0,
+            "justificativa": "Respondeu bem a algumas perguntas: segurança pública (exemplo do IMEI no Piauí), a pergunta do chat sobre juros e inflação e a das greves do funcionalismo. Nas perguntas mais incômodas do adversário, porém, respondeu só em parte ou fugiu. Sobre articulação política, explicou os limites de um município e falou de orçamento participativo, mas não disse como formaria maioria na Câmara. Sobre teto de gastos, criticou a regra, mas não apresentou a política fiscal alternativa que lhe foi pedida. Nunca respondeu as perguntas repetidas sobre EIA-RIMA e licenciamento. Na última pergunta, evitou o tema dos tweets ('me recuso a comentar tweet') e passou para crédito agrícola, assunto que ele próprio escolheu. Na pergunta do chat sobre bibliografia anticomunista, comentou só Raymond Aron e ignorou a parte sobre 'nicho de mercado'. É comum que comece as respostas voltando a temas de rodadas anteriores.",
+            "evidencias": [
+              {
+                "timestamp": "0:27:28",
+                "trecho": "Não se implementa um projeto comunista no âmbito municipal",
+                "comentario": "Contesta a premissa e fala de governança participativa, mas não responde como faria a articulação política nem a pergunta sobre a violência na revolução. Resposta parcial."
+              },
+              {
+                "timestamp": "0:49:10",
+                "trecho": "a grande desgraça do governo Dilma não foi, não foi gastar demais, foi uma política de ajuste fiscal",
+                "comentario": "Perguntado sobre qual política fiscal defende, critica o teto e explica a crise de 2015, mas não apresenta alternativa. Resposta parcial."
+              },
+              {
+                "timestamp": "1:14:00",
+                "trecho": "O Piauí, ele adotou uma política bem básica. Todo celular tem um IMEI",
+                "comentario": "Responde diretamente à pergunta sobre propostas de segurança pública."
+              },
+              {
+                "timestamp": "1:47:06",
+                "trecho": "2023 foi aprovado o novo teto de gastos",
+                "comentario": "Responde diretamente à pergunta do chat sobre as greves e a reação do governo Lula."
+              },
+              {
+                "timestamp": "2:04:12",
+                "trecho": "o Raymond Aron é um bom autor, conservador e tal",
+                "comentario": "Trata da bibliografia anticomunista só de passagem, desvia para os feitos históricos dos comunistas e ignora a parte sobre 'nicho de mercado'."
+              },
+              {
+                "timestamp": "2:50:58",
+                "trecho": "eu me recuso a comentar tweet assim, essas montagens",
+                "comentario": "Recusa-se a falar dos tweets, ignora EIA-RIMA e plano diretor e muda para reforma agrária. Fuga."
+              },
+              {
+                "timestamp": "2:27:05",
+                "trecho": "Primeiro, deputado, seu projeto sobre a lei de patentes",
+                "comentario": "Antes de responder sobre plano diretor, gasta boa parte do tempo voltando ao tema anterior. A resposta sobre adensamento só vem depois do desvio."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 5.0,
+        "divergencia": 0.0,
+        "revisar": false
+      },
+      "argumentacao": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 4.0,
+            "justificativa": "O Debatedor 2 traz argumentos com estrutura razoável: o exemplo do IMEI no Piauí como alternativa ao aumento de penas, a proposta de um fundo para o piso dos agentes comunitários e o diagnóstico das patentes. Mas esses argumentos aparecem cercados de falácias frequentes, algumas sustentando pontos centrais. Ele cria um falso dilema ao dizer que criticar Glauber equivale a defender Lira. Distorce a fala do oponente sobre empresários \"achacados\" e a proposta de adensamento urbano (\"prédio, prédio\"). Usa apelo emocional e carregado (\"empresário mafioso\", o teto \"matou gente\"), insinua que o oponente seria um playboy e o insulta repetidamente (\"tabacudos\", \"não entende porra nenhuma\", \"lambuzado na corrupção\"). Monta outro falso dilema sobre a jornada de trabalho. Por fim, foge da pergunta sobre os tweets, desqualificando-os como montagem sem refutá-los.",
+            "evidencias": [
+              {
+                "timestamp": "0:14:44",
+                "trecho": "Mas o deputado se doeu e defendeu Arthur Lira, né? Porque o ataque à Glauber é fundamentalmente isso. Isso, é defender o Arthur Lira",
+                "comentario": "Falso dilema: criticar Glauber Braga não implica defender Arthur Lira."
+              },
+              {
+                "timestamp": "0:14:44",
+                "trecho": "você foi um dos poucos deputados que votou a favor de não punir empresário mafioso que destrói a vida de milhares de pessoas",
+                "comentario": "Apelo à emoção e linguagem carregada: transforma uma objeção técnica ao texto do projeto em defesa de \"empresário mafioso\"."
+              },
+              {
+                "timestamp": "0:20:37",
+                "trecho": "270 pessoas, mais de 270 pessoas foram mortas em Brumadinho, e o deputado tá com pena de empresário.",
+                "comentario": "Espantalho: a fala do oponente sobre empresários \"achacados\" tratava da compensação ambiental, não das vítimas de Brumadinho."
+              },
+              {
+                "timestamp": "1:03:48",
+                "trecho": "ele poderia mobilizar a base, aqueles tabacudos do MBL",
+                "comentario": "Insulto ao grupo do oponente no lugar de argumento."
+              },
+              {
+                "timestamp": "2:04:12",
+                "trecho": "Deputado, você é igual Marcos Feliciano, que quer que o trabalhador trabalhe até exaustão e morra trabalhar, ou defende a redução da jornada de trabalho?",
+                "comentario": "Falso dilema e associação pejorativa."
+              },
+              {
+                "timestamp": "2:27:05",
+                "trecho": "Então a proposta do deputado é o quê? Ah não, vamos construir prédio, meter prédio, prédio, prédio, prédio.",
+                "comentario": "Espantalho: reduz a proposta de adensamento com uso misto e habitação popular a \"construir prédio\"."
+              },
+              {
+                "timestamp": "2:34:55",
+                "trecho": "No debate ficou claro que o deputado não entende porra nenhuma.",
+                "comentario": "Ad hominem usado como conclusão no lugar de uma refutação."
+              },
+              {
+                "timestamp": "2:50:58",
+                "trecho": "Veja, eu me recuso a comentar tweet assim, essas montagens que tu tá fazendo",
+                "comentario": "Fuga da pergunta: desqualifica a fonte como \"montagem\" sem refutar o conteúdo, e em seguida muda de tema."
+              },
+              {
+                "timestamp": "1:12:48",
+                "trecho": "Então veja, não mudou a lei, não mudou o número de penas, foi uma medida inteligente que quebrou a cadeia do crime de roubo de celular no Piauí",
+                "comentario": "Ponto positivo: contra-argumento bem encadeado, com exemplo concreto, contra o aumento de penas."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 4.5,
+            "justificativa": "Alguns argumentos são bem encadeados: os limites de um programa comunista no âmbito municipal, o exemplo do IMEI no Piauí contra o aumento de penas e a diferença entre a dívida brasileira e as da Argentina e da Grécia. Mas falácias aparecem com frequência e sustentam pontos centrais. Há espantalhos, como dizer que o oponente tem 'pena de empresário' e que defende Arthur Lira por criticar Glauber Braga. Há ataques pessoais com insultos ('mentiroso', 'tabacudos do MBL', 'não entende porra nenhuma'), um falso dilema sobre a jornada de trabalho e um salto causal ao afirmar que o teto de gastos 'matou'. O apelo à emoção com as mortes de Brumadinho ocupa o lugar da réplica técnica. Ele se esquiva das perguntas sobre os próprios tweets e acusa de ad hominem enquanto pratica o mesmo. A crítica à incoerência do apoio a Ricardo Nunes é legítima, mas vem carregada de rótulos ('lambuzado na corrupção').",
+            "evidencias": [
+              {
+                "timestamp": "0:21:03",
+                "trecho": "270 pessoas foram mortas em Brumadinho, e o deputado tá com pena de empresário",
+                "comentario": "Espantalho com apelo à emoção: distorce a fala sobre compensação ambiental como se fosse uma defesa dos responsáveis por Brumadinho."
+              },
+              {
+                "timestamp": "0:14:44",
+                "trecho": "Mas o deputado se doeu e defendeu Arthur Lira, né? Porque o ataque à Glauber é fundamentalmente isso",
+                "comentario": "Falso dilema e culpa por associação: criticar Glauber equivaleria a defender Lira."
+              },
+              {
+                "timestamp": "1:03:48",
+                "trecho": "ele poderia mobilizar a base, aqueles tabacudos do MBL",
+                "comentario": "Ad hominem: insulta o grupo do oponente no meio do argumento."
+              },
+              {
+                "timestamp": "2:09:13",
+                "trecho": "Deputado, você é igual Marcos Feliciano, que quer que o trabalhador trabalhe até exaustão e morra trabalhar, ou defende a redução da jornada",
+                "comentario": "Falso dilema somado a associação depreciativa."
+              },
+              {
+                "timestamp": "1:13:20",
+                "trecho": "Essa medida do Piauí é uma medida de inteligência. Eficaz, combate o roubo, desmonta as cadeias criminosas",
+                "comentario": "Ponto positivo: argumento empírico e encadeado contra o aumento de penas como solução."
+              },
+              {
+                "timestamp": "2:57:52",
+                "trecho": "Eu me nego a discutir tweet, né? Eu me nego a discutir esses prints aí",
+                "comentario": "Evasão: desqualifica a fonte em vez de responder sobre as próprias declarações, que foram cobradas várias vezes."
+              },
+              {
+                "timestamp": "2:35:18",
+                "trecho": "No debate ficou claro que o deputado não entende porra nenhuma",
+                "comentario": "Ad hominem em vez de rebater os pontos sobre patentes e processo legislativo."
+              },
+              {
+                "timestamp": "2:44:27",
+                "trecho": "Você acabou de justificar se lambuzar em corrupção",
+                "comentario": "A incoerência apontada no voto em Nunes é real, mas a conclusão é exagerada e transforma voto útil em corrupção pessoal."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 4.25,
+        "divergencia": 0.5,
+        "revisar": false
+      },
+      "engajamento": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 5.0,
+            "justificativa": "Rebate com conteúdo alguns pontos do oponente. Contesta a relação entre teto de gastos e inflação, distingue a dívida brasileira das dívidas da Argentina e da Grécia, responde à pergunta sobre segurança com uma alternativa concreta (o caso do Piauí) e aponta lacunas no projeto de patentes do oponente. Mas ignora ou deixa de lado várias questões diretas: como construiria maioria na Câmara, o EIA-RIMA e o licenciamento, e os tweets, que recusa discutir. Na última resposta, muda para o tema agrário. Também insiste que o oponente 'não apresentou nada' sobre barragens, sem rebater a menção dele ao relatório do licenciamento. Usa com frequência rótulos como 'mentiroso' e atribui ao oponente posições caricatas, como 'você e o Haddad defendem a mesma coisa' e 'meter prédio'.",
+            "evidencias": [
+              {
+                "timestamp": "0:51:30",
+                "trecho": "um terço da inflação no Brasil são preços administrados. [...] Qual é o efeito do nível de gasto público ou da taxa de juros nisso? Absolutamente nenhum.",
+                "comentario": "Contra-argumenta com dados a tese do oponente sobre o efeito do teto de gastos."
+              },
+              {
+                "timestamp": "2:00:36",
+                "trecho": "A dívida pública argentina, o grande problema é que é uma dívida externa em dólar. [...] A Grécia não tem moeda",
+                "comentario": "Responde diretamente à comparação feita pelo oponente."
+              },
+              {
+                "timestamp": "1:12:48",
+                "trecho": "Mas vamos lá, aumentar a pena reduz o crime? Porque para além da raiva, vamos para racionalidade.",
+                "comentario": "Responde à proposta de segurança do oponente com um contraponto e um exemplo."
+              },
+              {
+                "timestamp": "0:28:30",
+                "trecho": "Não se implementa um projeto comunista no âmbito municipal",
+                "comentario": "Contesta a premissa da pergunta, mas não responde como construiria maioria na Câmara, como foi cobrado."
+              },
+              {
+                "timestamp": "2:50:58",
+                "trecho": "eu me recuso a comentar tweet assim, essas montagens que tu tá fazendo",
+                "comentario": "Recusa uma questão repetida várias vezes pelo oponente."
+              },
+              {
+                "timestamp": "2:52:30",
+                "trecho": "a gente poderia debater coisas mais importantes. Por exemplo, o Brasil é um país que ainda tem milhares, milhões de pessoas passando fome",
+                "comentario": "Troca as perguntas sobre licenciamento e plano diretor por outro tema."
+              },
+              {
+                "timestamp": "2:29:26",
+                "trecho": "Ah não, vamos construir prédio, meter prédio, prédio, prédio, prédio.",
+                "comentario": "Simplifica a proposta de adensamento do oponente."
+              },
+              {
+                "timestamp": "1:46:20",
+                "trecho": "tu e o Haddad defende a mesma coisa, vocês defendem austeridade, vocês defendem corte de investimento público",
+                "comentario": "Atribui ao oponente uma posição que exagera o que ele disse."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 6.0,
+            "justificativa": "Rebate com conteúdo vários pontos centrais do oponente: o efeito do teto de gastos na saúde, a comparação da dívida brasileira com a da Argentina e da Grécia, o aumento de penas (contra-exemplo do Piauí) e a origem dos recursos para o piso dos agentes comunitários (sugere um fundo como o da enfermagem). Por outro lado, ignora de forma sistemática perguntas diretas e relevantes: EIA-RIMA, licenciamento por adesão, licenciamento bifásico e os tweets atribuídos a ele. Responde à proposta de adensamento urbano com uma caricatura (\"meter prédio\"), sem tratar o uso misto e a habitação popular no centro mencionados pelo oponente. Também diz repetidas vezes que o oponente \"não respondeu\" quando ele tinha respondido, e recorre a ataques pessoais.",
+            "evidencias": [
+              {
+                "timestamp": "0:57:00",
+                "trecho": "entre aprovação do teto de gasto do Temer e o começo da pandemia, o SUS perdeu 20 bilhões",
+                "comentario": "Responde diretamente ao argumento de que o teto não vigorava na pandemia, com um dado."
+              },
+              {
+                "timestamp": "1:03:48",
+                "trecho": "para aprovar o piso da enfermagem se criou um fundo para ter uma despesa",
+                "comentario": "Contra-argumenta a objeção do custo para os municípios com uma alternativa concreta."
+              },
+              {
+                "timestamp": "2:00:36",
+                "trecho": "A dívida pública argentina, o grande problema é que é uma dívida externa em dólar",
+                "comentario": "Rebate com conteúdo técnico a comparação feita pelo oponente."
+              },
+              {
+                "timestamp": "1:27:01",
+                "trecho": "Eu desafio você a me mostrar um estudo dizendo que a mudança na dosimetria da pena",
+                "comentario": "Responde à defesa do aumento de penas, embora o oponente também tenha falado em taxa de resolução de crimes."
+              },
+              {
+                "timestamp": "2:29:26",
+                "trecho": "Ah não, vamos construir prédio, meter prédio, prédio, prédio, prédio",
+                "comentario": "Distorce a proposta de adensamento com uso misto e habitação popular."
+              },
+              {
+                "timestamp": "2:50:58",
+                "trecho": "eu me recuso a comentar tweet assim, essas montagens que tu tá fazendo",
+                "comentario": "Evita a pergunta insistente e, em seguida, muda de assunto para crédito agrícola sem tratar do licenciamento."
+              },
+              {
+                "timestamp": "1:45:00",
+                "trecho": "tu e o Haddad defende a mesma coisa, vocês defendem austeridade",
+                "comentario": "Enquadra a posição do oponente de forma caricata."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 5.5,
+        "divergencia": 1.0,
+        "revisar": false
+      },
+      "civilidade": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 3.5,
+            "justificativa": "Seguiu os blocos, mas levantou disputas recorrentes sobre o banco de tempo. Usou de forma sistemática a acusação de 'mentiroso', palavrões dirigidos ao oponente e insultos ao grupo político dele ('tabacudos', 'playboy'). Fez acusações genéricas de corrupção ('lambuzado na corrupção', ONG para desviar dinheiro) e chamou terceiros de 'bandido'. Terminou com triunfalismo e deboche ('já massacrei'). A hostilidade pessoal foi frequente ao longo de todo o debate.",
+            "evidencias": [
+              {
+                "timestamp": "0:14:44",
+                "trecho": "O movimento dele, o MBL, é basicamente o movimento de playboy.",
+                "comentario": "Rótulo pejorativo ao grupo do adversário logo no início."
+              },
+              {
+                "timestamp": "0:58:02",
+                "trecho": "Veja, o deputado Debatedor 1, ele é um mentiroso",
+                "comentario": "Ataque direto ao caráter do oponente, repetido ao longo do debate."
+              },
+              {
+                "timestamp": "1:03:48",
+                "trecho": "mobilizar a base, aqueles tabacudos do MBL",
+                "comentario": "Insulto ao grupo político do adversário."
+              },
+              {
+                "timestamp": "1:43:37",
+                "trecho": "Vai contratar o quê, ONG privada do MBL para desviar dinheiro?",
+                "comentario": "Insinuação de corrupção sem base, que provocou reação áspera."
+              },
+              {
+                "timestamp": "2:35:18",
+                "trecho": "No debate ficou claro que o deputado não entende porra nenhuma.",
+                "comentario": "Desqualificação pessoal com palavrão."
+              },
+              {
+                "timestamp": "2:40:54",
+                "trecho": "Debatedor 1, porque você está lambuzado, melado na corrupção.",
+                "comentario": "Acusação pessoal genérica de corrupção."
+              },
+              {
+                "timestamp": "3:00:20",
+                "trecho": "já que eu já massacrei o Debatedor 1",
+                "comentario": "Deboche e triunfalismo no encerramento."
+              },
+              {
+                "timestamp": "1:03:04",
+                "trecho": "eu tenho 3 minutos, eu guardei 1 minuto da pergunta.",
+                "comentario": "Disputa com o mediador sobre as regras de tempo, que o mediador disse que ele vinha forçando desde o início."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 3.5,
+            "justificativa": "Os ataques pessoais e os xingamentos são frequentes e vão crescendo ao longo do debate. Chama o adversário diretamente de mentiroso, insinua envolvimento em desvio de dinheiro sem apresentar prova, diz que ele não trabalha, ofende a base do MBL e um aliado dele (\"tarado de Kiev\") e usa palavrões para desqualificá-lo. Também discute o banco de tempo com o mediador. Parte das críticas é sobre votos e propostas, o que é legítimo, mas o tom personalista é dominante e constante.",
+            "evidencias": [
+              {
+                "timestamp": "0:58:02",
+                "trecho": "Veja, o deputado Debatedor 2, ele é um mentiroso",
+                "comentario": "Ataque pessoal direto, sem se limitar a contestar dados."
+              },
+              {
+                "timestamp": "1:03:48",
+                "trecho": "mobilizar a base, aqueles tabacudos do MBL",
+                "comentario": "Xingamento dirigido ao grupo político do adversário."
+              },
+              {
+                "timestamp": "1:43:37",
+                "trecho": "vai contratar o quê, ONG privada do MBL para desviar dinheiro?",
+                "comentario": "Insinua corrupção sem apresentar prova, o que provocou protesto do adversário."
+              },
+              {
+                "timestamp": "2:34:55",
+                "trecho": "No debate ficou claro que o deputado não entende porra nenhuma.",
+                "comentario": "Desqualificação pessoal com palavrão."
+              },
+              {
+                "timestamp": "2:39:04",
+                "trecho": "Debatedor 2, porque você está lambuzado, melado na corrupção.",
+                "comentario": "Acusação pessoal de corrupção em tom agressivo."
+              },
+              {
+                "timestamp": "3:00:20",
+                "trecho": "Ele e aquele tarado de Kiev, por exemplo, tem foto armado",
+                "comentario": "Ofensa a terceiro e ataque pessoal no encerramento, incluindo a menção a \"gracinha\" sobre Marielle."
+              },
+              {
+                "timestamp": "1:03:20",
+                "trecho": "Não, não é topável, Lela. Eu na pergunta eu guardei 1 minuto",
+                "comentario": "Discussão com o mediador sobre a regra do banco de tempo."
+              },
+              {
+                "timestamp": "1:06:47",
+                "trecho": "E aí, continuando com deputado que não trabalha",
+                "comentario": "Deboche pessoal repetido."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 3.5,
+        "divergencia": 0.0,
+        "revisar": false
+      }
+    }
+  }
+}
