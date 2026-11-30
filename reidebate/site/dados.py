@@ -31,11 +31,26 @@ class Video:
 
 
 @dataclass
+class Partida:
+    video: str
+    minha: float | None
+    adversarios: list[tuple[str, float | None]]  # (slug, média no vídeo)
+    resultado: str  # "V", "E", "D" ou "" quando não há adversário com nota
+
+
+@dataclass
 class Ranking:
     debatedor: Debatedor
     geral: float | None
     por_categoria: dict[str, float]  # média entre vídeos
     videos: list[str] = field(default_factory=list)
+    partidas: list[Partida] = field(default_factory=list)
+
+    @property
+    def melhor_categoria(self) -> str | None:
+        if not self.por_categoria:
+            return None
+        return max(self.por_categoria, key=lambda c: self.por_categoria[c])
 
 
 @dataclass
@@ -92,9 +107,29 @@ def _montar_ranking(debatedores: dict[str, Debatedor], videos: dict[str, Video])
             continue
         medias = {c.id: round(sum(v) / len(v), 2) for c in CATEGORIAS if (v := por_cat.get(c.id))}
         geral = round(sum(medias.values()) / len(medias), 2) if medias else None
-        linhas.append(Ranking(debatedores[slug], geral, medias, vistos[slug]))
+        partidas = [_partida(videos[v], slug) for v in vistos[slug]]
+        linhas.append(Ranking(debatedores[slug], geral, medias, vistos[slug], partidas))
     linhas.sort(key=lambda r: (r.geral is None, -(r.geral or 0), r.debatedor.nome))
     return linhas
+
+
+def media_no_video(video: Video, slug: str) -> float | None:
+    if not video.avaliacao:
+        return None
+    vals = [float(i["nota"]) for i in video.avaliacao["notas"].get(slug, {}).values() if i.get("nota") is not None]
+    return round(sum(vals) / len(vals), 2) if vals else None
+
+
+def _partida(video: Video, slug: str) -> Partida:
+    minha = media_no_video(video, slug)
+    outros = [s for s in video.avaliacao["notas"] if s != slug]
+    adv = [(s, media_no_video(video, s)) for s in outros]
+    notas_adv = [n for _, n in adv if n is not None]
+    resultado = ""
+    if minha is not None and notas_adv:
+        melhor = max(notas_adv)
+        resultado = "V" if minha > melhor else ("E" if minha == melhor else "D")
+    return Partida(video.slug, minha, adv, resultado)
 
 
 _TS = re.compile(r"(\d+):(\d{1,2})(?::(\d{1,2}))?")

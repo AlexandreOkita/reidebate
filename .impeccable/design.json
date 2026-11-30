@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T05:20:00Z",
+  "title": "Design System: Rei do Debate",
+  "extensions": {
+    "colorMeta": {
+      "preto": { "role": "primary", "displayName": "Preto de placar", "canonical": "oklch(17% 0.012 285)" },
+      "violeta": { "role": "accent", "displayName": "Violeta da coroa", "canonical": "oklch(49% 0.22 298)" },
+      "branco": { "role": "neutral", "displayName": "Papel branco", "canonical": "oklch(99.3% 0.002 285)" }
+    },
+    "motion": [
+      { "name": "reordenar", "value": "520ms cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Linhas da tabela deslizando ao trocar a categoria; único movimento do site." }
+    ],
+    "breakpoints": [
+      { "name": "celular", "value": "560px" },
+      { "name": "tabela-completa", "value": "900px" }
+    ]
+  },
+  "components": [
+    { "name": "Chip do seletor", "kind": "chip", "refersTo": "chip-seletor", "description": "Ordena a tabela por categoria.",
+      "html": "<button class=\"ds-chip\" aria-pressed=\"true\">Média</button><button class=\"ds-chip\">Retórica</button>",
+      "css": ".ds-chip{font:700 0.95rem/1 'Barlow Condensed',sans-serif;letter-spacing:.05em;text-transform:uppercase;color:oklch(17% .012 285);background:oklch(99.3% .002 285);border:2px solid oklch(17% .012 285);padding:.5rem .8rem;margin-right:.4rem;cursor:pointer}.ds-chip:hover{background:oklch(94% .005 285)}.ds-chip[aria-pressed=true]{background:oklch(17% .012 285);color:oklch(99.3% .002 285)}.ds-chip:focus-visible{outline:3px solid oklch(49% .22 298);outline-offset:2px}" },
+    { "name": "Placar", "kind": "custom", "refersTo": "placar", "description": "Médias de dois debatedores num debate.",
+      "html": "<span class=\"ds-placar\"><b>5,8</b><i>×</i><span>5,3</span></span>",
+      "css": ".ds-placar{display:inline-flex;gap:.5rem;align-items:center;background:oklch(17% .012 285);color:oklch(80% .018 285);padding:.3rem .75rem;font:800 1.6rem/1 'Barlow Condensed',sans-serif}.ds-placar b{color:#fff}.ds-placar i{font-style:normal;font-size:1rem}" },
+    { "name": "Minuto", "kind": "chip", "refersTo": "tempo", "description": "Abre o vídeo no minuto citado.",
+      "html": "<a class=\"ds-tempo\" href=\"#\">47:35</a>",
+      "css": ".ds-tempo{display:inline-block;background:oklch(17% .012 285);color:#fff;font:700 .9rem/1 'Barlow Condensed',sans-serif;padding:.3rem .4rem;text-decoration:none}.ds-tempo:hover{background:oklch(49% .22 298)}" }
+  ],
+  "narrative": {
+    "northStar": "A tabela do campeonato",
+    "keyCharacteristics": ["Tabela densa de números tabulares, com títulos em condensada caixa-alta.", "Barras pretas sólidas para o cabeçalho, os placares e os minutos.", "Violeta só onde há coroa ou exame.", "Cantos retos em tudo."],
+    "rules": [
+      { "name": "The One Ink Rule", "body": "O violeta é a única cor. Ele marca liderança ou exame e nunca é decoração.", "section": "colors" },
+      { "name": "The No Party Colors Rule", "body": "Vermelho, verde, amarelo e azul ficam fora da paleta, inclusive para estados como erro ou sucesso.", "section": "colors" },
+      { "name": "The Mark Not Hue Rule", "body": "Estados são marcas: veredito verdadeiro é chip preto sólido, impreciso é contorno, falso é violeta sólido e inverificável é tracejado.", "section": "colors" },
+      { "name": "The Stats Column Rule", "body": "Todo número usa tabular-nums e uma casa decimal com vírgula, arredondando 0,05 para cima.", "section": "typography" }
+    ]
+  }
+}
