@@ -1,3 +1,4 @@
+# Gera o site a partir de data/ e publica no GitHub Pages.
 name: Site
 
 on:
