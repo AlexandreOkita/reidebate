@@ -17,3 +17,6 @@ dev = ["pytest>=8.0"]
 
 [tool.setuptools.packages.find]
 include = ["reidebate*"]
+
+[tool.setuptools.package-data]
+"reidebate.site" = ["assets/*"]

@@ -6,3 +6,4 @@ audio/
 *.m4a
 *.wav
 *.egg-info/
+_site/
