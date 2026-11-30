@@ -62,3 +62,26 @@ def test_categorias_e_dados_reais():
     anon = anonimizar(t, video, deb, ["kim-kataguiri", "jones-manoel"])
     for nome in ["Kataguiri", "Jones Manoel"]:
         assert nome not in anon.texto
+
+
+def test_backend_claude_code_le_structured_output():
+    import subprocess
+
+    from reidebate.avaliacao import POR_ID
+    from reidebate.avaliacao.avaliador import AvaliadorClaudeCode
+
+    saida = {"is_error": False, "usage": {"input_tokens": 10, "output_tokens": 5},
+             "structured_output": _aval(7, 6)}
+    chamadas = []
+
+    def falso_run(cmd, **kw):
+        chamadas.append((cmd, kw))
+        return subprocess.CompletedProcess(cmd, 0, stdout=json.dumps(saida), stderr="")
+
+    anon = anonimizar(TRANSCRICAO, VIDEO, DEBATEDORES, ["a", "b"])
+    aval, uso = AvaliadorClaudeCode(rodar=falso_run).avaliar(anon, POR_ID["retorica"])
+    assert [a.nota for a in aval.avaliacoes] == [7, 6]
+    assert uso["input"] == 10
+    cmd, kw = chamadas[0]
+    assert cmd[:2] == ["claude", "-p"] and "--json-schema" in cmd
+    assert "Debatedor 1" in kw["input"] and "Kim" not in kw["input"]

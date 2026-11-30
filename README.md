@@ -49,11 +49,17 @@ O motor fica atrás da interface `Transcritor` (`reidebate/transcricao/base.py`)
 
 ## Como rodar a avaliação
 
-Precisa de `ANTHROPIC_API_KEY` no `.env` e da transcrição já feita, com o `falante` de cada participante preenchido no YAML do vídeo.
+Precisa da transcrição já feita, com o `falante` de cada participante preenchido no YAML do vídeo.
 
 ```bash
+# padrão: usa o Claude Code instalado (`claude -p`) com a sua assinatura, sem chave de API
 python scripts/avaliar.py data/videos/<slug>.yaml
+
+# alternativa: API da Anthropic, cobrada por token (precisa de ANTHROPIC_API_KEY no .env)
+python scripts/avaliar.py data/videos/<slug>.yaml --backend api
 ```
+
+O modo `claude-code` consome o limite de uso da assinatura (12 chamadas de ~60 mil tokens por vídeo de 3h). Se o limite acabar no meio, rode de novo só as categorias que faltaram com `--categorias`.
 
 - As rubricas ficam em `reidebate/avaliacao/rubricas.py` (versionadas por `VERSAO_RUBRICA`).
 - O modelo vê a transcrição com os nomes trocados por "Debatedor 1" e "Debatedor 2" e faz uma segunda rodada com os rótulos invertidos. A nota final é a média, e diferenças acima de 1,5 ponto ficam marcadas com `"revisar": true`.

@@ -24,7 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from reidebate.avaliacao import CATEGORIAS, VERSAO_RUBRICA, anonimizar  # noqa: E402
 from reidebate.avaliacao.agregacao import agregar  # noqa: E402
-from reidebate.avaliacao.avaliador import Avaliador  # noqa: E402
+from reidebate.avaliacao.avaliador import criar_avaliador  # noqa: E402
 
 PASTA_SAIDA = Path("data/avaliacoes")
 
@@ -38,6 +38,8 @@ def main() -> None:
     p = argparse.ArgumentParser()
     p.add_argument("video", type=Path)
     p.add_argument("--categorias", nargs="*", help="só estas categorias (padrão: todas)")
+    p.add_argument("--backend", choices=["claude-code", "api"], default="claude-code",
+                   help="claude-code: usa sua assinatura via `claude -p` (padrão); api: ANTHROPIC_API_KEY")
     p.add_argument("--uma-rodada", action="store_true", help="pula a rodada com rótulos trocados")
     args = p.parse_args()
 
@@ -52,7 +54,7 @@ def main() -> None:
     categorias = [c for c in categorias if not (c.exige_oponente and um_convidado)]
 
     ordens = [participantes] if args.uma_rodada or um_convidado else [participantes, participantes[::-1]]
-    avaliador = Avaliador()
+    avaliador = criar_avaliador(args.backend)
     rodadas, uso_total = [], {}
     for n, ordem in enumerate(ordens, 1):
         anon = anonimizar(transcricao, video, debatedores, ordem)
@@ -67,6 +69,7 @@ def main() -> None:
 
     saida = {
         "video": slug,
+        "backend": args.backend,
         "modelo": avaliador.modelo,
         "esforco": avaliador.esforco,
         "versao_rubrica": VERSAO_RUBRICA,

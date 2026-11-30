@@ -1,10 +1,12 @@
 """Avalia cada debatedor em cada categoria com Claude, a partir da transcrição anonimizada."""
 from __future__ import annotations
 
+import json
+import subprocess
+import tempfile
 from typing import Literal
 
-import anthropic
-from pydantic import BaseModel
+from pydantic import BaseModel, ValidationError
 
 from .rubricas import Categoria
 from .transcricao_anonima import TranscricaoAnonima
@@ -50,7 +52,11 @@ class AvaliacaoCategoria(BaseModel):
 
 
 class Avaliador:
-    def __init__(self, client: anthropic.Anthropic | None = None, modelo: str = MODELO, esforco: str = "high"):
+    """Backend "api": chama a API da Anthropic (precisa de ANTHROPIC_API_KEY, cobra por token)."""
+
+    def __init__(self, client=None, modelo: str = MODELO, esforco: str = "high"):
+        import anthropic
+
         self.client = client or anthropic.Anthropic()
         self.modelo = modelo
         self.esforco = esforco
@@ -101,3 +107,69 @@ Devolva uma avaliação para cada debatedor listado, usando exatamente o rótulo
             "output": resposta.usage.output_tokens,
         }
         return resposta.parsed_output, uso
+
+
+class AvaliadorClaudeCode(Avaliador):
+    """Backend "claude-code": usa o `claude -p` instalado na máquina, com a assinatura logada.
+
+    Não precisa de chave da API. Consome o limite de uso da assinatura.
+    """
+
+    def __init__(self, modelo: str = "opus", executavel: str = "claude", timeout_s: int = 1800, rodar=subprocess.run):
+        self.modelo = modelo
+        self.esforco = "padrao-claude-code"
+        self.executavel = executavel
+        self.timeout_s = timeout_s
+        self._rodar = rodar
+
+    def comando(self, schema: dict) -> list[str]:
+        return [
+            self.executavel, "-p",
+            "--model", self.modelo,
+            "--output-format", "json",
+            "--json-schema", json.dumps(schema, ensure_ascii=False),
+            "--system-prompt", SISTEMA,
+            "--tools", "",
+            "--setting-sources", "",
+            "--no-session-persistence",
+        ]
+
+    def avaliar(self, transcricao: TranscricaoAnonima, categoria: Categoria) -> tuple[AvaliacaoCategoria, dict]:
+        entrada = f"<transcricao>\n{transcricao.texto}\n</transcricao>\n\n{self.pedido(transcricao, categoria)}"
+        schema = AvaliacaoCategoria.model_json_schema()
+        ultimo_erro = None
+        for _ in range(2):
+            with tempfile.TemporaryDirectory() as pasta_vazia:  # sem CLAUDE.md nem arquivos do projeto
+                proc = self._rodar(
+                    self.comando(schema), input=entrada, capture_output=True, text=True,
+                    timeout=self.timeout_s, cwd=pasta_vazia,
+                )
+            if proc.returncode != 0:
+                ultimo_erro = f"claude saiu com código {proc.returncode}: {proc.stderr.strip()[:500]}"
+                continue
+            try:
+                dados = json.loads(proc.stdout)
+                if dados.get("is_error"):
+                    ultimo_erro = f"claude devolveu erro: {dados.get('result')}"
+                    continue
+                aval = AvaliacaoCategoria.model_validate(dados["structured_output"])
+            except (json.JSONDecodeError, KeyError, TypeError, ValidationError) as e:
+                ultimo_erro = f"saída inválida do claude: {e}"
+                continue
+            u = dados.get("usage") or {}
+            uso = {
+                "input": u.get("input_tokens", 0),
+                "cache_lido": u.get("cache_read_input_tokens", 0),
+                "cache_escrito": u.get("cache_creation_input_tokens", 0),
+                "output": u.get("output_tokens", 0),
+            }
+            return aval, uso
+        raise RuntimeError(f"Falha ao avaliar {categoria.id}: {ultimo_erro}")
+
+
+def criar_avaliador(backend: str) -> Avaliador:
+    if backend == "claude-code":
+        return AvaliadorClaudeCode()
+    if backend == "api":
+        return Avaliador()
+    raise ValueError(f"Backend desconhecido: {backend}")
