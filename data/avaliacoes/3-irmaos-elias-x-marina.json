@@ -1,0 +1,1608 @@
+{
+  "video": "3-irmaos-elias-x-marina",
+  "backend": "claude-code",
+  "modelo": "opus",
+  "esforco": "padrao-claude-code",
+  "versao_rubrica": "2026-11-30.1",
+  "avaliado_em": "2026-11-30T15:23:40+00:00",
+  "uso_tokens": {
+    "input": 24,
+    "cache_lido": 15466,
+    "cache_escrito": 980276,
+    "output": 44311
+  },
+  "notas": {
+    "elias-jabbour": {
+      "retorica": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 6.0,
+            "justificativa": "A tese central (projeto nacional de desenvolvimento pela reindustrialização, com Estado forte) aparece logo na apresentação e volta ao longo do debate. Ele usa números e imagens fortes, fáceis de lembrar ('democracia da Pepsi-Cola e Coca-Cola', 'projeto nacional com a sede em Miami'). Mas as falas costumam ser longas, com muitas repetições ('saímos do simples para o complexo', 'espantalho') e hesitações ('da da da da'). Ele perde o fio da meada e muda de assunto sem fechar o raciocínio: da pergunta sobre ditadura vai para Israel, Haiti e Venezuela; na pergunta sobre o STF, termina falando de Bolsonaro 'covarde'. Também se confundiu com o formato e usou o tempo de pergunta como réplica. Os ataques genéricos aos 'liberais' tomam o lugar de parte da argumentação. Alterna trechos claros e persuasivos com trechos dispersos.",
+            "evidencias": [
+              {
+                "timestamp": "0:11:52",
+                "trecho": "Então a direita tem um projeto nacional com a sede em Miami, a esquerda pode ter um projeto nacional. Eu tô falando de um projeto nacional que tem uma base, que é a recuperação do tecido produtivo brasileiro",
+                "comentario": "Tese apresentada com clareza logo no início, com uma imagem fácil de lembrar."
+              },
+              {
+                "timestamp": "1:02:47",
+                "trecho": "Aquilo sim é uma democracia da Pepsi-Cola e Coca-Cola, ou seja, ou é democrata ou republicano",
+                "comentario": "Analogia forte e acessível ao público leigo."
+              },
+              {
+                "timestamp": "0:24:00",
+                "trecho": "por conta por conta da da da da da demanda reprimida no mundo inteiro",
+                "comentario": "Hesitações que atrapalham a fluidez; além disso, usou o tempo de pergunta como réplica."
+              },
+              {
+                "timestamp": "0:58:45",
+                "trecho": "O segundo ponto, o segundo ponto, qual que era? Qual que é o outro ponto mesmo que ela colocou? Desculpa.",
+                "comentario": "Perde o fio da resposta no meio da fala."
+              },
+              {
+                "timestamp": "1:23:09",
+                "trecho": "Eu não falo mais Estado de Israel, eu falo publicamente isso, eu falo em desnazificação da Palestina histórica.",
+                "comentario": "Responde à pergunta sobre ditaduras com uma longa digressão sobre Israel, Haiti e EUA, sem fechar o argumento."
+              },
+              {
+                "timestamp": "1:31:38",
+                "trecho": "Esse é o grau de indigência intelectual que os liberais estão entregando para o Brasil hoje.",
+                "comentario": "Ataques genéricos e repetidos ocupam o espaço que caberia a argumentos e reduzem a persuasão."
+              },
+              {
+                "timestamp": "2:36:46",
+                "trecho": "O Bolsonaro é um covarde, é um moleque que não tá aguentando ficar na cadeia",
+                "comentario": "Gasta a maior parte do tempo da pergunta numa digressão antes de formular a questão."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 6.2,
+            "justificativa": "Desde a apresentação, a tese central (projeto nacional de desenvolvimento via reindustrialização) é clara e reiterada com coerência. Usa frases de efeito memoráveis e uma pergunta-desafio recorrente que estrutura bem sua posição ('qual país chegou lá com livre mercado?'). Por outro lado, as falas costumam ser longas e cheias de repetição e hesitação ('da da da da', 'em que em que em que'). Há jargão pouco acessível ao leigo (formações econômico-sociais, efeitos de encadeamento, modo asiático) e tangentes que desviam da pergunta, como Hamas, Israel e a 'covardia' de Bolsonaro. Também usa o espaço da pergunta como réplica e chega a perder o fio da própria resposta.",
+            "evidencias": [
+              {
+                "timestamp": "0:09:23",
+                "trecho": "Eu tô falando de um projeto nacional que tem uma base, que é a recuperação do tecido produtivo brasileiro, ou seja, a reindustrialização.",
+                "comentario": "Tese central formulada com clareza na apresentação."
+              },
+              {
+                "timestamp": "0:09:23",
+                "trecho": "a direita tem um projeto nacional com a sede em Miami",
+                "comentario": "Frase de efeito memorável e persuasiva."
+              },
+              {
+                "timestamp": "0:27:12",
+                "trecho": "qual que é a receita a partir de noções de estado mínimo e livre comércio para o Brasil se reindustrializar",
+                "comentario": "Pergunta objetiva e desafiadora que organiza o confronto de ideias."
+              },
+              {
+                "timestamp": "0:24:00",
+                "trecho": "por conta da guerra no Irã, por conta por conta da da da da da demanda reprimida",
+                "comentario": "Hesitações e repetições que dificultam acompanhar o raciocínio."
+              },
+              {
+                "timestamp": "0:58:45",
+                "trecho": "O segundo ponto, qual que era? Qual que é o outro ponto mesmo que ela colocou? Desculpa.",
+                "comentario": "Perde o fio da resposta no meio da fala."
+              },
+              {
+                "timestamp": "1:02:47",
+                "trecho": "eu trabalho com formações econômico-sociais e cada formação econômico-social e a sua dinâmica histórica",
+                "comentario": "Jargão acadêmico pouco acessível ao público leigo ao responder uma pergunta direta."
+              },
+              {
+                "timestamp": "1:23:09",
+                "trecho": "Eu não falo mais Estado de Israel, eu falo publicamente isso, eu falo em desnazificação da Palestina histórica.",
+                "comentario": "Longa tangente que se afasta da pergunta sobre ditaduras e dispersa a resposta."
+              },
+              {
+                "timestamp": "1:07:52",
+                "trecho": "aquilo sim é uma democracia da Pepsi-Cola e Coca-Cola",
+                "comentario": "Imagem retórica forte e fácil de lembrar."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 6.1,
+        "divergencia": 0.2,
+        "revisar": false
+      },
+      "veracidade": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 4.0,
+            "justificativa": "Acertou vários dados: Selic perto de 14–15% com dívida em torno de 80% do PIB, cerca de 800 bases militares dos EUA, os 8 partidos chineses, cerca de 45 mil km de trem de alta velocidade, a carga tributária comparada e a taxa de investimento brasileira. Também fez muitas afirmações centrais falsas: o Bolsa Família seria de R$200, quando o mínimo é R$600 desde 2023; 80% dos presos nos EUA seriam negros, quando são cerca de 38%; a CIA diria que não houve massacre em Tiananmen; a China não teria bancos privados; o Brasil teria reduzido os gastos públicos na pandemia; Dilma teria cortado de 20% a 40% dos gastos correntes. Há ainda exageros, como o desemprego indo de 4,5% para 10% em 2 ou 3 meses e o 'nenhum calote interno'. É mais de uma falsa relevante, com exageros sistemáticos.",
+            "evidencias": [
+              {
+                "timestamp": "0:15:55",
+                "trecho": "em menos de 2, de 2, 3 meses, a sair de 4,5% de desemprego para 10%",
+                "comentario": "Exagero: a alta do desemprego levou anos (2015–2017), não meses."
+              },
+              {
+                "timestamp": "0:15:55",
+                "trecho": "numa canetada, falso engano, ela cortou de 20 a 40% dos gastos correntes",
+                "comentario": "Falso: o ajuste de 2015 foi um contingenciamento de despesas discricionárias, muito longe de 20–40% dos gastos correntes."
+              },
+              {
+                "timestamp": "0:34:17",
+                "trecho": "O sistema financeiro chinês é completamente estatizado, não tem banco privado na China.",
+                "comentario": "Falso: a China tem bancos privados, como Minsheng e WeBank."
+              },
+              {
+                "timestamp": "1:02:47",
+                "trecho": "A própria CIA fala que não houve massacre. Pode procurar na internet.",
+                "comentario": "Falso: documentos diplomáticos ocidentais que vieram a público registram centenas a milhares de mortos."
+              },
+              {
+                "timestamp": "1:02:47",
+                "trecho": "14% da população é negra, só que 80% da população encarcerada nos Estados Unidos é negra",
+                "comentario": "Falso: os negros são cerca de 38% dos presos nos EUA."
+              },
+              {
+                "timestamp": "1:18:21",
+                "trecho": "O Brasil diminui os gastos públicos para enfrentar a pandemia.",
+                "comentario": "Falso: o gasto federal explodiu em 2020 (Orçamento de Guerra, auxílio emergencial). O que caiu depois foi a relação dívida/PIB."
+              },
+              {
+                "timestamp": "2:03:41",
+                "trecho": "Qual que é o valor do Bolsa Família? R$200.",
+                "comentario": "Falso: o benefício mínimo é R$600."
+              },
+              {
+                "timestamp": "1:39:02",
+                "trecho": "Estados Unidos, a carga tributária de 25 a 27% do PIB. Brasil é 32 e a União Europeia 40%.",
+                "comentario": "Correto: números compatíveis com a OCDE e o Eurostat."
+              }
+            ],
+            "afirmacoes": [
+              {
+                "timestamp": "0:25:09",
+                "afirmacao": "Brasil tem relação dívida-PIB de cerca de 80% e juros de 14%",
+                "veredito": "verdadeira",
+                "explicacao": "A dívida bruta está perto de 78–80% do PIB, e a Selic ficou entre 14% e 15% em 2025."
+              },
+              {
+                "timestamp": "0:15:55",
+                "afirmacao": "Desemprego passou de 4,5% para 10% em 2 ou 3 meses em 2015",
+                "veredito": "falsa",
+                "explicacao": "A alta foi gradual, entre 2015 e 2017."
+              },
+              {
+                "timestamp": "0:15:55",
+                "afirmacao": "Dilma cortou de 20% a 40% dos gastos correntes",
+                "veredito": "falsa",
+                "explicacao": "O contingenciamento de 2015 ficou na casa de R$70 bi em despesas discricionárias, nada perto de 20–40% do gasto corrente."
+              },
+              {
+                "timestamp": "0:34:17",
+                "afirmacao": "Não existe banco privado na China",
+                "veredito": "falsa",
+                "explicacao": "Existem bancos privados, como Minsheng, WeBank e MYbank."
+              },
+              {
+                "timestamp": "0:34:17",
+                "afirmacao": "O núcleo da economia chinesa são 96 conglomerados estatais",
+                "veredito": "verdadeira",
+                "explicacao": "A SASAC supervisiona cerca de 97–98 estatais centrais."
+              },
+              {
+                "timestamp": "0:42:07",
+                "afirmacao": "Não existe histórico de calote do Brasil na dívida interna",
+                "veredito": "imprecisa",
+                "explicacao": "O confisco do Plano Collor e outros episódios são vistos por muitos como calote interno."
+              },
+              {
+                "timestamp": "1:02:47",
+                "afirmacao": "Documentos da CIA dizem que não houve massacre em Tiananmen",
+                "veredito": "falsa",
+                "explicacao": "Os registros diplomáticos que vieram a público indicam muitos mortos. O que se discute é se houve mortes dentro da praça."
+              },
+              {
+                "timestamp": "1:02:47",
+                "afirmacao": "80% da população carcerária dos EUA é negra",
+                "veredito": "falsa",
+                "explicacao": "São cerca de 38% (dados do BJS)."
+              },
+              {
+                "timestamp": "1:11:25",
+                "afirmacao": "A China tem 8 partidos políticos",
+                "veredito": "verdadeira",
+                "explicacao": "Existem 8 partidos democráticos subordinados à liderança do PCCh."
+              },
+              {
+                "timestamp": "1:18:21",
+                "afirmacao": "O Brasil diminuiu os gastos públicos para enfrentar a pandemia",
+                "veredito": "falsa",
+                "explicacao": "O gasto primário subiu muito em 2020."
+              },
+              {
+                "timestamp": "1:31:38",
+                "afirmacao": "Banco do Brasil vendeu ao BTG ativos com valor de face de R$2,9 bi por R$371 milhões",
+                "veredito": "imprecisa",
+                "explicacao": "Foi uma cessão de carteira de crédito (2020), não uma venda de ações."
+              },
+              {
+                "timestamp": "2:03:41",
+                "afirmacao": "O Bolsa Família vale R$200",
+                "veredito": "falsa",
+                "explicacao": "O mínimo é R$600 desde 2023."
+              },
+              {
+                "timestamp": "2:14:36",
+                "afirmacao": "A China construiu cerca de 45 mil km de trem de alta velocidade em 20 anos",
+                "veredito": "verdadeira",
+                "explicacao": "A rede passa de 45 mil km."
+              },
+              {
+                "timestamp": "2:14:36",
+                "afirmacao": "Em 2007 só 4 cidades chinesas tinham metrô; hoje são 44",
+                "veredito": "imprecisa",
+                "explicacao": "Por volta de 2007 já havia cerca de 10 cidades com metrô."
+              },
+              {
+                "timestamp": "1:39:02",
+                "afirmacao": "Taxa de investimento do Brasil de cerca de 16,8% do PIB",
+                "veredito": "verdadeira",
+                "explicacao": "Fica em torno de 16–17% nos dados recentes do IBGE."
+              }
+            ]
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 3.5,
+            "justificativa": "Alguns dados estão corretos: carga tributária comparada, cerca de 45 mil km de trem de alta velocidade na China, taxa de investimento brasileira e expectativa de vida chinesa. Mas há várias afirmações falsas, algumas centrais para o argumento: que o mundo caminha para juros zero ou negativos, que não existe banco privado na China, que documentos da CIA negam o massacre da Paz Celestial, que 80% dos presos nos EUA são negros, que o Bolsa Família paga R$200, que o Brasil reduziu gastos públicos na pandemia e que Dilma cortou de 20% a 40% dos gastos correntes. Ele também exagera de forma sistemática a velocidade do aumento do desemprego.",
+            "evidencias": [
+              {
+                "timestamp": "0:15:55",
+                "trecho": "a sair de 4,5% de desemprego para 10%",
+                "comentario": "Diz que isso ocorreu em 2-3 meses, o que é falso. A alta do desemprego se estendeu por 2015-2016."
+              },
+              {
+                "timestamp": "0:15:55",
+                "trecho": "numa canetada, falso engano, ela cortou de 20 a 40% dos gastos correntes",
+                "comentario": "É um exagero grande. O contingenciamento de 2015 ficou muito abaixo disso."
+              },
+              {
+                "timestamp": "0:24:00",
+                "trecho": "o mundo inteiro hoje caminha para taxa de juros zero ou negativos",
+                "comentario": "É falso. Os juros globais subiram fortemente a partir de 2022."
+              },
+              {
+                "timestamp": "0:34:17",
+                "trecho": "O sistema financeiro chinês é completamente estatizado, não tem banco privado na China.",
+                "comentario": "É falso: existem bancos privados na China, como o Minsheng e o WeBank."
+              },
+              {
+                "timestamp": "1:02:47",
+                "trecho": "A própria CIA fala que não houve massacre.",
+                "comentario": "É falso. Os documentos desclassificados registram mortes; a controvérsia é só sobre mortes dentro da praça."
+              },
+              {
+                "timestamp": "1:02:47",
+                "trecho": "80% da população encarcerada nos Estados Unidos é negra",
+                "comentario": "É falso. A proporção real é de cerca de um terço."
+              },
+              {
+                "timestamp": "2:03:41",
+                "trecho": "Qual que é o valor do Bolsa Família? R$200.",
+                "comentario": "É falso. O benefício mínimo é de R$600."
+              },
+              {
+                "timestamp": "1:39:02",
+                "trecho": "Estados Unidos, a carga tributária de 25 a 27% do PIB. Brasil é 32 e a União Europeia 40%.",
+                "comentario": "Os números são compatíveis com os dados da OCDE."
+              }
+            ],
+            "afirmacoes": [
+              {
+                "timestamp": "0:15:55",
+                "afirmacao": "O desemprego saiu de 4,5% para 10% em 2-3 meses em 2015",
+                "veredito": "falsa",
+                "explicacao": "A alta foi gradual ao longo de 2015-16, partindo de cerca de 6,5%."
+              },
+              {
+                "timestamp": "0:15:55",
+                "afirmacao": "Dilma cortou de 20 a 40% dos gastos correntes",
+                "veredito": "falsa",
+                "explicacao": "O contingenciamento foi de cerca de R$70 bilhões, uma fração muito menor dos gastos."
+              },
+              {
+                "timestamp": "0:24:00",
+                "afirmacao": "O mundo caminha para juros zero ou negativos",
+                "veredito": "falsa",
+                "explicacao": "Desde 2022 os bancos centrais elevaram as taxas de juros."
+              },
+              {
+                "timestamp": "0:25:09",
+                "afirmacao": "Os EUA têm mais de 6 mil empresas com participação estatal, e o Brasil no máximo 500",
+                "veredito": "inverificavel",
+                "explicacao": "Não há base comparável clara para esse número."
+              },
+              {
+                "timestamp": "0:25:09",
+                "afirmacao": "O Brasil tem dívida/PIB de cerca de 80% e juros de cerca de 14%",
+                "veredito": "verdadeira",
+                "explicacao": "A dívida bruta está em torno de 77-79% do PIB e a Selic em torno de 14-15%."
+              },
+              {
+                "timestamp": "0:34:17",
+                "afirmacao": "Não existe banco privado na China",
+                "veredito": "falsa",
+                "explicacao": "Existem bancos privados, como o Minsheng, o WeBank e o MYbank."
+              },
+              {
+                "timestamp": "0:34:17",
+                "afirmacao": "O núcleo da economia chinesa são 96 conglomerados estatais",
+                "veredito": "verdadeira",
+                "explicacao": "A SASAC supervisiona cerca de 97-98 empresas centrais."
+              },
+              {
+                "timestamp": "1:02:47",
+                "afirmacao": "Documentos da CIA dizem que não houve massacre na Paz Celestial",
+                "veredito": "falsa",
+                "explicacao": "Os documentos registram centenas ou mais de mortos em Pequim."
+              },
+              {
+                "timestamp": "1:02:47",
+                "afirmacao": "80% dos presos nos EUA são negros",
+                "veredito": "falsa",
+                "explicacao": "A proporção real é de cerca de 33-38%."
+              },
+              {
+                "timestamp": "1:02:47",
+                "afirmacao": "A expectativa de vida na China era de 35 anos em 1949 e de cerca de 60 em 1978",
+                "veredito": "verdadeira",
+                "explicacao": "Está compatível com as séries históricas."
+              },
+              {
+                "timestamp": "1:23:09",
+                "afirmacao": "50 milhões de pessoas em insegurança alimentar nos EUA; 800 bases militares",
+                "veredito": "imprecisa",
+                "explicacao": "São cerca de 44-47 milhões de pessoas e cerca de 750 bases. A ordem de grandeza está correta."
+              },
+              {
+                "timestamp": "1:18:21",
+                "afirmacao": "O Brasil diminuiu os gastos públicos para enfrentar a pandemia",
+                "veredito": "falsa",
+                "explicacao": "Os gastos e a dívida subiram fortemente em 2020."
+              },
+              {
+                "timestamp": "2:03:41",
+                "afirmacao": "O Bolsa Família paga R$200",
+                "veredito": "falsa",
+                "explicacao": "O benefício mínimo é de R$600."
+              },
+              {
+                "timestamp": "1:39:02",
+                "afirmacao": "Carga tributária: EUA 25-27%, Brasil 32%, UE 40%; investimento no Brasil de 16,8% do PIB",
+                "veredito": "verdadeira",
+                "explicacao": "Os números estão próximos dos dados da OCDE e do IBGE."
+              },
+              {
+                "timestamp": "2:14:36",
+                "afirmacao": "A China construiu 45 mil km de trem de alta velocidade em 20 anos",
+                "veredito": "verdadeira",
+                "explicacao": "A rede tem cerca de 45-48 mil km."
+              }
+            ]
+          }
+        ],
+        "nota": 3.75,
+        "divergencia": 0.5,
+        "revisar": false
+      },
+      "pertinencia": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 7.5,
+            "justificativa": "Respondeu diretamente à maioria das perguntas: sobre a Dilma, os juros, o Grande Salto/Tiananmen, a censura e o impeachment de Moraes, a escala 6x1, as bets, a Dilma no BRICS e o Plano Safra. Assumiu posições claras mesmo em temas incômodos, como Tiananmen e o impeachment. Houve, porém, desvios relevantes. Na pergunta 'por que defende ditaduras', boa parte do tempo foi para Israel, Hamas e EUA. Em temas sensíveis, costumou voltar à letalidade policial no Brasil. Na pergunta sobre educação, não apresentou proposta concreta e voltou ao seu tema do projeto nacional.",
+            "evidencias": [
+              {
+                "timestamp": "0:15:37",
+                "trecho": "Eu nunca disse que a Dilma foi uma grande presidente da República.",
+                "comentario": "Contesta a premissa e depois responde ao mérito, defendendo os números até 2014 e explicando a crise de 2015."
+              },
+              {
+                "timestamp": "1:04:32",
+                "trecho": "Eu não falo do grande salto à frente. Eu falo do grande salto à frente. Foi uma política equivocada de Mao Tsé-Tung.",
+                "comentario": "Responde à pergunta incômoda sobre o Grande Salto e Tiananmen, mas relativiza e desvia para a polícia brasileira."
+              },
+              {
+                "timestamp": "1:25:10",
+                "trecho": "Israel hoje é um país que é um lugar muito parecido com a Alemanha da década de 30",
+                "comentario": "Na pergunta sobre defesa de ditaduras, gasta grande parte do tempo com Israel e EUA: resposta parcial."
+              },
+              {
+                "timestamp": "1:46:32",
+                "trecho": "Eu acho que nós não temos condições de discutir futuro da educação no Brasil sem discutir um projeto nacional de desenvolvimento.",
+                "comentario": "Perguntado sobre uma proposta para a educação, volta ao seu tema central sem apresentar medida concreta."
+              },
+              {
+                "timestamp": "2:28:16",
+                "trecho": "primeiro que eu sou contra impeachment do Alexandre de Moraes",
+                "comentario": "Responde diretamente à pergunta sobre o impeachment e depois trata da censura na China."
+              },
+              {
+                "timestamp": "1:58:28",
+                "trecho": "Proibir, pô, proibir, simples assim.",
+                "comentario": "Resposta direta à pergunta do mediador sobre as bets."
+              },
+              {
+                "timestamp": "2:14:36",
+                "trecho": "A China, a China construiu em 20 anos 45 mil quilômetros de trem de alta velocidade.",
+                "comentario": "Responde à pergunta da plateia sobre o retorno que o Estado chinês dá aos cidadãos, com exemplos concretos."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 7.0,
+            "justificativa": "Enfrentou quase todas as perguntas, inclusive as incômodas: Grande Salto Adiante, Praça da Paz Celestial, defesa de ditaduras, impeachment de Moraes e censura na China. Também deu posição clara sobre escala 6x1, bets e juros. Mas costuma responder com longos desvios para seus temas (EUA, Israel, letalidade policial no Brasil). Na pergunta sobre a Dilma, começou contestando a premissa e passou a maior parte do tempo atribuindo a crise a terceiros. Em educação, quase não apresentou proposta concreta e voltou ao projeto nacional de desenvolvimento. Sobre a emigração de chineses, desviou para a comparação de qualidade de vida.",
+            "evidencias": [
+              {
+                "timestamp": "0:15:55",
+                "trecho": "A Dilma termina o primeiro mandato, por exemplo, com crescimento econômico de 13 mil por cento, com uma taxa baixíssima, uma taxa de taxa de desemprego e com inflação",
+                "comentario": "Responde em parte o que a Dilma fez de bom, mas dedica a maior parte do tempo a atribuir a crise a Cunha e Levy."
+              },
+              {
+                "timestamp": "0:42:07",
+                "trecho": "A taxa de juros brasileira é alta porque o Banco Central é capturado, é um instrumento de poder no Brasil",
+                "comentario": "Responde diretamente à pergunta sobre a causa dos juros altos."
+              },
+              {
+                "timestamp": "1:02:47",
+                "trecho": "Eu não falo do grande salto à frente. Eu falo do grande salto à frente. Foi uma política equivocada de Mao Tsé-Tung.",
+                "comentario": "Enfrenta a pergunta incômoda sobre o Grande Salto e Tiananmen, mas depois desvia para a letalidade policial no Brasil."
+              },
+              {
+                "timestamp": "1:23:09",
+                "trecho": "Eu defendo a dinâmica econômica da Coreia do Sul, que não é ditadura.",
+                "comentario": "Responde à pergunta sobre defender ditaduras, mas faz um longo desvio para Israel, Cuba e EUA."
+              },
+              {
+                "timestamp": "1:46:32",
+                "trecho": "Eu acho que nós não temos condições de discutir futuro da educação no Brasil sem discutir um projeto nacional de desenvolvimento.",
+                "comentario": "Na pergunta sobre educação, volta ao seu tema central e dá pouca proposta concreta. Resposta parcial."
+              },
+              {
+                "timestamp": "1:58:28",
+                "trecho": "Proibir, pô, proibir, simples assim.",
+                "comentario": "Resposta direta sobre as bets."
+              },
+              {
+                "timestamp": "2:07:11",
+                "trecho": "A China tem 1,4 bilhão de habitantes e a imigração chinesa para os Estados Unidos, ela é muito anterior à Revolução de 49.",
+                "comentario": "Trata da pergunta sobre emigração, mas logo desvia para a comparação de qualidade de vida. Resposta parcial."
+              },
+              {
+                "timestamp": "2:28:16",
+                "trecho": "primeiro que eu sou contra impeachment do Alexandre de Moraes",
+                "comentario": "Responde diretamente à pergunta sobre o impeachment e depois trata da censura na China."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 7.25,
+        "divergencia": 0.5,
+        "revisar": false
+      },
+      "argumentacao": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 4.5,
+            "justificativa": "Mantém uma tese central coerente: o desenvolvimento depende da intervenção do Estado, da reindustrialização e de bancos públicos. Também faz uma cobrança legítima e recorrente, pedindo um exemplo histórico de país que tenha se desenvolvido com livre mercado. Porém, sustenta pontos importantes com falácias frequentes. Ataca os 'liberais' como grupo ('não estuda história', 'indigência intelectual', 'não gostam de pobre') em vez de rebater os argumentos. Desqualifica a adversária pessoalmente. Recorre com frequência ao 'e os EUA?' e às favelas brasileiras para não responder sobre a ditadura na China. Compara quem é contra o fim da escala 6x1 a quem seria contra o fim da escravidão. Liga diretamente as mortes da pandemia à redução da dívida pública. Quando a pergunta é sobre o direito de protestar, responde como se fosse sobre organizar uma guerrilha. Na pergunta sobre censura, dedica boa parte do tempo a xingar Bolsonaro.",
+            "evidencias": [
+              {
+                "timestamp": "0:31:38",
+                "trecho": "Liberal tem dificuldade de sair do simples para o complexo. [...] Esse é o grau de indigência intelectual que os liberais estão entregando",
+                "comentario": "Ad hominem coletivo e generalização apressada: desqualifica o grupo em vez de rebater o argumento."
+              },
+              {
+                "timestamp": "1:46:32",
+                "trecho": "Uma coisa que é impressionante, eles não escondem que eles não gostam de pobre.",
+                "comentario": "Ad hominem e atribuição de intenção: rebate a proposta de escolha escolar atribuindo má-fé aos adversários."
+              },
+              {
+                "timestamp": "1:11:25",
+                "trecho": "Então sugiro, quando for discutir a China, estude, por favor [...] fale de algo que você conheça, Debatedor 2",
+                "comentario": "Ataque à competência da pessoa no lugar do argumento."
+              },
+              {
+                "timestamp": "1:02:47",
+                "trecho": "A China é uma ditadura? Vai viver numa favela no Brasil, você vai ver que é uma ditadura.",
+                "comentario": "Tu quoque: muda de assunto para a violência policial brasileira em vez de responder sobre o regime chinês e Tiananmen."
+              },
+              {
+                "timestamp": "1:52:33",
+                "trecho": "as pessoas que são contra o fim das escravizadas por 1, elas seriam contra o fim da escravidão",
+                "comentario": "Falsa analogia e apelo à emoção para desqualificar quem pensa diferente."
+              },
+              {
+                "timestamp": "1:18:21",
+                "trecho": "a dívida pública diminuiu na época da pandemia. Isso também explica um pouco as 700 mil mortes",
+                "comentario": "Falsa causalidade: liga diretamente o resultado fiscal às mortes, sem mostrar como uma coisa causou a outra."
+              },
+              {
+                "timestamp": "2:28:16",
+                "trecho": "Faz no Brasil, organiza uma guerrilha no Brasil, tenta tomar poder.",
+                "comentario": "Espantalho: a pergunta era sobre protestar pedindo alternância de poder, e ele responde como se fosse sobre luta armada."
+              },
+              {
+                "timestamp": "2:36:46",
+                "trecho": "O Bolsonaro é um covarde, é um moleque que não tá aguentando ficar na cadeia",
+                "comentario": "Ataque pessoal a terceiro, sem argumento, ocupando o tempo da resposta sobre censura e Judiciário."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 4.0,
+            "justificativa": "Traz uma base histórica e teórica relevante, como Hamilton, o papel das estatais chinesas e o grau de intervenção nos EUA, e cobra exemplos empíricos do adversário de forma legítima. Porém, sustenta com frequência pontos centrais em ataques ao grupo adversário (\"liberal não estuda história\", \"indigência intelectual\", \"não gostam de pobre\"), em tu quoque para desviar de perguntas sobre a China (letalidade policial no Brasil), em analogias falsas (fim da escala 6x1 comparado à abolição da escravidão) e em causalidade sem sustentação (redução da dívida explicaria as 700 mil mortes). Também mostra incoerência ao se declarar contra a censura enquanto defende proibições amplas e minimiza o controle estatal da mídia na China.",
+            "evidencias": [
+              {
+                "timestamp": "1:32:10",
+                "trecho": "liberal não estuda história. Liberal tem dificuldade de sair do simples para o complexo",
+                "comentario": "Ad hominem coletivo: desqualifica o grupo adversário no lugar de responder ao argumento."
+              },
+              {
+                "timestamp": "1:05:40",
+                "trecho": "A China é uma ditadura? Vai viver numa favela no Brasil, você vai ver que é uma ditadura",
+                "comentario": "Tu quoque/desvio: responde à pergunta sobre Tiananmen e o Grande Salto apontando problemas do Brasil."
+              },
+              {
+                "timestamp": "1:53:10",
+                "trecho": "as pessoas que são contra o fim das escravizadas por 1, elas seriam contra o fim da escravidão",
+                "comentario": "Falsa analogia com ataque às intenções de quem discorda."
+              },
+              {
+                "timestamp": "1:20:20",
+                "trecho": "a dívida pública diminuiu na época da pandemia. Isso também explica um pouco as 700 mil mortes",
+                "comentario": "Falsa causa: estabelece relação causal sem demonstração."
+              },
+              {
+                "timestamp": "1:05:20",
+                "trecho": "A própria CIA fala que não houve massacre. Pode procurar na internet",
+                "comentario": "Apelo à autoridade, invocado de forma vaga e sem verificação."
+              },
+              {
+                "timestamp": "1:49:30",
+                "trecho": "Uma coisa que é impressionante, eles não escondem que eles não gostam de pobre",
+                "comentario": "Ad hominem/espantalho: atribui má intenção no lugar de rebater o caso do Liceu."
+              },
+              {
+                "timestamp": "0:36:00",
+                "trecho": "A China decidiu entrar na globalização de forma ativa, obrigando as empresas estrangeiras a transferir tecnologia",
+                "comentario": "Argumento substantivo e encadeado sobre política industrial. Ponto positivo."
+              },
+              {
+                "timestamp": "2:30:55",
+                "trecho": "Faz no Brasil, organiza uma guerrilha no Brasil, tenta tomar poder",
+                "comentario": "Espantalho: troca a pergunta sobre protesto e votação por guerrilha armada. Também conflita com o \"sou contra a censura\" dito logo depois."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 4.25,
+        "divergencia": 0.5,
+        "revisar": false
+      },
+      "engajamento": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 6.0,
+            "justificativa": "Debatedor 1 respondeu a muitos pontos concretos da oponente: a culpa de Dilma pela crise, o crescimento chinês, a taxa de juros e os calotes, a captura do Banco Central, o teto de gastos e a desestatização, quase sempre com contra-argumentos e números. Também fez perguntas bem direcionadas, como a da venda de ações do BB. Mas parte dos argumentos dela foi descartada sem análise, como o índice de liberdade econômica, chamado de 'piada'. Ele também atacou com frequência uma versão caricata dos 'liberais' ('liberal não estuda história', 'não gostam de pobre'). Quando foi questionado sobre ditadura e Tiananmen, desviou para outros temas, como a violência policial no Brasil e as guerras dos EUA, em vez de responder diretamente. Além disso, distorceu o exemplo do Liceu Coração de Jesus ao chamá-lo de 'colégio pra rico'.",
+            "evidencias": [
+              {
+                "timestamp": "0:24:00",
+                "trecho": "Taxa de juros é o seguinte: é o sequestro do Banco Central pelo sistema financeiro",
+                "comentario": "Contesta diretamente a explicação dela de que os juros altos vêm de um Estado inchado."
+              },
+              {
+                "timestamp": "0:34:17",
+                "trecho": "A China, o centro da sua economia são 96 conglomerados empresariais estatais públicos.",
+                "comentario": "Responde com dados à tese dela de que a China cresceu pela abertura e pelo capitalismo."
+              },
+              {
+                "timestamp": "0:42:07",
+                "trecho": "O interessante que você colocou aqui é o seguinte, de que o Estado brasileiro é capturado, mas o Banco Central não é.",
+                "comentario": "Resume o argumento da oponente e aponta uma incoerência nele: bom engajamento."
+              },
+              {
+                "timestamp": "1:18:21",
+                "trecho": "Esse gráfico de liberdade econômica, Debatedor 2, é uma piada, né?",
+                "comentario": "Descarta o dado apresentado por ela apelando à autoridade, sem refutar o conteúdo."
+              },
+              {
+                "timestamp": "1:03:52",
+                "trecho": "Agora, ninguém fala, nenhum liberal no Brasil fala, por exemplo, o quanto que é, por quanto de que é que a polícia mata no Brasil.",
+                "comentario": "Diante da pergunta sobre Tiananmen e ditadura, muda o foco para outro tema (whataboutism)."
+              },
+              {
+                "timestamp": "1:31:38",
+                "trecho": "Liberal tem dificuldade de sair do simples para o complexo. Hoje o liberal brasileiro fala que o caminho brasileiro é o Paraguai e o Milei",
+                "comentario": "Responde a uma caricatura genérica dos liberais, não ao argumento específico da oponente."
+              },
+              {
+                "timestamp": "1:48:50",
+                "trecho": "Ah, mas o exemplo é o Liceu lá do Coração de Jesus e tal, que é um colégio pra rico, né?",
+                "comentario": "Distorce o exemplo dela, que tratava de alunos da rede pública atendidos a custo menor."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 5.5,
+            "justificativa": "Em vários momentos rebate o conteúdo do oponente com argumentos e dados: contesta a premissa da pergunta sobre Dilma, explica a crise de 2015, compara o número de estatais com os EUA e responde sobre o papel do Estado na China, sobre poupança e sobre leis trabalhistas. Também desafia a oponente com exemplos históricos. Mas, nas perguntas sobre ditadura, Tiananmen e censura, troca a resposta direta por comparações com os EUA, com Israel e com a violência policial nas favelas. Além disso, generaliza e desqualifica os 'liberais' ('não estuda história', 'indigência intelectual') e acusa a oponente de usar 'espantalhos' em vez de responder ao argumento concreto dela, sobre alternância de poder.",
+            "evidencias": [
+              {
+                "timestamp": "0:15:37",
+                "trecho": "Eu nunca disse que a Dilma foi uma grande presidente da República",
+                "comentario": "Contesta a premissa da pergunta e depois explica a crise de 2015."
+              },
+              {
+                "timestamp": "0:25:09",
+                "trecho": "Estados Unidos tem mais de 6 mil empresas com participação do Estado",
+                "comentario": "Responde ao argumento do 'Estado inchado' com dado comparativo."
+              },
+              {
+                "timestamp": "0:34:17",
+                "trecho": "A China, o centro da sua economia são 96 conglomerados empresariais estatais públicos",
+                "comentario": "Rebate ponto a ponto a leitura da oponente sobre o crescimento chinês."
+              },
+              {
+                "timestamp": "1:39:02",
+                "trecho": "Poupança é investimento, pessoal",
+                "comentario": "Contra-argumenta diretamente o ponto da oponente sobre poupança e gastos."
+              },
+              {
+                "timestamp": "1:02:47",
+                "trecho": "Vai viver numa favela no Brasil, você vai ver que é uma ditadura",
+                "comentario": "Desvia da pergunta sobre Tiananmen e o Grande Salto com uma comparação."
+              },
+              {
+                "timestamp": "1:23:09",
+                "trecho": "Então quem defende ditadura aqui é você, Debatedor 1",
+                "comentario": "Inverte a acusação em vez de responder à pergunta sobre seu apoio a regimes autoritários."
+              },
+              {
+                "timestamp": "1:31:38",
+                "trecho": "Liberal tem dificuldade de sair do simples para o complexo",
+                "comentario": "Desqualificação genérica no lugar de engajar com o argumento sobre alternância de poder."
+              },
+              {
+                "timestamp": "2:28:16",
+                "trecho": "Organiza uma guerrilha nos Estados Unidos, tenta tomar poder",
+                "comentario": "Distorce o ponto da oponente, que falava em protestar e pedir voto, tratando-o como luta armada."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 5.75,
+        "divergencia": 0.5,
+        "revisar": false
+      },
+      "civilidade": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 5.0,
+            "justificativa": "Abriu e fechou o debate com cordialidade e elogiou a educação da adversária. No meio do debate, porém, fez várias vezes comentários condescendentes sobre a competência dela, como \"estude\", \"fale de algo que você conheça\" e \"vira piada pronta\". Também generalizou ataques aos liberais (\"indigência intelectual\", \"liberal não estuda história\"). Interrompeu algumas vezes, inclusive avisando que ia interromper, e pressionou a adversária a pesquisar na internet durante o próprio tempo dela. Esse padrão recorrente de provocações e desqualificações pessoais sustenta uma nota intermediária.",
+            "evidencias": [
+              {
+                "timestamp": "0:21:03",
+                "trecho": "São duas coisas diferentes, eu tô vendo, vou interromper",
+                "comentario": "Interrompe a réplica da adversária e anuncia a interrupção."
+              },
+              {
+                "timestamp": "1:11:25",
+                "trecho": "Então sugiro, quando for discutir a China, estude, por favor, sabe? [...] porque vira piada pronta.",
+                "comentario": "Desqualifica a adversária pessoalmente, em vez de rebater o argumento."
+              },
+              {
+                "timestamp": "1:11:25",
+                "trecho": "Ou seja, fale de algo que você conheça, Debatedor 2, por favor",
+                "comentario": "Tom condescendente dirigido à pessoa."
+              },
+              {
+                "timestamp": "0:50:38",
+                "trecho": "Me causou surpresa você não saber disso, mas é, a moeda é fiduciária",
+                "comentario": "Ironia sobre o conhecimento da adversária."
+              },
+              {
+                "timestamp": "1:31:38",
+                "trecho": "Esse é o grau de indigência intelectual que os liberais estão entregando para o Brasil hoje.",
+                "comentario": "Ataque genérico e depreciativo ao grupo político da oponente."
+              },
+              {
+                "timestamp": "1:33:46",
+                "trecho": "Você foi secretária de desestatização, Debatedor 2, você tem que saber disso.",
+                "comentario": "Pressão insistente durante o tempo da adversária, sugerindo que ela pesquisasse na hora."
+              },
+              {
+                "timestamp": "2:23:18",
+                "trecho": "tirar a criança da sala quando discutir esse tema para colocar adulto",
+                "comentario": "Deboche sobre o nível do debate adversário."
+              },
+              {
+                "timestamp": "2:53:51",
+                "trecho": "Debatedor 2, gostei muito de bater com você. É muito raro a gente ter um encontro com pessoas educadas.",
+                "comentario": "Fechamento cordial e respeitoso, que atenua a nota."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 5.5,
+            "justificativa": "Abriu e fechou o debate com gentileza e elogiou a educação da oponente. Durante as rodadas, porém, foi condescendente várias vezes: desqualificou o conhecimento dela (\"fale de algo que você conheça\", \"me causou surpresa você não saber\") e fez generalizações depreciativas sobre liberais (\"indigência intelectual\", \"liberal não estuda história\"). Também interrompeu e usou o tempo da pergunta para fazer réplica, o que gerou confusão nas regras. Chamou terceiros de \"covarde\", \"moleque\" e \"picareta\". As provocações foram recorrentes, mas não houve hostilidade constante.",
+            "evidencias": [
+              {
+                "timestamp": "0:21:03",
+                "trecho": "São duas coisas diferentes, eu tô vendo, vou interromper,",
+                "comentario": "Interrupção declarada durante a réplica da oponente."
+              },
+              {
+                "timestamp": "1:11:25",
+                "trecho": "Ou seja, fale de algo que você conheça, Debatedor 1, por favor, sabe?",
+                "comentario": "Desqualificação pessoal da competência da oponente."
+              },
+              {
+                "timestamp": "0:50:38",
+                "trecho": "Me causou surpresa você não saber disso",
+                "comentario": "Tom condescendente."
+              },
+              {
+                "timestamp": "1:23:09",
+                "trecho": "os liberais é de uma indigência intelectual absurda",
+                "comentario": "Ataque generalizado ao grupo político da oponente."
+              },
+              {
+                "timestamp": "1:23:09",
+                "trecho": "Então quem defende ditadura aqui é você, companheiro, não sou eu não.",
+                "comentario": "Inverte a acusação em tom de provocação pessoal."
+              },
+              {
+                "timestamp": "2:36:46",
+                "trecho": "O Bolsonaro é um covarde, é um moleque",
+                "comentario": "Insultos pessoais a terceiros."
+              },
+              {
+                "timestamp": "0:26:17",
+                "trecho": "Eu achava que era trépica.",
+                "comentario": "Usou o tempo da pergunta para uma réplica longa, desrespeitando o formato."
+              },
+              {
+                "timestamp": "2:53:51",
+                "trecho": "em nenhum momento nós nós nós eh ultrapassamos uma linha vermelha de falta de respeito",
+                "comentario": "Fechamento cordial e elogio à oponente."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 5.25,
+        "divergencia": 0.5,
+        "revisar": false
+      }
+    },
+    "marina-helena": {
+      "retorica": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 6.8,
+            "justificativa": "Organiza bem as respostas ('vamos lá, primeiro ponto'), deixa claras as bandeiras na apresentação (livre mercado, segurança, reforma do Judiciário) e usa exemplos concretos e fáceis de lembrar: Abreu e Lima superfaturada, a Dona Tamires sem acesso a Brasília, o Liceu Coração de Jesus, o autoatendimento nos supermercados. A resposta sobre a escala 6x1 segue uma estrutura clara de tese, mecanismo e conclusão. Por outro lado, ficou visivelmente confusa com o formato do debate, travou diante da pergunta sobre a venda de ações do Banco do Brasil, às vezes perde o raciocínio por tentar rebater muitos pontos de uma vez e repete chavões ('gastança', 'herança maldita'). No geral é clara, mas tem momentos dispersos.",
+            "evidencias": [
+              {
+                "timestamp": "0:07:48",
+                "trecho": "Minhas principais bandeiras são como brasileira, né? Eu acredito em um livre mercado, eu acredito que o Estado brasileiro é grande demais",
+                "comentario": "Teses apresentadas de forma direta já na abertura."
+              },
+              {
+                "timestamp": "0:21:05",
+                "trecho": "Abreu e Lima, 9 vezes superfaturada. Comperj virou sucata.",
+                "comentario": "Exemplo concreto e fácil de memorizar para sustentar o argumento."
+              },
+              {
+                "timestamp": "0:29:04",
+                "trecho": "Quanto maior o tamanho do Estado, maior o pernil, mais ele atrai moscas. Você acha que lá em Brasília... algum dia a Dona Tamires",
+                "comentario": "Metáfora e personagem cotidiano tornam o argumento acessível ao público leigo."
+              },
+              {
+                "timestamp": "1:53:37",
+                "trecho": "Os grandes, eles têm um jeito, eles vão robotizar... Então os grandes vão robotizar, os pequenos vão quebrar",
+                "comentario": "Estrutura clara de causa e efeito, com exemplo do dia a dia."
+              },
+              {
+                "timestamp": "0:28:13",
+                "trecho": "Deixa eu pensar se eu quero responder, porque eu queria quase- eu vou começar com a resposta dele",
+                "comentario": "Confusão com o formato atrasa a fala e quebra o ritmo."
+              },
+              {
+                "timestamp": "1:33:56",
+                "trecho": "Não sei, porque eu acho que eu acho que eu acho que eu acho que eu acho",
+                "comentario": "Trava diante de uma pergunta inesperada e perde a fluidez."
+              },
+              {
+                "timestamp": "0:46:44",
+                "trecho": "Bom, vamos lá. Tem tanta coisa que a gente tem que falar.",
+                "comentario": "Às vezes se dispersa ao tentar rebater muitos pontos de uma vez."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 6.8,
+            "justificativa": "A apresentação tem teses claras e enumeradas: livre mercado, segurança e reforma do Judiciário. Ao longo do debate, usa exemplos concretos e fáceis de lembrar para o público leigo, como o superfaturamento de Abreu e Lima, a renda de 2013 só recuperada em 2024, a 'Dona Tamires' e a metáfora do pernil que atrai moscas. Também explica de forma didática o mecanismo dos juros (calotes, risco e gasto público). Perde pontos porque se confunde com a ordem das falas, repete bastante a fórmula 'foi tentado e deu errado' e às vezes começa várias respostas sem fechar todas. Diante da pergunta específica sobre as ações do Banco do Brasil, trava ('eu acho que eu acho que...') e não consegue responder.",
+            "evidencias": [
+              {
+                "timestamp": "0:07:30",
+                "trecho": "Minhas principais bandeiras são como brasileira, né? Eu acredito em um livre mercado, eu acredito que o Estado brasileiro é grande demais",
+                "comentario": "Tese explícita logo na apresentação, seguida das demais bandeiras em sequência clara."
+              },
+              {
+                "timestamp": "0:14:25",
+                "trecho": "a renda do brasileiro média em 2013 só conseguiu ser restaurada em 2024, 11 anos depois",
+                "comentario": "Dado concreto e de fácil entendimento para sustentar a pergunta."
+              },
+              {
+                "timestamp": "0:21:05",
+                "trecho": "Abreu e Lima, 9 vezes superfaturada. Comperj virou sucata.",
+                "comentario": "Exemplo concreto e marcante para ilustrar a crítica ao desenvolvimentismo."
+              },
+              {
+                "timestamp": "0:29:04",
+                "trecho": "Quanto maior o tamanho do Estado, maior o pernil, mais ele atrai moscas.",
+                "comentario": "Metáfora acessível e persuasiva, acompanhada do exemplo da 'Dona Tamires'."
+              },
+              {
+                "timestamp": "0:37:39",
+                "trecho": "Por que que você acredita que as taxas de juros no Brasil são altas? Desenvolve aí o seu raciocínio",
+                "comentario": "Pergunta bem amarrada a uma explicação prévia sobre calotes e juros de longo prazo, mas a fala anterior é longa e anuncia vários pontos."
+              },
+              {
+                "timestamp": "0:28:13",
+                "trecho": "Deixa eu pensar se eu quero responder, porque eu queria quase- eu vou começar com a resposta dele",
+                "comentario": "Confusão com a dinâmica do debate, o que quebra a fluidez."
+              },
+              {
+                "timestamp": "1:33:56",
+                "trecho": "Não sei, porque eu acho que eu acho que eu acho que eu acho que eu acho que eu acho",
+                "comentario": "Trava diante da pergunta específica. Depois admite com franqueza que não sabe, mas o momento prejudica a clareza."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 6.8,
+        "divergencia": 0.0,
+        "revisar": false
+      },
+      "veracidade": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 6.5,
+            "justificativa": "A maioria dos dados macroeconômicos está correta: queda de cerca de 7% do PIB em 2015–16, inflação de cerca de 80% num mês em 1990, histórico de 9 calotes externos, plano de investimento de cerca de US$200 bi da Petrobras, redução da dívida/PIB no governo Bolsonaro, horas trabalhadas na China, gasto de cerca de 6% do PIB em educação e a condenação de Lula por 9 juízes. Também houve falsas relevantes: os EUA seriam o único país a aumentar a produção de petróleo, e Lula aumentaria a carga tributária em quase 10% do PIB. Há imprecisões: meta de inflação de 4% (era 4,5%), Abreu e Lima '9 vezes superfaturada', 3 de cada 10 reais do Bolsa Família em bets e o juro real de 2% após o teto.",
+            "evidencias": [
+              {
+                "timestamp": "0:14:25",
+                "trecho": "A gente tá falando de 7 pontos percentuais da produção, do PIB que despencou.",
+                "comentario": "Correto: a recessão de 2015–16 acumulou cerca de -7%."
+              },
+              {
+                "timestamp": "0:37:39",
+                "trecho": "9 calotes externos, tivemos confisco, calote interno. Aqui a gente já teve 80% de inflação num mês.",
+                "comentario": "Correto: a contagem de Reinhart-Rogoff e o IPC de março de 1990."
+              },
+              {
+                "timestamp": "0:20:44",
+                "trecho": "Abreu e Lima, 9 vezes superfaturada.",
+                "comentario": "Impreciso: o custo subiu cerca de 8 vezes, mas o aumento não se resume a superfaturamento."
+              },
+              {
+                "timestamp": "0:52:44",
+                "trecho": "o único país que teve aumento da produção de petróleo a nível global foi os Estados Unidos",
+                "comentario": "Falso: Brasil, Guiana e Canadá, entre outros, também aumentaram a produção."
+              },
+              {
+                "timestamp": "0:49:18",
+                "trecho": "A meta era 4%, a inflação foi em média de 6%",
+                "comentario": "Impreciso: a meta era 4,5%; a média de cerca de 6% está certa."
+              },
+              {
+                "timestamp": "2:00:25",
+                "trecho": "nesse governo do Lula, ele vai aumentar a carga tributária em quase 10% do PIB",
+                "comentario": "Falso: um aumento dessa ordem não existe nos dados."
+              },
+              {
+                "timestamp": "2:33:23",
+                "trecho": "A condenação do Lula aconteceu por 9 juízes em 3 instâncias.",
+                "comentario": "Correto: Moro, 3 desembargadores do TRF-4 e 5 ministros do STJ."
+              }
+            ],
+            "afirmacoes": [
+              {
+                "timestamp": "0:14:25",
+                "afirmacao": "O PIB caiu cerca de 7 pontos na crise do governo Dilma",
+                "veredito": "verdadeira",
+                "explicacao": "-3,5% em 2015 e -3,3% em 2016."
+              },
+              {
+                "timestamp": "0:14:25",
+                "afirmacao": "A renda média de 2013 só foi recuperada em 2024",
+                "veredito": "verdadeira",
+                "explicacao": "O PIB per capita e a renda real só voltaram aos níveis de 2013–14 por volta de 2024."
+              },
+              {
+                "timestamp": "0:20:44",
+                "afirmacao": "A Petrobras anunciou um programa de investimento de cerca de US$200 bi, o maior do setor",
+                "veredito": "verdadeira",
+                "explicacao": "O Plano 2010–14 previa cerca de US$224 bi."
+              },
+              {
+                "timestamp": "0:20:44",
+                "afirmacao": "Abreu e Lima foi 9 vezes superfaturada",
+                "veredito": "imprecisa",
+                "explicacao": "O custo passou de cerca de US$2,5 bi para cerca de US$18 bi, mas superfaturamento é só parte disso."
+              },
+              {
+                "timestamp": "0:37:39",
+                "afirmacao": "O Brasil teve 9 calotes externos e 80% de inflação num mês",
+                "veredito": "verdadeira",
+                "explicacao": "Contagem de Reinhart-Rogoff; IPC de março de 1990 em torno de 82%."
+              },
+              {
+                "timestamp": "0:49:18",
+                "afirmacao": "No governo Dilma a meta de inflação era 4% e a média foi 6%",
+                "veredito": "imprecisa",
+                "explicacao": "A meta era 4,5%; a média de cerca de 6% está correta."
+              },
+              {
+                "timestamp": "0:52:44",
+                "afirmacao": "Com o teto de gastos, o juro real caiu de quase 9% para 2%",
+                "veredito": "imprecisa",
+                "explicacao": "Os 2% eram a Selic nominal em 2020; o juro real chegou a ser negativo, e a queda teve outras causas."
+              },
+              {
+                "timestamp": "0:52:44",
+                "afirmacao": "No governo Bolsonaro a dívida terminou 3,6 pontos menor do que começou",
+                "veredito": "verdadeira",
+                "explicacao": "A dívida bruta (DBGG) foi de cerca de 75% em 2018 para cerca de 72% em 2022."
+              },
+              {
+                "timestamp": "0:52:44",
+                "afirmacao": "Os EUA foram o único país a aumentar a produção de petróleo",
+                "veredito": "falsa",
+                "explicacao": "Brasil, Guiana, Canadá e outros também aumentaram."
+              },
+              {
+                "timestamp": "0:52:44",
+                "afirmacao": "Os EUA têm 3 vezes a renda da China, e a China tem renda parecida com a do Brasil",
+                "veredito": "verdadeira",
+                "explicacao": "Vale em PPC; no câmbio nominal a diferença é maior."
+              },
+              {
+                "timestamp": "1:53:37",
+                "afirmacao": "Na China se trabalham cerca de 48 horas por semana, contra 39 no Brasil",
+                "veredito": "verdadeira",
+                "explicacao": "Compatível com o NBS da China e a PNAD."
+              },
+              {
+                "timestamp": "1:42:59",
+                "afirmacao": "O Brasil gasta cerca de 6% do PIB em educação, mais que a média da OCDE",
+                "veredito": "verdadeira",
+                "explicacao": "Cerca de 5,5–6% do PIB, acima da média da OCDE."
+              },
+              {
+                "timestamp": "1:56:52",
+                "afirmacao": "De cada R$10 do Bolsa Família, R$3 vão para bets",
+                "veredito": "imprecisa",
+                "explicacao": "Pela nota do BC de 2024, foi cerca de 21% (R$3 bi de R$14 bi)."
+              },
+              {
+                "timestamp": "2:00:25",
+                "afirmacao": "O governo Lula vai aumentar a carga tributária em quase 10% do PIB",
+                "veredito": "falsa",
+                "explicacao": "A variação da carga é de poucos pontos percentuais, no máximo."
+              },
+              {
+                "timestamp": "2:33:23",
+                "afirmacao": "Lula foi condenado por 9 juízes em 3 instâncias",
+                "veredito": "verdadeira",
+                "explicacao": "1 juiz de primeira instância, 3 desembargadores do TRF-4 e 5 ministros do STJ."
+              }
+            ]
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 6.0,
+            "justificativa": "Boa parte das afirmações verificáveis está correta ou próxima do real: queda do PIB em 2015-16, histórico de calotes e hiperinflação, gasto com educação acima da média da OCDE, Bolsa Família perto de 1,5% do PIB, jornada média na China maior que no Brasil e as nove condenações de Lula. Há porém imprecisões frequentes: meta de inflação, número de desempregados, a expressão 'superfaturada 9 vezes', a proporção do Bolsa Família gasta em bets e a Lei das Estatais. Duas afirmações relevantes são falsas: a de que o governo Lula aumentaria a carga tributária em quase 10% do PIB e a de que os EUA foram o único país a aumentar a produção de petróleo.",
+            "evidencias": [
+              {
+                "timestamp": "0:14:25",
+                "trecho": "A gente tá falando de 7 pontos percentuais da produção, do PIB que despencou. Nós tivemos 4 milhões a mais de desempregados.",
+                "comentario": "A queda de cerca de 7% do PIB está correta. O aumento do desemprego, porém, foi bem maior que 4 milhões."
+              },
+              {
+                "timestamp": "0:49:18",
+                "trecho": "A meta era 4%, a inflação foi em média de 6%",
+                "comentario": "A média está próxima do real, mas a meta era de 4,5%. É uma imprecisão menor."
+              },
+              {
+                "timestamp": "0:52:44",
+                "trecho": "o único país que teve aumento da produção de petróleo a nível global foi os Estados Unidos",
+                "comentario": "É falso: Brasil, Guiana, Canadá e outros países também aumentaram a produção."
+              },
+              {
+                "timestamp": "2:00:25",
+                "trecho": "nesse governo do Lula, ele vai aumentar a carga tributária em quase 10% do PIB",
+                "comentario": "É falso e muito exagerado. A variação da carga tributária no período foi de poucos pontos percentuais."
+              },
+              {
+                "timestamp": "1:56:52",
+                "trecho": "de cada R$10 que vai para o Bolsa Família, R$10 que vai pro Bolsa Família, 3 são gastos em bets",
+                "comentario": "O dado do Banco Central (ago/2024) aponta cerca de 20%. A proporção citada está exagerada."
+              },
+              {
+                "timestamp": "1:53:37",
+                "trecho": "48 horas versus 39 vive no Brasil",
+                "comentario": "Os números são compatíveis com as estatísticas oficiais dos dois países."
+              },
+              {
+                "timestamp": "2:33:23",
+                "trecho": "A condenação do Lula aconteceu por 9 juízes em 3 instâncias.",
+                "comentario": "Está correto: 1 juiz na primeira instância, 3 no TRF4 e 5 no STJ."
+              }
+            ],
+            "afirmacoes": [
+              {
+                "timestamp": "0:14:25",
+                "afirmacao": "O PIB caiu cerca de 7 pontos percentuais na crise do governo Dilma",
+                "veredito": "verdadeira",
+                "explicacao": "A recessão de 2015-16 somou queda de cerca de 7% do PIB."
+              },
+              {
+                "timestamp": "0:14:25",
+                "afirmacao": "Houve 4 milhões a mais de desempregados",
+                "veredito": "imprecisa",
+                "explicacao": "Os desocupados passaram de cerca de 6,5 milhões para mais de 12 milhões, um aumento maior que o citado."
+              },
+              {
+                "timestamp": "0:20:44",
+                "afirmacao": "A Petrobras anunciou um programa de investimento de cerca de US$ 200 bilhões",
+                "veredito": "verdadeira",
+                "explicacao": "O plano de negócios 2010-2014 previa cerca de US$ 224 bilhões."
+              },
+              {
+                "timestamp": "0:20:44",
+                "afirmacao": "Abreu e Lima foi 9 vezes superfaturada",
+                "veredito": "imprecisa",
+                "explicacao": "O custo subiu cerca de 8 vezes em relação ao orçamento inicial, mas isso não equivale a superfaturamento de 9 vezes."
+              },
+              {
+                "timestamp": "0:49:18",
+                "afirmacao": "Meta de inflação de 4% e média de 6% no governo Dilma",
+                "veredito": "imprecisa",
+                "explicacao": "A meta era de 4,5%. A média de cerca de 6% vale para o primeiro mandato."
+              },
+              {
+                "timestamp": "0:52:44",
+                "afirmacao": "O Brasil saiu do governo Bolsonaro com dívida 3,6 pontos menor",
+                "veredito": "verdadeira",
+                "explicacao": "A dívida bruta passou de cerca de 75% para cerca de 72-73% do PIB entre 2018 e 2022."
+              },
+              {
+                "timestamp": "0:52:44",
+                "afirmacao": "Os EUA foram o único país que aumentou a produção de petróleo",
+                "veredito": "falsa",
+                "explicacao": "Vários países também aumentaram a produção, entre eles Brasil, Guiana e Canadá."
+              },
+              {
+                "timestamp": "0:39:42",
+                "afirmacao": "O Brasil teve 9 calotes externos e já teve 80% de inflação num mês",
+                "veredito": "verdadeira",
+                "explicacao": "Reinhart-Rogoff contam 9 calotes externos. Em março de 1990 a inflação mensal passou de 80%."
+              },
+              {
+                "timestamp": "1:01:11",
+                "afirmacao": "O Grande Salto Adiante gerou cerca de 40 milhões de mortos de fome",
+                "veredito": "verdadeira",
+                "explicacao": "As estimativas acadêmicas variam de 15 a 45 milhões, e o número citado está dentro dessa faixa."
+              },
+              {
+                "timestamp": "1:42:59",
+                "afirmacao": "O Brasil gasta cerca de 6% do PIB com educação, mais que a OCDE",
+                "veredito": "verdadeira",
+                "explicacao": "O Brasil gasta cerca de 5,5-6% do PIB, acima da média da OCDE (cerca de 5%)."
+              },
+              {
+                "timestamp": "1:56:52",
+                "afirmacao": "3 de cada 10 reais do Bolsa Família vão para bets",
+                "veredito": "imprecisa",
+                "explicacao": "O estudo do Banco Central indicou cerca de 20%."
+              },
+              {
+                "timestamp": "2:00:25",
+                "afirmacao": "O governo Lula vai aumentar a carga tributária em quase 10% do PIB; o Bolsa Família custa 1,5% do PIB",
+                "veredito": "falsa",
+                "explicacao": "O dado de 1,5% do PIB para o Bolsa Família está correto. Já o aumento de quase 10% do PIB na carga tributária é falso."
+              },
+              {
+                "timestamp": "1:53:37",
+                "afirmacao": "Na China se trabalham 48 horas semanais em média, contra 39 no Brasil",
+                "veredito": "verdadeira",
+                "explicacao": "Os números são compatíveis com o NBS chinês e o IBGE."
+              },
+              {
+                "timestamp": "2:33:23",
+                "afirmacao": "Lula foi condenado por 9 juízes em 3 instâncias",
+                "veredito": "verdadeira",
+                "explicacao": "Foram 1 juiz em primeira instância, 3 desembargadores no TRF4 e 5 ministros no STJ."
+              },
+              {
+                "timestamp": "2:38:49",
+                "afirmacao": "Lewandowski anulou a Lei das Estatais com uma canetada",
+                "veredito": "imprecisa",
+                "explicacao": "Foi uma liminar que suspendeu trechos da lei, e não uma anulação."
+              }
+            ]
+          }
+        ],
+        "nota": 6.25,
+        "divergencia": 0.5,
+        "revisar": false
+      },
+      "pertinencia": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 6.5,
+            "justificativa": "Respondeu de forma direta às perguntas do mediador e da plateia: educação, 6x1, bets, impostos/desigualdade, Dilma no BRICS e Plano Safra. Também respondeu bem à pergunta sobre o teto de gastos. Nas perguntas do adversário, as respostas foram com frequência parciais. Sobre um país desenvolvido via livre mercado, adiou a resposta e citou 'Estados Unidos' só de passagem. Sobre a TAG/NTS, falou do balanço geral das estatais sem tratar do caso. Na venda de ações do BB ao BTG, admitiu não saber, o que é honesto, mas não respondeu. Na pergunta sobre a política externa dos EUA e a promessa de Flávio Bolsonaro, usou a maior parte do tempo para rebater mídia e STF e respondeu em uma frase, voltando-se depois para a China.",
+            "evidencias": [
+              {
+                "timestamp": "0:41:46",
+                "trecho": "Estados Unidos, mas a gente vai chegar nisso depois.",
+                "comentario": "A pergunta sobre um país que se desenvolveu com livre mercado só é respondida de passagem e com atraso: resposta parcial."
+              },
+              {
+                "timestamp": "0:52:44",
+                "trecho": "Lógico que chegou ao setor privado, foi exatamente o teto de gasto que permitiu que a taxa de juro real do Brasil viesse de quase 9%",
+                "comentario": "Resposta direta à pergunta sobre o teto de gastos."
+              },
+              {
+                "timestamp": "1:13:33",
+                "trecho": "Mas eu vou começar mostrando alguns gráficos aqui para nossa audiência.",
+                "comentario": "Perguntada sobre a TAG/NTS, começa por gráficos não relacionados e trata só das estatais em geral, sem abordar o caso."
+              },
+              {
+                "timestamp": "1:34:05",
+                "trecho": "É, não faço a menor ideia, não sei que operação foi essa.",
+                "comentario": "Não responde à pergunta sobre o BB/BTG, embora admita o desconhecimento com transparência."
+              },
+              {
+                "timestamp": "2:43:04",
+                "trecho": "É, não, não acho que a gente tem que entregar o país para ninguém, né? Muito menos para China.",
+                "comentario": "Responde de forma breve à pergunta sobre EUA e Flávio Bolsonaro, depois de longo desvio para mídia e STF, e sem tratar das terras raras."
+              },
+              {
+                "timestamp": "1:42:59",
+                "trecho": "Minha proposta para melhorar a educação no Brasil é ter direito de escolha",
+                "comentario": "Resposta direta e com proposta concreta à pergunta do mediador."
+              },
+              {
+                "timestamp": "1:53:37",
+                "trecho": "Eu seria contrária por um principal fator.",
+                "comentario": "Posicionamento claro e justificado sobre a escala 6x1."
+              },
+              {
+                "timestamp": "2:00:25",
+                "trecho": "Corta os impostos. A minha resposta para ela é essa: cortar imposto.",
+                "comentario": "Resposta direta à pergunta da plateia sobre desigualdade."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 6.5,
+            "justificativa": "Respondeu diretamente às perguntas do mediador e da plateia: educação, escala 6x1, bets, impostos e desigualdade, Dilma no BRICS, retorno dos impostos nos EUA. Com as perguntas mais incômodas do adversário, o desempenho foi mais fraco. Na pergunta sobre um país que chegou à fronteira tecnológica com livre comércio, primeiro retomou o ponto anterior e só depois citou os EUA, de passagem. Sobre a TAG/NTS, deu o balanço geral das estatais, sem tratar dos casos citados. Sobre a venda de ações do BB ao BTG, admitiu que não sabia e passou a outro tema. Na pergunta sobre a política externa dos EUA, Flávio Bolsonaro e terras raras, gastou a maior parte do tempo com mídia e STF e respondeu só no final, de forma breve, desviando para a China. Sobre o Plano Safra, não disse se deveria ser zerado.",
+            "evidencias": [
+              {
+                "timestamp": "0:29:04",
+                "trecho": "Essa forma de perseguir um grande projeto do Estado proporcionando um o desenvolvimento de uma indústria brasileira de ponta é exatamente o que o Brasil tentou diversas vezes",
+                "comentario": "Diante da pedida de um exemplo de país que se desenvolveu com livre comércio, critica o modelo do adversário em vez de dar o exemplo. Resposta parcial."
+              },
+              {
+                "timestamp": "0:52:44",
+                "trecho": "Lógico que chegou ao setor privado, foi exatamente o teto de gasto que permitiu que a taxa de juro real do Brasil viesse de quase 9% no governo Dilma para 2%",
+                "comentario": "Responde diretamente à pergunta sobre o teto de gastos."
+              },
+              {
+                "timestamp": "1:34:05",
+                "trecho": "É, não faço a menor ideia, não sei que operação foi essa.",
+                "comentario": "Admite que não conhece a operação do BB/BTG e não responde, embora prometa verificar depois."
+              },
+              {
+                "timestamp": "1:42:59",
+                "trecho": "Minha proposta para melhorar a educação no Brasil é ter direito de escolha",
+                "comentario": "Resposta direta e objetiva à pergunta do mediador sobre educação."
+              },
+              {
+                "timestamp": "1:53:37",
+                "trecho": "Eu seria contrária por um principal fator.",
+                "comentario": "Responde sem rodeios à pergunta incômoda sobre a escala 6x1."
+              },
+              {
+                "timestamp": "2:00:25",
+                "trecho": "Corta os impostos. A minha resposta para ela é essa: cortar imposto.",
+                "comentario": "Responde diretamente ao Super Chat."
+              },
+              {
+                "timestamp": "2:43:13",
+                "trecho": "É, não, não acho que a gente tem que entregar o país para ninguém, né? Muito menos para China.",
+                "comentario": "Só ao final do tempo trata da pergunta sobre EUA e Flávio Bolsonaro, de forma breve e desviando para a China. Resposta parcial."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 6.5,
+        "divergencia": 0.0,
+        "revisar": false
+      },
+      "argumentacao": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 5.5,
+            "justificativa": "Constrói alguns argumentos bem encadeados. A defesa da democracia baseada na alternância de poder é coerente. Também explica bem a ligação entre juros de longo prazo, risco fiscal e histórico de calotes, e admite com honestidade quando não sabe algo. Mesmo assim, comete falácias recorrentes. Associa a posição do oponente ao fascismo italiano só porque ambos defendem intervenção do Estado. Faz uma pergunta carregada ('por que você defende tanto ditaduras?'). Afirma, de forma genérica, que o modelo estatal 'deu errado todas as vezes'. Descarta o desenvolvimento chinês com o rótulo 'bons em copiar'. Por fim, conclui sem base que a posição do oponente é uma 'ditadura de mercado'. Comete menos ataques pessoais que o oponente.",
+            "evidencias": [
+              {
+                "timestamp": "1:28:11",
+                "trecho": "O fascismo na Itália era exatamente isso que você defende. [...] o nome disso é fascismo, Debatedor 1",
+                "comentario": "Culpa por associação e falsa equivalência: chama de fascismo qualquer intervenção do Estado e planejamento."
+              },
+              {
+                "timestamp": "1:21:02",
+                "trecho": "você não defende o Hamas porque é um regime inclusivo [...] por que que você defende tanto ditaduras?",
+                "comentario": "Pergunta carregada: parte do pressuposto de que o oponente defende ditaduras e junta Hamas, Cuba e China num mesmo bloco."
+              },
+              {
+                "timestamp": "0:29:04",
+                "trecho": "esse experimento já deu errado, deu errado todas as vezes que foi tentado no Brasil",
+                "comentario": "Generalização apressada: ignora os períodos de crescimento citados pelo oponente."
+              },
+              {
+                "timestamp": "0:29:04",
+                "trecho": "eles são bons em copiar. [...] carro elétrico copiado, painel solar copiado",
+                "comentario": "Generalização que desqualifica o desenvolvimento chinês sem enfrentar o argumento sobre o papel do Estado."
+              },
+              {
+                "timestamp": "0:29:04",
+                "trecho": "Então, o que você defende, no final das contas, é uma ditadura de mercado.",
+                "comentario": "Conclusão que não decorre das premissas apresentadas antes."
+              },
+              {
+                "timestamp": "1:07:55",
+                "trecho": "Porque precisa de alternância do poder. Porque se você não tiver a garantia de alternância no poder",
+                "comentario": "Argumento coerente e bem encadeado em defesa da democracia como critério."
+              },
+              {
+                "timestamp": "0:39:39",
+                "trecho": "A taxa de longo prazo ela é determinada pelo quê? Pela sua capacidade de se endividar.",
+                "comentario": "Raciocínio econômico bem encadeado (risco fiscal e histórico de calotes) para rebater a tese de que o Banco Central foi capturado."
+              },
+              {
+                "timestamp": "1:35:07",
+                "trecho": "realmente não sei, não gosto de falar do que eu não sei. Vou chutar aqui.",
+                "comentario": "Honestidade argumentativa: não inventa resposta. Mas a pergunta sobre a operação específica fica sem resposta."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 5.5,
+            "justificativa": "Apresenta argumentos encadeados em vários pontos, como juros de longo prazo, histórico de calotes, papel do Banco Central e o custo da democracia como garantia de alternância de poder. Também admite com honestidade quando não conhece um dado (a venda de ações do BB). Ainda assim, há falácias recorrentes: equipara intervenção estatal a fascismo (associação indevida), faz uma pergunta carregada que pressupõe a conclusão (\"por que você defende tanto ditaduras\"), exagera a posição do adversário a partir de uma postagem de aniversário e faz generalizações amplas (\"todas as vezes deu errado\"). Por isso, a argumentação é razoável, mas misturada com falácias recorrentes.",
+            "evidencias": [
+              {
+                "timestamp": "0:39:10",
+                "trecho": "o governo brasileiro tem uma história de calotes, né? 9 calotes externos, tivemos confisco",
+                "comentario": "Argumento causal bem encadeado sobre o prêmio de risco e os juros de longo prazo. Ponto positivo."
+              },
+              {
+                "timestamp": "1:29:30",
+                "trecho": "o nome disso é fascismo, Debatedor 2, o nome disso é fascismo",
+                "comentario": "Falsa equivalência/associação indevida: reduz planejamento e intervenção estatal a fascismo, o que valeria também para os EUA."
+              },
+              {
+                "timestamp": "1:22:40",
+                "trecho": "a minha pergunta vai ser exatamente essa: por que que você defende tanto ditadura?",
+                "comentario": "Pergunta carregada: pressupõe a conclusão que deveria ser demonstrada."
+              },
+              {
+                "timestamp": "0:14:25",
+                "trecho": "eu ouvi você já falando que a Dilma foi a melhor presidente que o Brasil já teve",
+                "comentario": "Espantalho leve: a posição é inferida de uma mensagem de aniversário (\"mulher mais importante\"), e o adversário a nega."
+              },
+              {
+                "timestamp": "0:30:40",
+                "trecho": "Quanto maior o estado, mais maior a chance dele ser capturado. E na história da humanidade foi provado que esse desenho estatal que você defende não funciona",
+                "comentario": "Generalização apressada: conclusão universal sem considerar os contraexemplos citados pelo oponente."
+              },
+              {
+                "timestamp": "1:30:50",
+                "trecho": "Então, quando a gente discute a questão de democracia [...] a gente precisa garantir a alternância de poder",
+                "comentario": "Argumento de princípio coerente e bem sustentado."
+              },
+              {
+                "timestamp": "1:35:07",
+                "trecho": "realmente não sei, não gosto de falar do que eu não sei",
+                "comentario": "Honestidade intelectual: evita chutar uma resposta."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 5.5,
+        "divergencia": 0.0,
+        "revisar": false
+      },
+      "engajamento": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 6.5,
+            "justificativa": "Debatedor 2 rebateu de forma direta e com dados vários argumentos do oponente. Contestou a tese de que Dilma 'não governou' (os efeitos econômicos são defasados e houve problemas na Petrobras). Respondeu à captura do Banco Central com a distinção entre juros de curto e de longo prazo e com o histórico de calotes. Respondeu à pergunta sobre o teto de gastos e à da desestatização com números, e admitiu com honestidade que não conhecia a operação do BB. Em alguns momentos, porém, atribuiu ao oponente posições que ele não defendeu: disse que ele considerava Cuba uma democracia e que ele defende o Hamas. Também equiparou o modelo dele ao fascismo. Respondeu de forma superficial ao desafio de citar um país que chegou à fronteira tecnológica com livre mercado e não discutiu a tese dele sobre financeirização.",
+            "evidencias": [
+              {
+                "timestamp": "0:21:05",
+                "trecho": "Você sabe muito bem que na economia não é assim, você não vira uma chavinha e de uma hora para outra tá funcionando",
+                "comentario": "Rebate diretamente o argumento dele de que a crise começou só com a política de 2015."
+              },
+              {
+                "timestamp": "0:37:39",
+                "trecho": "A taxa de longo prazo ela é determinada pelo quê? Pela sua capacidade de se endividar.",
+                "comentario": "Responde com argumento técnico à tese dele de que o Banco Central foi capturado."
+              },
+              {
+                "timestamp": "0:52:44",
+                "trecho": "foi exatamente o teto de gasto que permitiu que a taxa de juro real do Brasil viesse de quase 9% no governo Dilma para 2%",
+                "comentario": "Responde objetivamente à pergunta sobre o teto de gastos, com dados."
+              },
+              {
+                "timestamp": "0:52:44",
+                "trecho": "Por que que você não defende o exatamente o modelo americano? Se você fala tanto",
+                "comentario": "Usa o próprio argumento do oponente (a intervenção do Estado nos EUA) para contra-argumentar."
+              },
+              {
+                "timestamp": "1:28:11",
+                "trecho": "Cuba democracia? Já vou, pelo amor de Deus. Cuba democracia, cara?",
+                "comentario": "Atribui ao oponente uma afirmação que ele não fez: uma distorção."
+              },
+              {
+                "timestamp": "1:21:02",
+                "trecho": "você não defende o Hamas porque é um regime inclusivo",
+                "comentario": "Parte da premissa de que ele defende o Hamas, o que ele depois nega. Formula a pergunta a partir de uma versão caricata."
+              },
+              {
+                "timestamp": "1:28:11",
+                "trecho": "o nome disso é fascismo, Debatedor 1, o nome disso é fascismo.",
+                "comentario": "Equipara a defesa de planejamento estatal ao fascismo: um rótulo, não uma refutação."
+              },
+              {
+                "timestamp": "1:35:07",
+                "trecho": "realmente não sei, não gosto de falar do que eu não sei. Vou chutar aqui.",
+                "comentario": "Admite honestamente que não conhece o caso citado, mas não responde à pergunta."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 6.5,
+            "justificativa": "Responde com frequência aos pontos concretos do oponente: juros, China, teto de gastos, origem da moeda, 700 mil mortes na pandemia e o argumento do 'modelo americano'. Em geral traz contra-argumentos e dados. Também cita falas e escritos do oponente (o post sobre Dilma, o livro, a fala em outro podcast), o que mostra que acompanha as posições dele. Há, porém, simplificações do argumento adversário, como 'o que você defende é uma ditadura de mercado' e a equiparação do planejamento estatal ao fascismo. Na pergunta sobre a venda de ações do Banco do Brasil, admitiu que não sabia e não respondeu. Na pergunta sobre a TAG, trocou o caso específico por números agregados.",
+            "evidencias": [
+              {
+                "timestamp": "0:39:39",
+                "trecho": "a gente tem uma diferença entre a taxa de juros de curtíssimo prazo do Banco Central e a taxa de longo prazo",
+                "comentario": "Rebate com argumento técnico a tese do oponente de que o Banco Central foi capturado."
+              },
+              {
+                "timestamp": "0:47:01",
+                "trecho": "esse ponto de moeda estatal, isso não é verdade",
+                "comentario": "Responde diretamente a uma afirmação específica do oponente."
+              },
+              {
+                "timestamp": "0:52:44",
+                "trecho": "foi exatamente o teto de gasto que permitiu que a taxa de juro real do Brasil viesse de quase 9% no governo Dilma para 2%",
+                "comentario": "Responde à pergunta sobre o teto de gastos com dados."
+              },
+              {
+                "timestamp": "0:52:44",
+                "trecho": "Por que que você não defende o exatamente o modelo americano?",
+                "comentario": "Pega o exemplo dos EUA usado pelo oponente e o devolve como argumento."
+              },
+              {
+                "timestamp": "0:34:14",
+                "trecho": "o que você defende, no final das contas, é uma ditadura de mercado",
+                "comentario": "Rótulo simplificador da posição do oponente."
+              },
+              {
+                "timestamp": "1:28:11",
+                "trecho": "o nome disso é fascismo, Debatedor 2",
+                "comentario": "Equipara a defesa de planejamento estatal ao fascismo, uma versão caricata do argumento."
+              },
+              {
+                "timestamp": "1:34:05",
+                "trecho": "não faço a menor ideia, não sei que operação foi essa",
+                "comentario": "Deixa sem resposta uma pergunta específica sobre sua própria área de atuação."
+              },
+              {
+                "timestamp": "1:21:02",
+                "trecho": "Tá falando de morte pela doença, não tem nada a ver com- o que que tem isso a ver com a economia?",
+                "comentario": "Rebate a associação entre redução da dívida e mortes na pandemia."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 6.5,
+        "divergencia": 0.0,
+        "revisar": false
+      },
+      "civilidade": {
+        "rodadas": [
+          {
+            "rodada": 1,
+            "rotulo": "Debatedor 2",
+            "debatedor": "Debatedor 2",
+            "nota": 7.5,
+            "justificativa": "Manteve tom predominantemente respeitoso, criticou sobretudo ideias e reconheceu com humildade quando não sabia responder a uma pergunta. Houve alguns apartes curtos fora do seu tempo. Em certos momentos foi áspera, por exemplo ao enquadrar o oponente como defensor de ditaduras e do fascismo. Também indicou ter consultado o celular durante o debate, o que contraria a regra combinada. São momentos ásperos pontuais, sem hostilidade constante.",
+            "evidencias": [
+              {
+                "timestamp": "0:42:05",
+                "trecho": "O confisco foi o quê?",
+                "comentario": "Aparte curto durante a resposta do oponente."
+              },
+              {
+                "timestamp": "1:31:37",
+                "trecho": "Não houve uma festa ali não.",
+                "comentario": "Interjeição irônica no tempo do adversário."
+              },
+              {
+                "timestamp": "1:28:11",
+                "trecho": "Então, eu vivi pra ver isso, um comunista defendendo o fascismo",
+                "comentario": "Provocação áspera que rotula o oponente."
+              },
+              {
+                "timestamp": "1:21:02",
+                "trecho": "por que que você defende tanto ditaduras?",
+                "comentario": "Pergunta com enquadramento acusatório, embora ligada a posições que o oponente já havia expressado."
+              },
+              {
+                "timestamp": "1:53:37",
+                "trecho": "de acordo com o próprio governo que eu tava pesquisando aqui",
+                "comentario": "Indica consulta durante o debate, contrariando a regra de não usar o celular."
+              },
+              {
+                "timestamp": "1:35:07",
+                "trecho": "realmente não sei, não gosto de falar do que eu não sei. Vou chutar aqui",
+                "comentario": "Admite com honestidade que não sabe e se compromete a responder depois, sem atacar o oponente."
+              },
+              {
+                "timestamp": "2:17:14",
+                "trecho": "É mais desigual. Você pode dizer que é menos, é mais desigual.",
+                "comentario": "Interrompe a resposta do oponente com contestação."
+              }
+            ],
+            "afirmacoes": []
+          },
+          {
+            "rodada": 2,
+            "rotulo": "Debatedor 1",
+            "debatedor": "Debatedor 1",
+            "nota": 7.5,
+            "justificativa": "Em geral manteve um tom cordial e seguiu as regras de tempo. A confusão no começo veio de dúvida sobre as regras e houve pedido de desculpas. Admitiu com honestidade quando não sabia responder. Ainda assim, interrompeu algumas vezes fora do seu tempo e teve momentos ásperos: chamou o modelo defendido pelo oponente de fascismo e de \"historinha\" e trouxe um vídeo antigo dele sobre pena de morte. Essas falas atacam mais as ideias e o histórico público do adversário do que a pessoa, mas elevam a tensão.",
+            "evidencias": [
+              {
+                "timestamp": "0:42:05",
+                "trecho": "O confisco foi o quê?",
+                "comentario": "Interrupção curta durante o tempo de resposta do oponente."
+              },
+              {
+                "timestamp": "2:17:09",
+                "trecho": "Mais desigual ainda que Estados Unidos, né? E o Brasil bem mais.",
+                "comentario": "Interjeições repetidas em cima da fala do oponente."
+              },
+              {
+                "timestamp": "1:30:16",
+                "trecho": "o nome disso é fascismo, Debatedor 2, o nome disso é fascismo.",
+                "comentario": "Rótulo duro, mas aplicado à posição defendida, não à pessoa."
+              },
+              {
+                "timestamp": "0:29:04",
+                "trecho": "Porque tem esses seres iluminados, intelectuais, que acreditam que podem desenhar qualquer coisa",
+                "comentario": "Ironia direcionada ao campo intelectual do oponente."
+              },
+              {
+                "timestamp": "1:35:07",
+                "trecho": "realmente não sei, não gosto de falar do que eu não sei. Vou chutar aqui.",
+                "comentario": "Postura honesta e respeitosa diante de uma pergunta difícil."
+              },
+              {
+                "timestamp": "0:28:43",
+                "trecho": "Peço desculpa, viu?",
+                "comentario": "Reconhece a confusão sobre o tempo e pede desculpas."
+              }
+            ],
+            "afirmacoes": []
+          }
+        ],
+        "nota": 7.5,
+        "divergencia": 0.0,
+        "revisar": false
+      }
+    }
+  }
+}

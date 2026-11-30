@@ -1,0 +1,16 @@
+slug: 3-irmaos-elias-x-marina
+titulo: "Elias Jabbour x Marina Helena - 3 Irmãos"
+canal: 3 Irmãos
+formato: podcast-debate   # debate-formal | podcast-debate | podcast-entrevista | entrevista
+url: https://www.youtube.com/watch?v=552WvHu7n4s
+data: 2026-08-23
+num_falantes: 5           # 2 debatedores e 3 apresentadores, conforme a diarização
+participantes:
+  - debatedor: elias-jabbour
+    falante: D            # rótulo da transcrição (A, B, ...), conferido pelas falas
+  - debatedor: marina-helena
+    falante: C
+outros_falantes:
+  A: apresentador (mediação e regras)
+  B: apresentador
+  E: apresentador (tempo e patrocínios)

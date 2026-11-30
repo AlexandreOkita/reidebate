@@ -1,0 +1,560 @@
+{
+  "video": "3-irmaos-elias-x-marina",
+  "checado_em": "2026-11-30",
+  "metodo": "Cada afirmação listada pelo modelo nas duas rodadas foi agrupada e conferida com busca na web, priorizando fontes oficiais e imprensa. A nota de veracidade não foi recalculada com estes vereditos.",
+  "afirmacoes": [
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "0:25:09",
+      "afirmacao": "O Brasil tem dívida de cerca de 80% do PIB e juros de cerca de 14%.",
+      "veredito": "verdadeira",
+      "explicacao": "A dívida bruta do governo geral chegou a 82,5% do PIB em julho de 2026, e o Copom baixou a Selic para 14% em 5 de agosto de 2026.",
+      "fontes": [
+        {
+          "titulo": "SBT News, dívida bruta em julho de 2026",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/divida-bruta-governo-sobe-para-82-5-do-pib-em-julho"
+        },
+        {
+          "titulo": "O Povo, Selic em 14%",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/08/05/selic-cai-para-14-e-confirma-expectativa-do-mercado.html"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "0:15:55",
+      "afirmacao": "O desemprego passou de 4,5% para 10% em dois ou três meses em 2015.",
+      "veredito": "falsa",
+      "explicacao": "A alta foi gradual. Pela PNAD Contínua, a desocupação foi de 6,5% no fim de 2014 para 9,0% no fim de 2015 e passou de 11% só em 2016.",
+      "fontes": [
+        {
+          "titulo": "IBGE, PNAD Contínua do 4º trimestre de 2015",
+          "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/15274-pnad-continua-taxa-de-desocupacao-foi-de-9-0-no-quarto-trimestre-de-2015-e-media-do-ano-fecha-em-8-6"
+        },
+        {
+          "titulo": "IBGE, trimestre encerrado em abril de 2016",
+          "url": "https://agenciadenoticias.ibge.gov.br/pt/agencia-sala-de-imprensa/15212-pnad-continua-taxa-de-desocupacao-foi-de-11-2-no-trimestre-encerrado-em-abril-de-2016.html?lang=pt-BR"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "0:15:55",
+      "afirmacao": "Dilma cortou de 20% a 40% dos gastos correntes.",
+      "veredito": "falsa",
+      "explicacao": "O contingenciamento de 2015 foi de R$ 69,9 bilhões, ampliado depois para R$ 79,4 bilhões, uma fração muito menor do gasto corrente.",
+      "fontes": [
+        {
+          "titulo": "Agência Brasil, corte ampliado para R$ 79,4 bi",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2015-07/governo-amplia-corte-no-orcamento-para-r-794-bilhoes"
+        },
+        {
+          "titulo": "Exame, corte de R$ 69,9 bi",
+          "url": "https://exame.com/economia/governo-corta-r-69-9-bi-do-orcamento-pac-perde-r-25-7-bi-2"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "0:24:00",
+      "afirmacao": "O mundo caminha para juros zero ou negativos.",
+      "veredito": "inverificavel",
+      "explicacao": "É uma previsão, não um fato verificável. No Brasil, a Selic estava em 14% na época do debate.",
+      "fontes": [
+        {
+          "titulo": "O Povo, Selic em 14%",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/08/05/selic-cai-para-14-e-confirma-expectativa-do-mercado.html"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "0:25:09",
+      "afirmacao": "Os EUA têm mais de 6 mil empresas com participação estatal, e o Brasil no máximo 500.",
+      "veredito": "inverificavel",
+      "explicacao": "A busca não encontrou uma base comparável que confirme ou desminta esses números.",
+      "fontes": []
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "0:34:17",
+      "afirmacao": "Não existe banco privado na China.",
+      "veredito": "falsa",
+      "explicacao": "Existem bancos privados na China. O China Minsheng Bank foi fundado com capital privado em 1996, e o regulador autorizou 17 bancos privados desde 2014, entre eles o WeBank (Tencent) e o MYbank (Ant).",
+      "fontes": [
+        {
+          "titulo": "China Minsheng Bank (Wikipedia)",
+          "url": "https://www.Wikipedia.org/wiki/Minsheng_Bank"
+        },
+        {
+          "titulo": "Caixin, bancos privados",
+          "url": "https://www.caixinglobal.com/2017-01-06/private-banks-urged-to-tighten-risk-management-101041405.html"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "0:34:17",
+      "afirmacao": "O núcleo da economia chinesa são 96 conglomerados estatais.",
+      "veredito": "verdadeira",
+      "explicacao": "A comissão que supervisiona as estatais centrais (SASAC) listava 96 grupos em 2025. O número varia um pouco com fusões.",
+      "fontes": [
+        {
+          "titulo": "SASAC (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/State-owned_Assets_Supervision_and_Administration_Commission_of_the_State_Council"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "0:42:07",
+      "afirmacao": "Não existe histórico de calote do Brasil na dívida interna.",
+      "veredito": "imprecisa",
+      "explicacao": "Não houve moratória formal dos títulos, mas o Plano Collor bloqueou cerca de 70% dos ativos financeiros, inclusive poupança e aplicações, por 18 meses, o que muitos tratam como calote interno.",
+      "fontes": [
+        {
+          "titulo": "Senado, 15 anos do confisco",
+          "url": "https://www2.senado.leg.br/jspui/bitstream/id/388393/1/noticia.htm"
+        },
+        {
+          "titulo": "Conjur, bloqueio do Plano Collor",
+          "url": "https://www.conjur.com.br/?p=540154"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "1:02:47",
+      "afirmacao": "Documentos da CIA dizem que não houve massacre na Paz Celestial.",
+      "veredito": "falsa",
+      "explicacao": "Documentos diplomáticos desclassificados registram muitos mortos. Um telegrama do embaixador britânico estimou pelo menos 10 mil civis mortos. O que historiadores discutem é se houve mortes dentro da própria praça.",
+      "fontes": [
+        {
+          "titulo": "Hong Kong Free Press, telegrama britânico",
+          "url": "https://hongkongfp.com/2017/12/21/declassified-chinese-official-said-least-10000-civilians-died-1989-tiananmen-massacre-documents-show/"
+        },
+        {
+          "titulo": "RFA, telegramas britânicos",
+          "url": "https://www.rfa.org/english/news/china/tianmen-revelations-12212017131357.html"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "1:02:47",
+      "afirmacao": "80% dos presos nos EUA são negros.",
+      "veredito": "falsa",
+      "explicacao": "Segundo o Bureau of Justice Statistics, 32% dos presos condenados em prisões estaduais e federais eram negros no fim de 2022.",
+      "fontes": [
+        {
+          "titulo": "BJS, Prisoners in 2022",
+          "url": "https://bjs.ojp.gov/press-release/prisoners-2022-statistical-tables"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "1:02:47",
+      "afirmacao": "A expectativa de vida na China era de 35 anos em 1949 e de cerca de 60 em 1978.",
+      "veredito": "verdadeira",
+      "explicacao": "Estudos estimam de 35 a 40 anos em 1949 e de 63 a 66 anos em 1978, um dos aumentos mais rápidos já registrados.",
+      "fontes": [
+        {
+          "titulo": "PMC, queda da mortalidade na China",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4331212"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "1:11:25",
+      "afirmacao": "A China tem 8 partidos políticos além do Partido Comunista.",
+      "veredito": "verdadeira",
+      "explicacao": "Existem oito “partidos democráticos”, mas eles precisam aceitar a liderança do Partido Comunista e não fazem oposição.",
+      "fontes": [
+        {
+          "titulo": "Democratic parties (China), Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Democratic_parties_(China)"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "1:18:21",
+      "afirmacao": "O Brasil diminuiu os gastos públicos para enfrentar a pandemia.",
+      "veredito": "falsa",
+      "explicacao": "O governo central teve déficit primário recorde de R$ 743 bilhões em 2020, puxado pelos gastos com a covid-19.",
+      "fontes": [
+        {
+          "titulo": "Agência Brasil, contas de 2020",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2021-01/deficit-primario-fecha-2020-melhor-que-o-previsto"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "1:31:38",
+      "afirmacao": "O Banco do Brasil vendeu ao BTG ativos de R$ 2,9 bilhões por R$ 371 milhões.",
+      "veredito": "imprecisa",
+      "explicacao": "Em 2020 o BB cedeu a um fundo do BTG uma carteira de crédito com valor contábil de R$ 2,9 bilhões, quase toda inadimplente havia mais de seis anos. O banco diz que os R$ 371 milhões foram o impacto positivo no resultado; críticos tratam o valor como o preço pago.",
+      "fontes": [
+        {
+          "titulo": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/grande-angular/bb-vende-carteira-de-credito-de-r-29-bilhoes-a-fundo-do-btg-pactual"
+        },
+        {
+          "titulo": "Congresso em Foco, resposta do BB",
+          "url": "https://www.congressoemfoco.com.br/economia/banco-do-brasil-diz-que-venda-a-fundo-do-btg-foi-feita-apos-concorrencia"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "2:03:41",
+      "afirmacao": "O Bolsa Família paga R$ 200.",
+      "veredito": "falsa",
+      "explicacao": "O valor mínimo por família é de R$ 600 desde 2023, com adicionais por criança e gestante.",
+      "fontes": [
+        {
+          "titulo": "Fast Company Brasil, valor em 2026",
+          "url": "https://fastcompanybrasil.com/money/qual-o-valor-do-bolsa-familia-em-2026/"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "2:14:36",
+      "afirmacao": "A China construiu cerca de 45 mil km de trem de alta velocidade em 20 anos.",
+      "veredito": "verdadeira",
+      "explicacao": "A rede chinesa de alta velocidade passou de 50 mil km em dezembro de 2025.",
+      "fontes": [
+        {
+          "titulo": "Dawn",
+          "url": "https://www.dawn.com/news/1963513"
+        },
+        {
+          "titulo": "People's Daily",
+          "url": "https://en.people.cn/n3/2026/0105/c90000-20410146.html"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "2:14:36",
+      "afirmacao": "Em 2007 só 4 cidades chinesas tinham metrô; hoje são 44.",
+      "veredito": "imprecisa",
+      "explicacao": "No fim de 2024, 54 cidades chinesas tinham transporte urbano sobre trilhos. A checagem não confirmou o número de 2007.",
+      "fontes": [
+        {
+          "titulo": "Governo chinês, dados de 2024",
+          "url": "https://english.www.gov.cn/archive/statistics/202501/30/content_WS679b5f38c6d0868f4e8ef492.html"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "1:39:02",
+      "afirmacao": "A taxa de investimento do Brasil é de cerca de 16,8% do PIB.",
+      "veredito": "verdadeira",
+      "explicacao": "Foi exatamente 16,8% do PIB em 2025, segundo o IBGE.",
+      "fontes": [
+        {
+          "titulo": "IBGE, PIB de 2025",
+          "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/45968-pib-cresce-2-3-em-2025-e-fecha-o-ano-em-r-12-7-trilhoes.html"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "1:39:02",
+      "afirmacao": "Carga tributária: EUA de 25% a 27%, Brasil 32%, União Europeia 40%.",
+      "veredito": "verdadeira",
+      "explicacao": "A carga brasileira foi de 32,4% do PIB em 2025, segundo o Tesouro. Os valores de EUA e União Europeia não foram conferidos nesta checagem.",
+      "fontes": [
+        {
+          "titulo": "Folha de Pernambuco, carga de 2025",
+          "url": "https://www.folhape.com.br/economia/carga-tributaria-do-brasil-sobe-para-324-do-pib-em-2025-maior-valor/479905/"
+        }
+      ]
+    },
+    {
+      "debatedor": "elias-jabbour",
+      "timestamp": "1:23:09",
+      "afirmacao": "Os EUA têm 50 milhões de pessoas em insegurança alimentar e 800 bases militares.",
+      "veredito": "imprecisa",
+      "explicacao": "A ordem de grandeza está certa: eram 47,4 milhões de pessoas em insegurança alimentar em 2023 (USDA) e cerca de 750 bases no exterior, segundo o Quincy Institute.",
+      "fontes": [
+        {
+          "titulo": "USDA, estatísticas de segurança alimentar",
+          "url": "https://www.ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us/key-statistics-graphics"
+        },
+        {
+          "titulo": "Quincy Institute, bases no exterior",
+          "url": "https://quincyinst.org/research/drawdown-improving-u-s-and-global-security-through-military-base-closures-abroad/"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "0:14:25",
+      "afirmacao": "O PIB caiu cerca de 7 pontos na crise do governo Dilma.",
+      "veredito": "verdadeira",
+      "explicacao": "O PIB caiu 3,5% em 2015 e 3,3% em 2016, uma queda acumulada de 7,2%.",
+      "fontes": [
+        {
+          "titulo": "IBGE, PIB de 2015",
+          "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/17902-pib-cai-3-5-em-2015-e-registra-r-6-trilhoes.html"
+        },
+        {
+          "titulo": "IBGE, PIB de 2016",
+          "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/22936-em-2016-pib-chega-a-r-6-3-trilhoes-e-cai-3-3-em-volume.html"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "0:14:25",
+      "afirmacao": "A renda média de 2013 só foi recuperada em 2024.",
+      "veredito": "imprecisa",
+      "explicacao": "2024 bateu recorde de rendimento do trabalho, mas o recorde anterior era de 2020, não de 2013 ou 2014.",
+      "fontes": [
+        {
+          "titulo": "Agência Brasil, renda recorde em 2024",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-05/rendimento-medio-dos-brasileiros-chega-r-3057-recorde-desde-2012"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "0:14:25",
+      "afirmacao": "Houve 4 milhões a mais de desempregados.",
+      "veredito": "imprecisa",
+      "explicacao": "O aumento foi maior: no segundo trimestre de 2016 já eram 11,6 milhões de desocupados, contra cerca de 6,5 milhões antes da crise.",
+      "fontes": [
+        {
+          "titulo": "IBGE, PNAD Contínua de 2016",
+          "url": "https://agenciadenoticias.ibge.gov.br/pt/agencia-sala-de-imprensa/9509-pnad-continua-taxa-de-desocupacao-e-de-11-3-no-trimestre-encerrado-em-junho-de-2016.html?lang=pt-BR"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "0:20:44",
+      "afirmacao": "A Petrobras anunciou um programa de investimento de cerca de US$ 200 bilhões, o maior do setor.",
+      "veredito": "verdadeira",
+      "explicacao": "O plano de negócios 2010–2014 previa US$ 224 bilhões. A checagem não confirmou que era o maior do setor no mundo.",
+      "fontes": [
+        {
+          "titulo": "ANBA",
+          "url": "https://anba.com.br/en/petrobras-us-224-billion-investment/"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "0:20:44",
+      "afirmacao": "A refinaria Abreu e Lima foi superfaturada 9 vezes.",
+      "veredito": "imprecisa",
+      "explicacao": "O custo subiu mais de oito vezes, de US$ 2,4 bilhões para US$ 20,1 bilhões, mas isso não é tudo superfaturamento. O TCU apontou sobrepreços bem menores, como R$ 673 milhões em um contrato.",
+      "fontes": [
+        {
+          "titulo": "TCU, documento sobre Abreu e Lima",
+          "url": "https://portal.tcu.gov.br/data/files/44/42/68/8A/F7D965105F3FD1652A2818A8/000.168%20Abreu%20Lima.pdf"
+        },
+        {
+          "titulo": "Gazeta do Povo, TCU",
+          "url": "https://www.gazetadopovo.com.br/vida-publica/petrobras-pagou-o-dobro-do-custo-real-em-obra-diz-tcu-4susvl0g269s5y5vx7ivcpu7a"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "0:37:39",
+      "afirmacao": "O Brasil teve 9 calotes externos e já teve 80% de inflação num mês.",
+      "veredito": "verdadeira",
+      "explicacao": "Reinhart, Rogoff e Savastano contam nove calotes do Brasil desde 1824. Em março de 1990 a inflação mensal ficou em cerca de 82%.",
+      "fontes": [
+        {
+          "titulo": "Brookings Papers, Reinhart et al. (2003)",
+          "url": "https://www.brookings.edu/wp-content/uploads/2003/01/2003a_bpea_reinhart.pdf"
+        },
+        {
+          "titulo": "Global-rates, inflação de 1990",
+          "url": "https://www.global-rates.com/pt/inflacao/historico/1990/?id=67"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "0:49:18",
+      "afirmacao": "No governo Dilma a meta de inflação era 4% e a média foi 6%.",
+      "veredito": "imprecisa",
+      "explicacao": "A meta era 4,5%, com teto de 6,5%. A média de 2011 a 2014 foi de cerca de 6,15%.",
+      "fontes": [
+        {
+          "titulo": "Senado",
+          "url": "https://www2.senado.leg.br/jspui/bitstream/id/504251/1/noticia.html"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "0:52:44",
+      "afirmacao": "Com o teto de gastos, o juro real caiu de quase 9% para 2%.",
+      "veredito": "imprecisa",
+      "explicacao": "Os 2% eram a Selic nominal em 2020; descontada a inflação, o juro real ficou negativo. A queda dos juros teve várias causas além do teto.",
+      "fontes": [
+        {
+          "titulo": "CNN Brasil, juro real negativo",
+          "url": "https://www.cnnbrasil.com.br/economia/financas/juro-real-negativo-por-que-no-brasil-e-diferente-de-outros-paises/"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "0:52:44",
+      "afirmacao": "No governo Bolsonaro a dívida terminou 3,6 pontos menor do que começou.",
+      "veredito": "imprecisa",
+      "explicacao": "A dívida bruta fechou 2022 em 73,5% do PIB, a menor desde 2016 e abaixo do nível do fim de 2018. A diferença de 3,6 pontos não foi confirmada.",
+      "fontes": [
+        {
+          "titulo": "Folha Vitória, dívida no fim de 2022",
+          "url": "https://www.folhavitoria.com.br/economia/divida-bruta-do-governo-geral-no-fim-de-2022-e-a-menor-desde-o-fim-de-2016/"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "0:52:44",
+      "afirmacao": "Os EUA foram o único país a aumentar a produção de petróleo.",
+      "veredito": "falsa",
+      "explicacao": "Brasil, Guiana e Argentina também aumentaram a produção e lideram o crescimento fora da Opep, segundo a EIA.",
+      "fontes": [
+        {
+          "titulo": "World Oil, previsão da EIA",
+          "url": "https://worldoil.com/news/2025/12/17/brazil-guyana-and-argentina-drive-non-opec-crude-growth-into-2026-eia-says/"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "0:52:44",
+      "afirmacao": "Os EUA têm 3 vezes a renda da China, e a China tem renda parecida com a do Brasil.",
+      "veredito": "verdadeira",
+      "explicacao": "Em paridade de poder de compra, o PIB per capita de 2024 foi de cerca de US$ 75,5 mil nos EUA, US$ 23,8 mil na China e US$ 19,7 mil no Brasil (Banco Mundial).",
+      "fontes": [
+        {
+          "titulo": "Trading Economics, EUA",
+          "url": "https://tradingeconomics.com/united-states/gdp-per-capita-ppp"
+        },
+        {
+          "titulo": "The Global Economy, G20",
+          "url": "https://www.theglobaleconomy.com/rankings/gdp_per_capita_ppp/G20/"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "1:53:37",
+      "afirmacao": "Na China se trabalham cerca de 48 horas por semana, contra 39 no Brasil.",
+      "veredito": "verdadeira",
+      "explicacao": "O escritório de estatísticas chinês registrou média de 48,6 horas semanais em 2025. O número do Brasil não foi conferido nesta checagem.",
+      "fontes": [
+        {
+          "titulo": "Trading Economics, horas semanais na China",
+          "url": "https://tradingeconomics.com/china/average-weekly-hours"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "1:42:59",
+      "afirmacao": "O Brasil gasta cerca de 6% do PIB em educação, mais que a média da OCDE.",
+      "veredito": "imprecisa",
+      "explicacao": "O Brasil gasta mais que a média da OCDE, mas menos de 6%: o gasto público foi de 4,5% do PIB em 2023, contra 4% na OCDE.",
+      "fontes": [
+        {
+          "titulo": "Forbes Brasil, Education at a Glance 2026",
+          "url": "https://forbes.com.br/carreira/2026/09/investimento-por-aluno-no-brasil-e-de-1-3-da-media-dos-paises-da-ocde/"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "1:56:52",
+      "afirmacao": "De cada R$ 10 do Bolsa Família, R$ 3 vão para bets.",
+      "veredito": "imprecisa",
+      "explicacao": "Segundo o Banco Central, beneficiários mandaram R$ 3 bilhões via Pix para bets em agosto de 2024, cerca de 20% do que o programa pagou no mês.",
+      "fontes": [
+        {
+          "titulo": "Rádio Senado",
+          "url": "https://www12.senado.leg.br/radio/1/noticia/2024/09/25/beneficiarios-do-bolsa-familia-enviaram-r-3-bi-para-bets-em-agosto-segundo-o-bc"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "2:00:25",
+      "afirmacao": "O governo Lula vai aumentar a carga tributária em quase 10% do PIB.",
+      "veredito": "falsa",
+      "explicacao": "A carga passou de 32,22% do PIB em 2024 para 32,40% em 2025, uma alta de menos de 0,2 ponto.",
+      "fontes": [
+        {
+          "titulo": "Folha de Pernambuco, carga de 2025",
+          "url": "https://www.folhape.com.br/economia/carga-tributaria-do-brasil-sobe-para-324-do-pib-em-2025-maior-valor/479905/"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "2:33:23",
+      "afirmacao": "Lula foi condenado por 9 juízes em 3 instâncias.",
+      "veredito": "imprecisa",
+      "explicacao": "No caso do tríplex foram 8: Sergio Moro, três desembargadores do TRF-4 e quatro ministros do STJ (um quinto se declarou impedido).",
+      "fontes": [
+        {
+          "titulo": "Agência Brasil, julgamento no STJ",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2019-04/maioria-do-stj-decide-reduzir-pena-do-ex-presidente-lula"
+        },
+        {
+          "titulo": "IstoÉ, TRF-4 por 3 a 0",
+          "url": "https://istoe.com.br/por-3-a-0-desembargadores-do-trf4-mantem-condenacao-de-lula-no-caso-triplex/"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "1:01:11",
+      "afirmacao": "O Grande Salto Adiante gerou cerca de 40 milhões de mortos de fome.",
+      "veredito": "verdadeira",
+      "explicacao": "As estimativas acadêmicas vão de 15 a 55 milhões; Yang Jisheng estima 36 milhões e Frank Dikötter, pelo menos 45 milhões.",
+      "fontes": [
+        {
+          "titulo": "Great Chinese Famine (Wikipedia)",
+          "url": "https://www.Wikipedia.org/wiki/Great_Famine_(China)"
+        },
+        {
+          "titulo": "Britannica",
+          "url": "https://www.britannica.com/facts/Great-Leap-Forward"
+        }
+      ]
+    },
+    {
+      "debatedor": "marina-helena",
+      "timestamp": "2:38:49",
+      "afirmacao": "Lewandowski anulou a Lei das Estatais com uma canetada.",
+      "veredito": "imprecisa",
+      "explicacao": "Em março de 2023, Lewandowski deu uma liminar que suspendeu trechos da lei sobre indicações políticas. Depois, o plenário do STF validou essas restrições.",
+      "fontes": [
+        {
+          "titulo": "STF, julgamento da ADI 7331",
+          "url": "https://noticias.stf.jus.br/?p=91460"
+        },
+        {
+          "titulo": "InfoMoney, liminar",
+          "url": "https://www.infomoney.com.br/?p=2083717"
+        }
+      ]
+    }
+  ]
+}
