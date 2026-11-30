@@ -19,4 +19,4 @@ dev = ["pytest>=8.0"]
 include = ["reidebate*"]
 
 [tool.setuptools.package-data]
-"reidebate.site" = ["assets/*"]
+"reidebate.site" = ["assets/*", "assets/fonts/*"]
