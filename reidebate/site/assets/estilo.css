@@ -300,6 +300,55 @@ a.tempo:hover { background: var(--violeta); }
 .fontes a { color: var(--preto); text-decoration-color: var(--violeta); }
 .fontes a:hover { color: var(--violeta); }
 
-.conta-nota { margin-block: 0.75rem; padding: 0.6rem 0.75rem; border-left: 3px solid var(--cinza-2); }
+.conta-nota { margin-block: 0.75rem; padding: 0.6rem 0.75rem; border: 1px solid var(--cinza-2); }
 .formula { font-size: 0.92rem; margin-bottom: 0.25rem; }
 .id-oc { margin-left: auto; font-size: 0.75rem; color: var(--t2); font-variant-numeric: tabular-nums; }
+
+/* retórica: checklist por fala */
+.mc { display: inline-block; flex: none; width: 0.85rem; height: 0.85rem; border: 2px solid var(--preto); vertical-align: -0.1em; }
+.mc.sim { background: var(--preto); }
+.mc.meio { background: linear-gradient(135deg, var(--preto) 50%, transparent 50%); }
+.mc.nao { border-color: var(--cinza-2); background: var(--branco); }
+
+.ret-legenda { display: grid; gap: 0.75rem; margin-top: 1.25rem; padding: 1rem 1.1rem; border: 2px solid var(--preto); }
+.ret-itens { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 0.6rem 1.5rem; counter-reset: item; }
+.ret-itens li { display: grid; gap: 0.15rem; counter-increment: item; }
+.ret-itens strong { font: 800 1.1rem/1 var(--cond); text-transform: uppercase; letter-spacing: 0.02em; }
+.ret-itens strong::before { content: counter(item) " "; color: var(--violeta); }
+.ret-itens span { font-size: 0.92rem; color: var(--t2); }
+.ret-marcas { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; font-size: 0.85rem; color: var(--t2); }
+.ret-marcas > span { display: inline-flex; align-items: center; gap: 0.4rem; }
+
+.ret { margin-top: 0.9rem; }
+.ret-conta { display: flex; flex-wrap: wrap; gap: 0.35rem 0.6rem; align-items: baseline; margin-bottom: 1rem; font-size: 0.95rem; }
+.ret-conta > span { padding: 0.35rem 0.6rem; background: var(--cinza); }
+.ret-conta > span:last-child { background: var(--preto); color: var(--branco); }
+.ret-conta b { font: 800 1.1rem/1 var(--cond); }
+.ret-barras { display: grid; gap: 0.45rem; }
+.ret-barras li { display: grid; grid-template-columns: 6.5rem 1fr 4.5rem; align-items: center; gap: 0.6rem; }
+.ret-barras .rot { font: 700 0.95rem/1 var(--cond); letter-spacing: 0.04em; text-transform: uppercase; }
+.ret-barras .trilho { height: 8px; background: var(--cinza); position: relative; }
+.ret-barras .trilho > span { position: absolute; inset: 0 auto 0 0; width: var(--v); background: var(--preto); }
+.ret-barras .v { text-align: right; font: 800 1.1rem/1 var(--cond); }
+.ret-barras .v small { font: 400 0.8rem var(--texto); color: var(--t2); }
+.ret-onde { margin-top: 0.75rem; font-size: 0.92rem; }
+.ret h5 { margin: 1.25rem 0 0.5rem; font: 800 0.95rem/1 var(--cond); letter-spacing: 0.06em; text-transform: uppercase; }
+
+.ret-grade-wrap { position: relative; overflow-x: auto; padding-bottom: 0.25rem; }
+.ret-grade { border-collapse: separate; border-spacing: 3px; }
+.ret-grade th[scope="row"] { position: sticky; left: 0; z-index: 1; background: var(--branco); padding-right: 0.5rem; text-align: left; font: 700 0.8rem/1 var(--cond); letter-spacing: 0.04em; text-transform: uppercase; white-space: nowrap; }
+.ret-grade thead th { padding-bottom: 0.15rem; font: 600 0.7rem/1 var(--cond); color: var(--t2); writing-mode: vertical-rl; transform: rotate(180deg); text-align: left; height: 3.2rem; }
+.ret-grade thead th a { text-decoration: none; }
+.ret-grade thead th a:hover { color: var(--violeta); }
+.ret-grade td { padding: 0; line-height: 0; }
+.ret-grade .mc { width: 1rem; height: 1rem; }
+
+.falas-ret li { display: grid; gap: 0.35rem; padding-block: 0.8rem; border-top: 1px solid var(--cinza); scroll-margin-top: 7.5rem; }
+.falas-ret li:target { background: var(--violeta-claro); }
+.falas-ret .pts { font: 800 0.95rem/1 var(--cond); }
+.chips-ret { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.chip-ret { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.2rem 0.45rem; border: 1px solid var(--cinza-2); font: 700 0.8rem/1 var(--cond); letter-spacing: 0.04em; text-transform: uppercase; }
+.chip-ret.nao { color: var(--t2); }
+.falas-ret blockquote { font-style: italic; }
+.duelo > * { min-width: 0; }
+.ret-itens { grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); }

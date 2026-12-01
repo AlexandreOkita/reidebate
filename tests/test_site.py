@@ -67,3 +67,18 @@ def test_checagem_web_aparece_na_sumula(tmp_path):
     video = (tmp_path / "_site/videos/v1.html").read_text()
     assert "Checagem na web" in video and "https://exemplo.gov.br/x" in video
     assert "conferidas na web" in (tmp_path / "_site/index.html").read_text()
+
+
+def test_retorica_mostra_conta_e_grade(tmp_path):
+    _montar(tmp_path)
+    av = json.loads((tmp_path / "data/avaliacoes/v1.json").read_text())
+    falas = [{"id": f"ret-00{i}", "turno": f"T0{i}", "timestamp": f"0:0{i}:00", "status": "confirmada",
+              "tese_explicita": True, "exemplo_concreto": True, "conclusao": i != 2, "linguagem_acessivel": 0.5,
+              "trecho": "[0:01:00] minha tese", "comentario": "ok"} for i in (1, 2, 3)]
+    av["notas"]["a"]["retorica"] = {"nota": 7.5, "formula": "x", "calculo": {}, "rodadas": [], "ocorrencias": falas}
+    (tmp_path / "data/avaliacoes/v1.json").write_text(json.dumps(av))
+    gerar(carregar(tmp_path), tmp_path / "_site")
+    html = (tmp_path / "_site/videos/v1.html").read_text()
+    assert "falas × 4 itens = <b>12</b> possíveis" in html
+    assert "cumpriu <b>9,5</b>" in html  # 3 teses + 3 exemplos + 2 conclusões + 1,5 linguagem
+    assert 'class="ret-grade"' in html and 'href="#f-a-ret-002"' in html

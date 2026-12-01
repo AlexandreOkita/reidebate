@@ -490,6 +490,165 @@ def _bloco_ocorrencias(item: dict, video: Video) -> str:
 <div class="r-corpo"><ol class="afirmacoes">{lista_fora}</ol></div></details>""" if fora else "")
 
 
+# ---------- retórica: checklist por fala ----------
+
+SCRIPT_ABRE_ALVO = """
+<script>
+(() => {
+  // Ao seguir um link para uma fala dentro de um <details> fechado, abre o bloco antes de rolar.
+  const abrir = () => {
+    const alvo = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (!alvo) return;
+    let d = alvo.closest('details');
+    while (d) { d.open = true; d = d.parentElement.closest('details'); }
+    alvo.scrollIntoView();
+  };
+  addEventListener('hashchange', abrir);
+  abrir();
+})();
+</script>
+"""
+
+ITENS_RETORICA = [
+    ("tese_explicita", "Tese", "Diz claramente, em uma frase, qual é a posição dele naquela fala."),
+    ("exemplo_concreto", "Exemplo", "Usa pelo menos um exemplo, caso ou dado concreto, não genérico."),
+    ("conclusao", "Conclusão", "Fecha o raciocínio, amarrando o exemplo à tese, antes de o tempo acabar."),
+    ("linguagem_acessivel", "Linguagem", "Um leigo entenderia. Se usa jargão técnico, explica."),
+]
+
+O_QUE_MEDE_SITE = {
+    "retorica": ("Em cada fala de 1 minuto ou mais, conferimos quatro itens: tese, exemplo, conclusão e linguagem "
+                 "acessível. A nota é a parte desses itens que o debatedor cumpriu, de 0 a 10."),
+}
+
+
+def _num(v: float) -> str:
+    return (f"{v:g}" if v == int(v) else f"{v:.1f}").replace(".", ",")
+
+
+def _marca(v) -> tuple[str, str]:
+    v = float(v or 0)
+    if v >= 1:
+        return "sim", "cumpriu"
+    if v > 0:
+        return "meio", "as duas leituras discordaram, conta meio ponto"
+    return "nao", "não cumpriu"
+
+
+def legenda_retorica() -> str:
+    itens = "".join(f"<li><strong>{n}</strong><span>{e(d)}</span></li>" for _, n, d in ITENS_RETORICA)
+    return (
+        '<div class="ret-legenda">'
+        f'<ol class="ret-itens">{itens}</ol>'
+        '<p class="ret-marcas"><span><span class="mc sim" aria-hidden="true"></span>cumpriu</span>'
+        '<span><span class="mc meio" aria-hidden="true"></span>as duas leituras discordaram (meio ponto)</span>'
+        '<span><span class="mc nao" aria-hidden="true"></span>não cumpriu</span></p>'
+        "</div>"
+    )
+
+
+def _fala_retorica(o: dict, video: Video, slug: str) -> str:
+    chips = ""
+    pontos = 0.0
+    for k, nome, _ in ITENS_RETORICA:
+        cls, txt = _marca(o.get(k))
+        pontos += float(o.get(k) or 0)
+        chips += (f'<span class="chip-ret {cls}"><span class="mc {cls}" aria-hidden="true"></span>{nome}'
+                  f'<span class="sr">: {e(txt)}</span></span>')
+    trecho = re.sub(r"^\[[\d:]+\]\s*", "", o.get("trecho", ""))
+    notas = []
+    if o.get("classificacao_divergente"):
+        notas.append("as duas leituras discordaram em algum item; vale a média")
+    if o.get("revisao"):
+        notas.append(f"revisada por pessoa: {o['revisao'].get('status')}")
+    return (
+        f'<li id="f-{e(slug)}-{e(o.get("id", ""))}"><p class="linha-af">{_tempo(video, o.get("timestamp", ""))}'
+        f'<span class="pts">{_num(pontos)} de 4</span><span class="id-oc">{e(o.get("id", ""))}</span></p>'
+        f'<p class="chips-ret">{chips}</p>'
+        + (f'<blockquote>“{e(trecho)}”</blockquote>' if trecho else "")
+        + f'<p class="ex">{e(o.get("comentario", ""))}</p>'
+        + (f'<p class="aviso-curto">{e("; ".join(notas))}.</p>' if notas else "")
+        + "</li>"
+    )
+
+
+def _bloco_retorica(item: dict, video: Video, slug: str) -> str:
+    ocs = item.get("ocorrencias", [])
+    ordem = lambda o: segundos(o.get("timestamp", "")) or 0  # noqa: E731
+    falas = sorted([o for o in ocs if o.get("status") == "confirmada"], key=ordem)
+    fora = sorted([o for o in ocs if o.get("status") != "confirmada"], key=ordem)
+    n = len(falas)
+    possiveis = 4 * n
+    por_item = {k: sum(float(o.get(k) or 0) for o in falas) for k, _, _ in ITENS_RETORICA}
+    cumpridos = sum(por_item.values())
+    nota = item.get("nota")
+
+    if n:
+        conta = (f'<p class="ret-conta"><span><b>{n}</b> falas × 4 itens = <b>{possiveis}</b> possíveis</span>'
+                 f'<span>cumpriu <b>{_num(cumpridos)}</b></span>'
+                 f'<span>{_num(cumpridos)} ÷ {possiveis} × 10 = <b>{nota_txt(nota)}</b></span></p>')
+    else:
+        conta = '<p class="aviso-curto">Nenhuma fala de 1 minuto ou mais foi encontrada.</p>'
+    if nota is None and n:
+        conta += '<p class="aviso-curto">Sem nota: poucas falas para calcular.</p>'
+
+    barras = "".join(
+        f'<li><span class="rot">{nome}</span>'
+        f'<span class="trilho" aria-hidden="true"><span style="--v:{(por_item[k] / n * 100) if n else 0:.0f}%"></span></span>'
+        f'<span class="v">{_num(por_item[k])} <small>de {n}</small></span></li>'
+        for k, nome, _ in ITENS_RETORICA
+    )
+    faltas = sorted(((n - por_item[k], nome) for k, nome, _ in ITENS_RETORICA if n - por_item[k] > 0), reverse=True)
+    onde = ""
+    if faltas:
+        qtd, nome = faltas[0]
+        onde = (f'<p class="ret-onde">Onde mais perdeu pontos: <strong>{nome.lower()}</strong>, '
+                f'que faltou em {_num(qtd)} de {n} falas.</p>')
+
+    cab = "".join(
+        f'<th scope="col"><a href="#f-{e(slug)}-{e(o.get("id", ""))}">{e(rotulo_tempo(o.get("timestamp", "")))}</a></th>'
+        for o in falas
+    )
+    linhas = ""
+    for k, nome, _ in ITENS_RETORICA:
+        cels = ""
+        for o in falas:
+            cls, txt = _marca(o.get(k))
+            cels += f'<td><span class="mc {cls}" title="{e(nome)}: {e(txt)}"></span><span class="sr">{e(txt)}</span></td>'
+        linhas += f'<tr><th scope="row">{nome}</th>{cels}</tr>'
+    grade = (
+        '<div class="ret-grade-wrap"><table class="ret-grade">'
+        '<caption class="sr">Checklist de cada fala, em ordem de tempo</caption>'
+        f'<thead><tr><th scope="col"><span class="sr">Item</span></th>{cab}</tr></thead>'
+        f"<tbody>{linhas}</tbody></table></div>"
+        '<p class="aviso-curto">Cada coluna é uma fala, pelo minuto em que começa. Toque no minuto para ver o trecho.</p>'
+    ) if falas else ""
+
+    lista = "".join(_fala_retorica(o, video, slug) for o in falas)
+    nao_contadas = ""
+    if fora:
+        lista_fora = "".join(_fala_retorica(o, video, slug) for o in fora)
+        nao_contadas = (
+            '<details class="rodada"><summary><span class="r-tit">Não contadas</span>'
+            '<span class="r-sub">só uma das duas leituras achou esta fala</span>'
+            f'<span class="r-nota">{len(fora)}</span></summary>'
+            f'<div class="r-corpo"><ol class="falas-ret">{lista_fora}</ol></div></details>'
+        )
+    return (
+        '<div class="ret">'
+        f"{conta}"
+        f'<ul class="ret-barras">{barras}</ul>'
+        f"{onde}"
+        "<h5>Fala a fala</h5>"
+        f"{grade}"
+        f'<details class="rodada"><summary><span class="r-tit">Ver as {n} falas</span>'
+        '<span class="r-sub">com o trecho e o motivo de cada item</span></summary>'
+        f'<div class="r-corpo"><ol class="falas-ret">{lista}</ol></div></details>'
+        f"{nao_contadas}"
+        "</div>"
+    )
+
+
 def _bloco_debatedor(video: Video, slug: str, cat_id: str, base: Base, mapa) -> str:
     item = video.avaliacao["notas"].get(slug, {}).get(cat_id)
     nome = nome_de(base, slug)
@@ -518,7 +677,7 @@ def _bloco_debatedor(video: Video, slug: str, cat_id: str, base: Base, mapa) -> 
   <header><h4><a href="../debatedores/{e(slug)}.html">{e(nome)}</a></h4>
   <p class="nota-cat">{nota_txt(item['nota'])}</p></header>
   {revisar}
-  {_bloco_ocorrencias(item, video) if "ocorrencias" in item else ""}
+  {(_bloco_retorica(item, video, slug) if cat_id == "retorica" else _bloco_ocorrencias(item, video)) if "ocorrencias" in item else ""}
   {_checagem_web(video, slug) if cat_id == "veracidade" and "ocorrencias" not in item else ""}
   {''.join(rodadas)}
 </article>"""
@@ -575,9 +734,12 @@ def pagina_video(video: Video, base: Base) -> str:
         if not any(c.id in notas.get(s, {}) for s in slugs):
             continue
         blocos = "".join(_bloco_debatedor(video, s, c.id, base, mapa) for s in slugs)
+        tem_checklist = c.id == "retorica" and any("ocorrencias" in notas.get(s, {}).get(c.id, {}) for s in slugs)
+        texto = O_QUE_MEDE_SITE.get(c.id, c.o_que_mede) if tem_checklist else c.o_que_mede
         secoes.append(
             f'<section id="{c.id}" class="bloco categoria"><div class="cat-cab"><h3>{e(c.nome)}</h3>'
-            f'<p>{e(c.o_que_mede)}</p></div><div class="duelo">{blocos}</div></section>'
+            f'<p>{e(texto)}</p></div>{legenda_retorica() if tem_checklist else ""}'
+            f'<div class="duelo">{blocos}</div></section>'
         )
 
     a = video.avaliacao
@@ -611,7 +773,8 @@ def pagina_video(video: Video, base: Base) -> str:
 {''.join(secoes)}
 </div>
 """
-    return layout(f"Súmula: {' × '.join(nomes)} · Rei do Debate", corpo, "../", "debates", video.titulo)
+    return layout(f"Súmula: {' × '.join(nomes)} · Rei do Debate", corpo, "../", "debates", video.titulo,
+                  extra=SCRIPT_ABRE_ALVO)
 
 
 # ---------- ficha (debatedor) ----------
@@ -677,7 +840,7 @@ def pagina_debatedor(r: Ranking, pos: int, base: Base) -> str:
 
 def pagina_metodo() -> str:
     cats = "".join(
-        f"<li><h3>{e(c.nome)}</h3><p>{e(c.o_que_mede)}</p>"
+        f"<li><h3>{e(c.nome)}</h3><p>{e(O_QUE_MEDE_SITE.get(c.id, c.o_que_mede))}</p>"
         + f'<p class="obs">Fórmula: {e(FORMULAS_TEXTO.get(c.id, ""))}</p>'
         + ('<p class="obs">Fica sem nota em vídeos com um único convidado.</p>' if c.exige_oponente else "")
         + "</li>"
